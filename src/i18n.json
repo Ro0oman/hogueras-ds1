@@ -91,7 +91,9 @@
   "openCard": "Abrir la ficha completa",
   "pvNote": "Captura de la guía de la wiki: las flechas señalan el camino.",
   "siteDs1": "Dark Souls",
-  "siteDs2": "Dark Souls II"
+  "siteDs2": "Dark Souls II",
+  "menuTitle": "Viajar",
+  "litLabel": "Encendidas"
  },
  "en": {
   "locale": "en_US",
@@ -185,6 +187,8 @@
   "openCard": "Open the full page",
   "pvNote": "Screenshot from the wiki guide: the arrows point the way.",
   "siteDs1": "Dark Souls",
-  "siteDs2": "Dark Souls II"
+  "siteDs2": "Dark Souls II",
+  "menuTitle": "Travel",
+  "litLabel": "Lit"
  }
 }

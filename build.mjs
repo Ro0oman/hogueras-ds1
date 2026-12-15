@@ -114,7 +114,7 @@ function page(l,a,h){
   :{...site,description:desc,about,dateModified:MOD};
  const ld=`<script type="application/ld+json">${JSON.stringify({'@context':'https://schema.org','@graph':h||a?[node]:[node,bc]})}</script>`;
  const tiles=menu.map(x=>`<a class="tile" href="${url(l,x)}" data-id="${x.id}" data-slug="${x.slug[l]}" data-x="${esc(JSON.stringify(Object.fromEntries(LANGS.map(y=>[y,url(y,x)]))))}" data-name="${esc(nm(x,l,'area'))}" data-title="${esc(meta(l,x).title)}" data-desc="${esc(meta(l,x).desc)}"><span class="nm">${esc(nm(x,l,'area'))}</span></a>`).join('');
- const strips=menu.map(x=>`<div class="strip" data-area="${x.slug[l]}" role="list" aria-label="${T.bonfiresOf}: ${esc(nm(x,l,'area'))}"${x===cur?'':' hidden'}>${x.hogueras.map((y,i)=>`<a class="bf${y.viaje?' warp':''}" role="listitem" href="${url(l,x,y)}" data-id="${y.id}" data-slug="${y.slug[l]}" data-name="${esc(nm(y,l,'nombre'))}"${y.viaje?' data-warp="1"':''} data-how="${esc(snip(howOf(y,l),230))}" data-gate="${esc(gate(y.id,l))}"${img('hogueras',y.id)?` data-pv="${img('hogueras',y.id)}"`:''}>${img('hogueras/t',y.id)?`<img class="th" src="${img('hogueras/t',y.id)}" alt="" width="68" height="38" loading="lazy" decoding="async">`:''}<span class="bn">${esc(nm(y,l,'nombre'))}</span>${y.viaje?`<span class="tv" title="${esc(T.travelHelp)}">${T.travelBadge}</span>`:''}</a>`).join('')}</div>`).join('');
+ const strips=menu.map(x=>`<div class="strip" data-area="${x.slug[l]}" role="list" aria-label="${T.bonfiresOf}: ${esc(nm(x,l,'area'))}"${x===cur?'':' hidden'}>${x.hogueras.map((y,i)=>`<a class="bf${y.viaje?' warp':''}" role="listitem" href="${url(l,x,y)}" data-id="${y.id}" data-slug="${y.slug[l]}" data-name="${esc(nm(y,l,'nombre'))}"${y.viaje?' data-warp="1"':''} data-how="${esc(snip(howOf(y,l),230))}" data-req="${esc(RT[y.id].req[LI[l]]||'')}" data-boss="${esc(RT[y.id].jefe[LI[l]]||'')}" data-n="${y.orden}/${total}"${img('hogueras',y.id)?` data-pv="${img('hogueras',y.id)}"`:''}>${img('hogueras/t',y.id)?`<img class="th" src="${img('hogueras/t',y.id)}" alt="" width="68" height="38" loading="lazy" decoding="async">`:''}<span class="bt"><span class="bn">${esc(nm(y,l,'nombre'))}</span><span class="bd">${esc(snip(howOf(y,l),92))}</span></span>${y.viaje?`<span class="tv" title="${esc(T.travelHelp)}">${T.travelBadge}</span>`:''}</a>`).join('')}</div>`).join('');
  const langs=LANGS.map(x=>`<a href="${path[x]}" hreflang="${x}" lang="${x}"${x===l?' aria-current="true"':''}>${x.toUpperCase()}</a>`).join('');
  const barTitle=cur.slug[l]&&nm(cur,l,'area');
  const home=areas[1].hogueras[0];
@@ -125,17 +125,23 @@ function page(l,a,h){
 <section class="panel" aria-label="${T.menu}">
  ${h?'':`<h1 class="sr">${esc(a?barTitle:T.site)}</h1>`}
  ${ORN}${ORN.replace('class="orn"','class="orn b"')}<svg class="cor tl" viewBox="0 0 44 22" aria-hidden="true"><g fill="none" stroke="#b39556" stroke-width="1.4"><path d="M3 19V7c0-3 2-4 5-4h33"/><path d="M8 3c4 0 6 3 4 6s-6 1-5-2"/><path d="M15 3c3 2 6 2 8 0"/></g><circle cx="6" cy="6" r="1.6" fill="#d2b46a"/></svg><svg class="cor tr" viewBox="0 0 44 22" aria-hidden="true"><g fill="none" stroke="#b39556" stroke-width="1.4"><path d="M3 19V7c0-3 2-4 5-4h33"/><path d="M8 3c4 0 6 3 4 6s-6 1-5-2"/><path d="M15 3c3 2 6 2 8 0"/></g><circle cx="6" cy="6" r="1.6" fill="#d2b46a"/></svg><svg class="cor bl" viewBox="0 0 44 22" aria-hidden="true"><g fill="none" stroke="#b39556" stroke-width="1.4"><path d="M3 19V7c0-3 2-4 5-4h33"/><path d="M8 3c4 0 6 3 4 6s-6 1-5-2"/><path d="M15 3c3 2 6 2 8 0"/></g><circle cx="6" cy="6" r="1.6" fill="#d2b46a"/></svg><svg class="cor br" viewBox="0 0 44 22" aria-hidden="true"><g fill="none" stroke="#b39556" stroke-width="1.4"><path d="M3 19V7c0-3 2-4 5-4h33"/><path d="M8 3c4 0 6 3 4 6s-6 1-5-2"/><path d="M15 3c3 2 6 2 8 0"/></g><circle cx="6" cy="6" r="1.6" fill="#d2b46a"/></svg>
- <div class="bar" id="bar">${heading}</div>
- <div class="sub" id="bonfire">${esc(barTitle)}</div>
+ <div class="bar" id="bar"><span class="mic" aria-hidden="true"></span><div class="title" id="btitle">${T.menuTitle}</div></div>
+ <div class="sub" id="bonfire">${T.selectArea}</div>
  <div class="gridwrap" id="gridwrap"><nav class="grid" id="grid" aria-label="${T.areas}">${tiles}</nav></div>
  <div class="scroll" aria-hidden="true"><span class="up"></span><span class="th" id="thumb"></span><span class="dn"></span></div>
  <div id="strips">${strips}</div>
- <aside class="pv" id="pv" aria-live="polite"><figure><img id="pvimg" alt="" width="720" height="406" decoding="async"><figcaption>${T.pvNote}</figcaption></figure><div class="pvt"><h2 id="pvname"></h2><span class="tv" id="pvtag"></span><p id="pvhow"></p><p class="req" id="pvgate"></p><a class="btn" id="pvopen" href="#">${T.openCard} →</a></div></aside>
+ <aside class="pv" id="pv" aria-live="polite"><figure><img id="pvimg" alt="" width="720" height="406" decoding="async"><figcaption>${T.pvNote}</figcaption></figure>
+ <div class="ib"><i class="gi" aria-hidden="true"></i><span>${T.fTravel}</span><b id="ibtravel"></b></div>
+ <div class="ib"><i class="gi" aria-hidden="true"></i><span>${T.fArea}</span><b id="ibarea"></b></div>
+ <div class="ib"><i class="gi" aria-hidden="true"></i><span>${T.fOrder}</span><b id="ibn"></b></div>
+ <div class="ib" id="ibreqw"><i class="gi" aria-hidden="true"></i><span>${T.req}</span><b id="ibreq"></b></div>
+ <div class="ib" id="ibbossw"><i class="gi" aria-hidden="true"></i><span>${T.boss}</span><b id="ibboss"></b></div>
+ <div class="ibt"><p id="pvhow"></p><a class="btn" id="pvopen" href="#">${T.openCard} →</a></div></aside>
 </section>
 ${intro}
 <nav class="sites" aria-label="${T.moreSites}"><span>${T.moreSites}:</span><a href="https://ds2bonfires.romandev.app/${l}/" rel="noopener">${T.siteDs2}</a><a href="https://romandev.app/${l==='en'?'en/':''}" rel="noopener">${T.myWeb}</a></nav>
 <div class="hint"><div id="prompt">${T.selectArea}</div><div><i class="ki d" role="img" aria-label="✥"></i>: ${T.select} <i class="ki a" role="img" aria-label="A"></i>: ${T.done} <i class="ki b" role="img" aria-label="B"></i>: ${T.back} <i class="ki x" role="img" aria-label="X">X</i>: ${T.mapShort}</div></div>
-<div class="souls" id="souls" title="${T.litTitle}"><i>S</i><span id="litn">${total}</span></div>
+<div class="souls" id="souls" title="${T.litTitle}"><i>S</i><span class="lb">${T.litLabel}</span><span id="litn">0/${total}</span></div>
 </main>
 <div class="top" id="top"><button class="ctl" id="menub" type="button" aria-expanded="false" aria-controls="tmenu">☰ ${T.menuLbl}</button><button class="ctl" id="mapb" type="button">${T.map}</button><div class="tmenu" id="tmenu"><nav class="langs" aria-label="${T.langLabel}">${langs}</nav><button class="ctl" id="play" aria-pressed="false">${T.play}</button><button class="ctl" id="mute" aria-pressed="false">${T.mute}</button><label class="vol"><span aria-hidden="true">♪</span><input type="range" id="vol" min="0" max="100" step="1" value="25" aria-label="${T.volume}"></label><label class="ctl">${T.loadMusic}<input type="file" id="file" accept="audio/*"></label><button class="ctl" id="resetp" type="button" hidden>${T.resetProgress}</button></div></div>
 <div class="note" id="note">${fmt(T.tagline,{n:total,m:areas.length})} ${T.credits}</div>
