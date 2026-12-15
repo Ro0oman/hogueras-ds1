@@ -37,7 +37,7 @@ document.addEventListener('click',e=>{
    Sin nada marcado todo se ve normal; con alguna marcada, las áreas sin hogueras encendidas
    se oscurecen como en el juego y el contador pasa a «encendidas/77» */
 let LIT=new Set();try{LIT=new Set(JSON.parse(localStorage.getItem('ds1-lit')||'[]'))}catch{}
-const TOTAL=document.querySelectorAll('a.bf').length;
+const TOTAL=new Set([...document.querySelectorAll('a.bf')].map(b=>b.dataset.id)).size;
 const saveLit=()=>{try{localStorage.setItem('ds1-lit',JSON.stringify([...LIT]))}catch{}};
 function syncLit(){
  const on=LIT.size>0;document.documentElement.classList.toggle('prog',on);
@@ -70,6 +70,7 @@ function show(){
  strips.forEach((s,i)=>s.hidden=i!==ai);
  
  bfs().forEach((b,i)=>b.classList.toggle('sel',focus==='strip'&&i===bi));
+ if(focus==='strip'&&bi>=0)bfs()[bi]?.scrollIntoView({block:'nearest'});
  const bn=focus==='strip'&&bi>=0?bfs()[bi]?.dataset.name:null;
  $('bonfire').textContent=focus==='strip'?L.selectBonfire:L.selectArea;
  $('prompt').textContent='';
@@ -78,7 +79,7 @@ function show(){
  const pb=focus==='strip'&&bi>=0?bfs()[bi]:bfs()[0],pi=$('pvimg');
  if(pb&&pi){if(pb.dataset.pv&&pi.getAttribute('src')!==pb.dataset.pv)pi.src=pb.dataset.pv;
   const sv=(id,v)=>{$(id).textContent=v||''};
-  sv('ibtravel',pb.dataset.warp?L.travelYes:L.travelNo);sv('ibarea',a.dataset.name);sv('ibn',pb.dataset.n);
+  sv('ibtravel',pb.dataset.warp?L.travelYes:L.travelNo);sv('ibarea',pb.dataset.zone||a.dataset.name);sv('ibn',pb.dataset.n);
   sv('ibreq',pb.dataset.req);$('ibreqw').hidden=!pb.dataset.req;sv('ibboss',pb.dataset.boss);$('ibbossw').hidden=!pb.dataset.boss;
   $('pvhow').textContent=pb.dataset.how||'';$('pvopen').setAttribute('href',pb.getAttribute('href'))}
 }
@@ -95,8 +96,11 @@ function setArea(i){const n=(i+tiles.length)%tiles.length;if(n!==ai)tr('area-sel
 /* estado inicial desde la URL (/lang/area/bonfire/) */
 function fromPath(){
  const p=location.pathname.split('/').filter(Boolean);
- const i=tiles.findIndex(t=>t.dataset.slug===p[1]);ai=i<0?Math.min(1,tiles.length-1):i;
- const b=p[2]?bfs().findIndex(x=>x.dataset.slug===p[2]):-1;bi=b;focus=b>=0?'strip':'grid';
+ const i=p[1]?tiles.findIndex(t=>t.dataset.slug===p[1]):-1;
+ /* sin zona en la URL, o con una hoguera abierta desde «Todas»: vista «Todas» (pestaña 0); si ya estás en su zona, te quedas en ella */
+ const keep=p[2]&&ai!==0&&tiles[ai]?.dataset.slug===p[1];
+ ai=keep?ai:((p[2]||i<0)?0:i);
+ const b=p[2]?bfs().findIndex(x=>new URL(x.href).pathname===location.pathname):-1;bi=b;focus=b>=0?'strip':'grid';
  const d=$('detail');
  if(d){if(b>=0){d.hidden=false}else if(!d.hidden){d.hidden=true}}
  show();
@@ -209,6 +213,7 @@ document.addEventListener('keydown',e=>{
   if(k==='ArrowDown')bi=(bi+1)%n;
   else if(k==='ArrowUp'){if(bi<=0){focus='grid';bi=-1;T(ai).focus({preventScroll:true})}else bi--}
   else if(k==='Enter'||k===' '){go(bfs()[bi].href);e.preventDefault();return}
+  else if(k==='ArrowRight'||k==='ArrowLeft'){setArea(ai+(k==='ArrowRight'?1:-1));bi=0;show();bfs()[0]?.focus({preventScroll:true});e.preventDefault();return}
   else if(k==='Escape'||k==='Backspace'){focus='grid';bi=-1;T(ai).focus({preventScroll:true})}else used=false;
   if(used){show();if(focus==='strip')bfs()[bi]?.focus({preventScroll:true})}
  }

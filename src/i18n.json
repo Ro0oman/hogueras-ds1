@@ -96,7 +96,9 @@
   "litLabel": "Encontradas",
   "changeArea": "Cambiar zona",
   "prevArea": "Zona anterior",
-  "nextArea": "Zona siguiente"
+  "nextArea": "Zona siguiente",
+  "allTab": "Todas",
+  "allList": "Todas las hogueras"
  },
  "en": {
   "locale": "en_US",
@@ -195,6 +197,8 @@
   "litLabel": "Found",
   "changeArea": "Change area",
   "prevArea": "Previous area",
-  "nextArea": "Next area"
+  "nextArea": "Next area",
+  "allTab": "All",
+  "allList": "All bonfires"
  }
 }
