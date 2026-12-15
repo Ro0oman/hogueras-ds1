@@ -10,7 +10,7 @@ Menú de viaje entre hogueras de Dark Souls Remastered (43 hogueras en 25 zonas,
 - `public/`: fuentes (EB Garamond, licencia OFL), `og.png` e imágenes del juego en `public/img/`.
 
 ## Imágenes
-De momento no hay imágenes del juego: el menú es solo texto. Las miniaturas por zona y hoguera se pueden añadir más adelante en `public/img/` (el generador ya admite `public/img/areas/<id>.webp` y `public/img/hogueras/<id>.webp`).
+Capturas de la [wiki de Fextralife](https://darksouls.wiki.fextralife.com): una por hoguera (con las flechas de su guía, que enseñan dónde está) y el atardecer de Anor Londo como fondo. `scripts/imagenes.json` lista la URL de cada una y `node scripts/imagenes.mjs` las descarga y las deja en `public/img/` (WebP; necesita `ffmpeg`): `hogueras/<id>.webp` (ficha y vista previa), `hogueras/t/<id>.webp` (miniatura) y `fondo.webp`.
 
 ## Rutas y mapa de desbloqueo
 

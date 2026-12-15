@@ -55,7 +55,7 @@ function head({l,title,desc,path,type='website',extra='',image=''}){
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${abs(path[l])}">${alts}
 <meta property="og:type" content="${type}"><meta property="og:site_name" content="${esc(T.site)}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${abs(path[l])}"><meta property="og:locale" content="${T.locale}">${LANGS.filter(x=>x!==l).map(x=>`<meta property="og:locale:alternate" content="${ui[x].locale}">`).join('')}<meta property="og:image" content="${SITE}${image||'/og.png'}"><meta property="og:image:alt" content="${esc(title)}"><meta name="twitter:card" content="${image?'summary':'summary_large_image'}"><meta name="twitter:title" content="${esc(title)}"><meta name="twitter:description" content="${esc(desc)}"><meta name="robots" content="index,follow,max-image-preview:large"><meta name="theme-color" content="#1b1209"><link rel="icon" href="/favicon.ico" sizes="any">
-${STATS}<link rel="preload" href="/fonts/eb-garamond-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/style.css?v=${V.css}">${extra}`;
+${STATS}<link rel="preload" href="/img/fondo.webp" as="image" type="image/webp"><link rel="preload" href="/fonts/eb-garamond-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/style.css?v=${V.css}">${extra}`;
 }
 
 function detail(l,a,h){
@@ -113,8 +113,8 @@ function page(l,a,h){
   :a?{'@type':'CollectionPage',name:title,description:desc,url:abs(path[l]),inLanguage:l,dateModified:MOD,about,isPartOf:site,breadcrumb:bc,mainEntity:{'@type':'ItemList',numberOfItems:a.hogueras.length,itemListElement:a.hogueras.map((y,i)=>({'@type':'ListItem',position:i+1,name:nm(y,l,'nombre'),url:abs(url(l,a,y))}))}}
   :{...site,description:desc,about,dateModified:MOD};
  const ld=`<script type="application/ld+json">${JSON.stringify({'@context':'https://schema.org','@graph':h||a?[node]:[node,bc]})}</script>`;
- const tiles=menu.map(x=>`<a class="tile" href="${url(l,x)}" data-id="${x.id}" data-slug="${x.slug[l]}" data-x="${esc(JSON.stringify(Object.fromEntries(LANGS.map(y=>[y,url(y,x)]))))}" data-name="${esc(nm(x,l,'area'))}" data-title="${esc(meta(l,x).title)}" data-desc="${esc(meta(l,x).desc)}"${img('areas',x.id)?` data-img="${img('areas',x.id)}"`:''}><span class="nm">${esc(nm(x,l,'area'))}</span></a>`).join('');
- const strips=menu.map(x=>`<div class="strip" data-area="${x.slug[l]}" role="list" aria-label="${T.bonfiresOf}: ${esc(nm(x,l,'area'))}"${x===cur?'':' hidden'}>${x.hogueras.map((y,i)=>`<a class="bf${y.viaje?' warp':''}" role="listitem" href="${url(l,x,y)}" data-id="${y.id}" data-slug="${y.slug[l]}" data-name="${esc(nm(y,l,'nombre'))}"${y.viaje?' data-warp="1"':''}><span class="bn">${esc(nm(y,l,'nombre'))}</span>${y.viaje?`<span class="tv" title="${esc(T.travelHelp)}">${T.travelBadge}</span>`:''}</a>`).join('')}</div>`).join('');
+ const tiles=menu.map(x=>`<a class="tile" href="${url(l,x)}" data-id="${x.id}" data-slug="${x.slug[l]}" data-x="${esc(JSON.stringify(Object.fromEntries(LANGS.map(y=>[y,url(y,x)]))))}" data-name="${esc(nm(x,l,'area'))}" data-title="${esc(meta(l,x).title)}" data-desc="${esc(meta(l,x).desc)}"><span class="nm">${esc(nm(x,l,'area'))}</span></a>`).join('');
+ const strips=menu.map(x=>`<div class="strip" data-area="${x.slug[l]}" role="list" aria-label="${T.bonfiresOf}: ${esc(nm(x,l,'area'))}"${x===cur?'':' hidden'}>${x.hogueras.map((y,i)=>`<a class="bf${y.viaje?' warp':''}" role="listitem" href="${url(l,x,y)}" data-id="${y.id}" data-slug="${y.slug[l]}" data-name="${esc(nm(y,l,'nombre'))}"${y.viaje?' data-warp="1"':''}${img('hogueras',y.id)?` data-pv="${img('hogueras',y.id)}"`:''}>${img('hogueras/t',y.id)?`<img class="th" src="${img('hogueras/t',y.id)}" alt="" width="68" height="38" loading="lazy" decoding="async">`:''}<span class="bn">${esc(nm(y,l,'nombre'))}</span>${y.viaje?`<span class="tv" title="${esc(T.travelHelp)}">${T.travelBadge}</span>`:''}</a>`).join('')}</div>`).join('');
  const langs=LANGS.map(x=>`<a href="${path[x]}" hreflang="${x}" lang="${x}"${x===l?' aria-current="true"':''}>${x.toUpperCase()}</a>`).join('');
  const barTitle=cur.slug[l]&&nm(cur,l,'area');
  const home=areas[1].hogueras[0];
@@ -129,7 +129,7 @@ function page(l,a,h){
  <div class="sub" id="bonfire">${esc(barTitle)}</div>
  <div class="gridwrap" id="gridwrap"><nav class="grid" id="grid" aria-label="${T.areas}">${tiles}</nav></div>
  <div class="scroll" aria-hidden="true"><span class="up"></span><span class="th" id="thumb"></span><span class="dn"></span></div>
- <div id="strips">${strips}</div>
+ <div id="strips"><figure class="pv" id="pv" aria-hidden="true"><img id="pvimg" alt="" width="720" height="406" decoding="async"><figcaption id="pvname"></figcaption></figure>${strips}</div>
 </section>
 ${intro}
 <div class="hint"><div id="prompt">${T.selectArea}</div><div><i class="ki d" role="img" aria-label="✥"></i>: ${T.select} <i class="ki a" role="img" aria-label="A"></i>: ${T.done} <i class="ki b" role="img" aria-label="B"></i>: ${T.back} <i class="ki x" role="img" aria-label="X">X</i>: ${T.mapShort}</div></div>
