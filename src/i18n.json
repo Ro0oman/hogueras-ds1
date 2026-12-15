@@ -11,7 +11,7 @@
   "bonfireTitle": "Hoguera {b} ({a}) – Dark Souls",
   "bonfireDescHow": "Cómo llegar a la hoguera {b} de {a} en Dark Souls Remastered: ruta y datos.",
   "bonfireDesc": "Hoguera {b} de {a} en Dark Souls Remastered (n.º {n} de {t}): datos y enlace a la wiki.",
-  "selectArea": "Selecciona la zona.",
+  "selectArea": "Selecciona una zona",
   "selectBonfire": "Selecciona la hoguera a la que viajar.",
   "select": "Seleccionar",
   "done": "OK",
@@ -93,7 +93,10 @@
   "siteDs1": "Dark Souls",
   "siteDs2": "Dark Souls II",
   "menuTitle": "Viajar",
-  "litLabel": "Encendidas"
+  "litLabel": "Encontradas",
+  "changeArea": "Cambiar zona",
+  "prevArea": "Zona anterior",
+  "nextArea": "Zona siguiente"
  },
  "en": {
   "locale": "en_US",
@@ -189,6 +192,9 @@
   "siteDs1": "Dark Souls",
   "siteDs2": "Dark Souls II",
   "menuTitle": "Travel",
-  "litLabel": "Lit"
+  "litLabel": "Found",
+  "changeArea": "Change area",
+  "prevArea": "Previous area",
+  "nextArea": "Next area"
  }
 }

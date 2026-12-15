@@ -175,12 +175,20 @@ document.addEventListener('click',e=>{
 document.addEventListener('keydown',e=>{
  if(e.target.tagName==='INPUT'||e.metaKey||e.ctrlKey||e.altKey)return;
  if(e.key==='Escape'&&$('top').classList.contains('open')){$('top').classList.remove('open');$('menub').setAttribute('aria-expanded','false');e.stopImmediatePropagation();return}
- if((e.key==='e'||e.key==='E')&&!$('detail').hidden){toggleLit($('detail').querySelector('.litbtn')?.dataset.lit);e.preventDefault()}
+ const key=e.key.toLowerCase(),inDetail=!$('detail').hidden,inMap=!RO.hidden;
+ if(inDetail&&key==='e'){toggleLit($('detail').querySelector('.litbtn')?.dataset.lit);e.preventDefault();return}
+ if(!inDetail&&!inMap&&(key==='q'||key==='e')){focus='grid';bi=-1;setArea(ai+(key==='q'?-1:1));T(ai).focus({preventScroll:true});e.preventDefault();return}
+ if(key==='l'){const o=document.querySelector('.langs a:not([aria-current])');if(o){e.preventDefault();location.href=o.href}return}
+ if(key==='j'){$('mute').click();e.preventDefault();return}
+ if(key==='f'){$('file').click();e.preventDefault();return}
+ if(key==='t'){const id=inDetail?$('detail').querySelector('.litbtn')?.dataset.lit:(focus==='strip'&&bi>=0?bfs()[bi]?.dataset.id:null);if(id){toggleLit(id);e.preventDefault()}return}
 },true);
 document.addEventListener('click',e=>{
  const a=e.target.closest('a.tile,a.bf,#detail a.nav');if(a&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey&&e.button===0){e.preventDefault();
   if(a.matches('a.tile')){const i=tiles.indexOf(a);if($('detail').hidden){focus='grid';setArea(i);history.replaceState(null,'',a.href);setMeta(a.dataset.title,a.dataset.desc,a.href);swapLang(JSON.parse(a.dataset.x))}else go(a.href,'replace')}
   else go(a.href,a.matches('a.bf')?true:'replace')}
+ if(e.target.closest('#tprev')){focus='grid';bi=-1;setArea(ai-1);return}
+ if(e.target.closest('#tnext')){focus='grid';bi=-1;setArea(ai+1);return}
  const po=e.target.closest('#pvopen');if(po){e.preventDefault();go(po.getAttribute('href'));return}
  if(e.target.closest('#close')||e.target.id==='dim')closeDetail();
  const v=e.target.closest('[data-yt]');if(v){tr('video-play',{...pathInfo(),t:+v.dataset.t||0});if(playing)stop();const f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+v.dataset.yt+'?autoplay=1&rel=0'+(v.dataset.t?'&start='+v.dataset.t:'');f.allow='autoplay;encrypted-media;fullscreen';f.allowFullscreen=true;f.title=v.dataset.title;(v.closest('.video')||v).classList.add('on');v.replaceWith(f)}
