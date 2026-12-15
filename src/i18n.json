@@ -85,7 +85,13 @@
   "travelNo": "Solo a pie",
   "travelHelp": "Destino de viaje con la Orbe del señor",
   "noTravelHelp": "No es destino de viaje: se llega a pie",
-  "travelBadge": "viaje"
+  "travelBadge": "viaje",
+  "moreSites": "Más hogueras y proyectos",
+  "myWeb": "Mi web personal",
+  "openCard": "Abrir la ficha completa",
+  "pvNote": "Captura de la guía de la wiki: las flechas señalan el camino.",
+  "siteDs1": "Dark Souls",
+  "siteDs2": "Dark Souls II"
  },
  "en": {
   "locale": "en_US",
@@ -173,6 +179,12 @@
   "travelNo": "On foot only",
   "travelHelp": "Warp destination with the Lordvessel",
   "noTravelHelp": "Not a warp destination: reach it on foot",
-  "travelBadge": "warp"
+  "travelBadge": "warp",
+  "moreSites": "More bonfires & projects",
+  "myWeb": "My personal website",
+  "openCard": "Open the full page",
+  "pvNote": "Screenshot from the wiki guide: the arrows point the way.",
+  "siteDs1": "Dark Souls",
+  "siteDs2": "Dark Souls II"
  }
 }
