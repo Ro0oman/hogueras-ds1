@@ -266,3 +266,20 @@ dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 14px;margin:0;font
 @media(max-width:1500px){.sites span{display:none}}
 @media(min-width:761px) and (max-width:1240px){.sites{top:58px}main{margin-top:108px;height:max(440px,calc(100dvh - 206px))}}
 @media(max-aspect-ratio:1/1),(max-width:760px){.sites{position:static;margin:12px 12px 0}.sites span{display:inline}}
+
+/* ===== fondo texturizado de los menús del DS1: textura recortada de una captura del menú del juego (public/img/textura.webp, en espejo para repetirse sin costuras) + grano fino, doble filete y esquinas doradas ===== */
+:root{
+ --grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)' opacity='.1'/%3E%3C/svg%3E");
+ --mottle:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.008 .07' numOctaves='3' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23m)' opacity='.13'/%3E%3C/svg%3E");
+ --tex:var(--grain),url(/img/textura.webp) 0 0/1020px auto,#151413;
+}
+.panel{background:var(--tex);-webkit-backdrop-filter:none;backdrop-filter:none}
+.panel::before{content:"";position:absolute;inset:6px;border:1px solid rgba(196,186,156,.24);pointer-events:none}
+.panel::after{content:"";position:absolute;inset:3px;pointer-events:none;
+ background:linear-gradient(var(--gold),var(--gold)) left top/16px 2px no-repeat,linear-gradient(var(--gold),var(--gold)) left top/2px 16px no-repeat,
+  linear-gradient(var(--gold),var(--gold)) right top/16px 2px no-repeat,linear-gradient(var(--gold),var(--gold)) right top/2px 16px no-repeat,
+  linear-gradient(var(--gold),var(--gold)) left bottom/16px 2px no-repeat,linear-gradient(var(--gold),var(--gold)) left bottom/2px 16px no-repeat,
+  linear-gradient(var(--gold),var(--gold)) right bottom/16px 2px no-repeat,linear-gradient(var(--gold),var(--gold)) right bottom/2px 16px no-repeat}
+#detail{background:var(--tex)}
+#routes{background:linear-gradient(rgba(10,9,8,.5),rgba(10,9,8,.5)),var(--tex)}
+.gridwrap,#strips,.pv{background:rgba(0,0,0,.38)}
