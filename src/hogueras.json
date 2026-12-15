@@ -1,0 +1,572 @@
+{
+ "juego": "Dark Souls (Remastered, con Artorias of the Abyss)",
+ "generado": "2026-12-15",
+ "total_hogueras": 43,
+ "total_juego_base": 38,
+ "total_dlc": 5,
+ "total_viaje": 21,
+ "notas": [
+  "Se listan todas las hogueras en las que se puede descansar. Solo a 21 se puede viajar con la Orbe del señor (marcadas «viaje»); el resto se descubren a pie.",
+  "En Dark Souls solo se viaja entre hogueras concretas y únicamente tras conseguir la Orbe del señor en Anor Londo; desde las hogueras del Mundo pintado y de la celda de los Archivos no se puede viajar.",
+  "No se incluyen el Altar de Enlace de Fuego (donde se coloca la Orbe) ni el Horno de la Primera Llama: no se puede descansar en ellos.",
+  "Los nombres de hogueras sin equivalente oficial verificado (por ejemplo «Taller de Vamos») son traducción nuestra."
+ ],
+ "fuentes": [
+  "https://darksouls.wikidot.com/bonfires",
+  "https://darksouls.wiki.fextralife.com/Bonfire",
+  "https://www.eliteguias.com/guias/d/dksl/dark-souls-p77.php"
+ ],
+ "areas": [
+  {
+   "id": "undead-asylum",
+   "orden": 1,
+   "area_es": "Refugio de los no muertos",
+   "area_en": "Undead Asylum",
+   "dlc": null,
+   "nota": "Zona del tutorial. Sus dos hogueras no son destino de viaje.",
+   "hogueras": [
+    {
+     "id": "undead-asylum--courtyard",
+     "orden": 1,
+     "nombre_es": "Patio",
+     "nombre_en": "Courtyard",
+     "viaje": false
+    },
+    {
+     "id": "undead-asylum--after-the-boss",
+     "orden": 2,
+     "nombre_es": "Tras el jefe",
+     "nombre_en": "After the Boss",
+     "viaje": false
+    }
+   ]
+  },
+  {
+   "id": "firelink-shrine",
+   "orden": 2,
+   "area_es": "Santuario de Enlace de Fuego",
+   "area_en": "Firelink Shrine",
+   "dlc": null,
+   "nota": "El centro del juego: desde aquí salen casi todos los caminos.",
+   "hogueras": [
+    {
+     "id": "firelink-shrine--firelink-shrine",
+     "orden": 3,
+     "nombre_es": "Santuario de Enlace de Fuego",
+     "nombre_en": "Firelink Shrine",
+     "viaje": true
+    }
+   ]
+  },
+  {
+   "id": "undead-burg",
+   "orden": 3,
+   "area_es": "Burgo de los no muertos",
+   "area_en": "Undead Burg",
+   "dlc": null,
+   "nota": "",
+   "hogueras": [
+    {
+     "id": "undead-burg--undead-burg",
+     "orden": 4,
+     "nombre_es": "Burgo de los no muertos",
+     "nombre_en": "Undead Burg",
+     "viaje": false
+    },
+    {
+     "id": "undead-burg--sunlight-altar",
+     "orden": 5,
+     "nombre_es": "Altar de la luz solar",
+     "nombre_en": "Sunlight Altar",
+     "viaje": true
+    }
+   ]
+  },
+  {
+   "id": "undead-parish",
+   "orden": 4,
+   "area_es": "Parroquia de los no muertos",
+   "area_en": "Undead Parish",
+   "dlc": null,
+   "nota": "",
+   "hogueras": [
+    {
+     "id": "undead-parish--undead-parish",
+     "orden": 6,
+     "nombre_es": "Parroquia de los no muertos",
+     "nombre_en": "Undead Parish",
+     "viaje": true
+    }
+   ]
+  },
+  {
+   "id": "darkroot-garden",
+   "orden": 5,
+   "area_es": "Jardín Tenebroso",
+   "area_en": "Darkroot Garden",
+   "dlc": null,
+   "nota": "Zona opcional.",
+   "hogueras": [
+    {
+     "id": "darkroot-garden--darkroot-garden",
+     "orden": 7,
+     "nombre_es": "Jardín Tenebroso",
+     "nombre_en": "Darkroot Garden",
+     "viaje": false
+    }
+   ]
+  },
+  {
+   "id": "darkroot-basin",
+   "orden": 6,
+   "area_es": "Cuenca Tenebrosa",
+   "area_en": "Darkroot Basin",
+   "dlc": null,
+   "nota": "Zona opcional.",
+   "hogueras": [
+    {
+     "id": "darkroot-basin--darkroot-basin",
+     "orden": 8,
+     "nombre_es": "Cuenca Tenebrosa",
+     "nombre_en": "Darkroot Basin",
+     "viaje": false
+    }
+   ]
+  },
+  {
+   "id": "the-depths",
+   "orden": 7,
+   "area_es": "Profundidades",
+   "area_en": "The Depths",
+   "dlc": null,
+   "nota": "",
+   "hogueras": [
+    {
+     "id": "the-depths--the-depths",
+     "orden": 9,
+     "nombre_es": "Profundidades",
+     "nombre_en": "The Depths",
+     "viaje": true
+    }
+   ]
+  },
+  {
+   "id": "blighttown",
+   "orden": 8,
+   "area_es": "Ciudad Infestada",
+   "area_en": "Blighttown",
+   "dlc": null,
+   "nota": "",
+   "hogueras": [
+    {
+     "id": "blighttown--catwalk",
+     "orden": 10,
+     "nombre_es": "Pasarela",
+     "nombre_en": "Catwalk",
+     "viaje": false
+    },
+    {
+     "id": "blighttown--swamp",
+     "orden": 11,
+     "nombre_es": "Pantano",
+     "nombre_en": "Swamp",
+     "viaje": false
+    }
+   ]
+  },
+  {
+   "id": "quelaags-domain",
+   "orden": 9,
+   "area_es": "Dominios de Quelaag",
+   "area_en": "Quelaag's Domain",
+   "dlc": null,
+   "nota": "",
+   "hogueras": [
+    {
+     "id": "quelaags-domain--daughter-of-chaos",
+     "orden": 12,
+     "nombre_es": "Hija del Caos",
+     "nombre_en": "Daughter of Chaos",
+     "viaje": true
+    }
+   ]
+  },
+  {
+   "id": "sens-fortress",
+   "orden": 10,
+   "area_es": "Fortaleza de Sen",
+   "area_en": "Sen's Fortress",
+   "dlc": null,
+   "nota": "",
+   "hogueras": [
+    {
+     "id": "sens-fortress--sens-fortress",
+     "orden": 13,
+     "nombre_es": "Fortaleza de Sen",
+     "nombre_en": "Sen's Fortress",
+     "viaje": false
+    }
+   ]
+  },
+  {
+   "id": "anor-londo",
+   "orden": 11,
+   "area_es": "Anor Londo",
+   "area_en": "Anor Londo",
+   "dlc": null,
+   "nota": "",
+   "hogueras": [
+    {
+     "id": "anor-londo--anor-londo",
+     "orden": 14,
+     "nombre_es": "Anor Londo",
+     "nombre_en": "Anor Londo",
+     "viaje": true
+    },
+    {
+     "id": "anor-londo--darkmoon-tomb",
+     "orden": 15,
+     "nombre_es": "Tumba de la Luna Oscura",
+     "nombre_en": "Darkmoon Tomb",
+     "viaje": true
+    },
+    {
+     "id": "anor-londo--residence",
+     "orden": 16,
+     "nombre_es": "Residencia",
+     "nombre_en": "Residence",
+     "viaje": false
+    },
+    {
+     "id": "anor-londo--chamber-of-the-princess",
+     "orden": 17,
+     "nombre_es": "Cámara de la princesa",
+     "nombre_en": "Chamber of the Princess",
+     "viaje": true
+    }
+   ]
+  },
+  {
+   "id": "painted-world-of-ariamis",
+   "orden": 12,
+   "area_es": "Mundo pintado de Ariamis",
+   "area_en": "Painted World of Ariamis",
+   "dlc": null,
+   "nota": "Zona opcional. Desde aquí no se puede volver a Anor Londo hasta terminarla.",
+   "hogueras": [
+    {
+     "id": "painted-world-of-ariamis--painted-world-of-ariamis",
+     "orden": 18,
+     "nombre_es": "Mundo pintado de Ariamis",
+     "nombre_en": "Painted World of Ariamis",
+     "viaje": true
+    }
+   ]
+  },
+  {
+   "id": "the-great-hollow",
+   "orden": 13,
+   "area_es": "El gran Hueco",
+   "area_en": "The Great Hollow",
+   "dlc": null,
+   "nota": "Zona opcional.",
+   "hogueras": [
+    {
+     "id": "the-great-hollow--the-great-hollow",
+     "orden": 19,
+     "nombre_es": "El gran Hueco",
+     "nombre_en": "The Great Hollow",
+     "viaje": false
+    }
+   ]
+  },
+  {
+   "id": "ash-lake",
+   "orden": 14,
+   "area_es": "Lago de la Ceniza",
+   "area_en": "Ash Lake",
+   "dlc": null,
+   "nota": "Zona opcional.",
+   "hogueras": [
+    {
+     "id": "ash-lake--ash-lake",
+     "orden": 20,
+     "nombre_es": "Lago de la Ceniza",
+     "nombre_en": "Ash Lake",
+     "viaje": false
+    },
+    {
+     "id": "ash-lake--stone-dragon",
+     "orden": 21,
+     "nombre_es": "Dragón de piedra",
+     "nombre_en": "Stone Dragon",
+     "viaje": true
+    }
+   ]
+  },
+  {
+   "id": "the-dukes-archives",
+   "orden": 15,
+   "area_es": "Los Archivos del Duque",
+   "area_en": "The Duke's Archives",
+   "dlc": null,
+   "nota": "",
+   "hogueras": [
+    {
+     "id": "the-dukes-archives--prison-cell",
+     "orden": 22,
+     "nombre_es": "Celda de la prisión",
+     "nombre_en": "Prison Cell",
+     "viaje": false
+    },
+    {
+     "id": "the-dukes-archives--before-seath",
+     "orden": 23,
+     "nombre_es": "Antes de Seath",
+     "nombre_en": "Before Seath",
+     "viaje": false
+    },
+    {
+     "id": "the-dukes-archives--balcony",
+     "orden": 24,
+     "nombre_es": "Balcón",
+     "nombre_en": "Balcony",
+     "viaje": true
+    }
+   ]
+  },
+  {
+   "id": "crystal-cave",
+   "orden": 16,
+   "area_es": "Cueva de cristal",
+   "area_en": "Crystal Cave",
+   "dlc": null,
+   "nota": "",
+   "hogueras": [
+    {
+     "id": "crystal-cave--crystal-cave",
+     "orden": 25,
+     "nombre_es": "Cueva de cristal",
+     "nombre_en": "Crystal Cave",
+     "viaje": true
+    }
+   ]
+  },
+  {
+   "id": "the-catacombs",
+   "orden": 17,
+   "area_es": "Catacumbas",
+   "area_en": "The Catacombs",
+   "dlc": null,
+   "nota": "",
+   "hogueras": [
+    {
+     "id": "the-catacombs--entrance",
+     "orden": 26,
+     "nombre_es": "Entrada",
+     "nombre_en": "Entrance",
+     "viaje": false
+    },
+    {
+     "id": "the-catacombs--illusory-wall",
+     "orden": 27,
+     "nombre_es": "Pared ilusoria",
+     "nombre_en": "Illusory Wall",
+     "viaje": false
+    },
+    {
+     "id": "the-catacombs--vamos",
+     "orden": 28,
+     "nombre_es": "Taller de Vamos",
+     "nombre_en": "Vamos' Workshop",
+     "viaje": true
+    }
+   ]
+  },
+  {
+   "id": "tomb-of-the-giants",
+   "orden": 18,
+   "area_es": "Tumba de los gigantes",
+   "area_en": "Tomb of the Giants",
+   "dlc": null,
+   "nota": "Zona a oscuras: sin la calavera o la lámpara cuesta ver el suelo.",
+   "hogueras": [
+    {
+     "id": "tomb-of-the-giants--patches",
+     "orden": 29,
+     "nombre_es": "Junto a Patches",
+     "nombre_en": "By Patches",
+     "viaje": true
+    },
+    {
+     "id": "tomb-of-the-giants--middle",
+     "orden": 30,
+     "nombre_es": "Zona media",
+     "nombre_en": "Middle",
+     "viaje": false
+    },
+    {
+     "id": "tomb-of-the-giants--altar-of-the-gravelord",
+     "orden": 31,
+     "nombre_es": "Altar del Señor de las Tumbas",
+     "nombre_en": "Altar of the Gravelord",
+     "viaje": true
+    }
+   ]
+  },
+  {
+   "id": "demon-ruins",
+   "orden": 19,
+   "area_es": "Ruinas de los Demonios",
+   "area_en": "Demon Ruins",
+   "dlc": null,
+   "nota": "",
+   "hogueras": [
+    {
+     "id": "demon-ruins--entrance",
+     "orden": 32,
+     "nombre_es": "Entrada",
+     "nombre_en": "Entrance",
+     "viaje": false
+    },
+    {
+     "id": "demon-ruins--staircase",
+     "orden": 33,
+     "nombre_es": "Escalera",
+     "nombre_en": "Staircase",
+     "viaje": false
+    },
+    {
+     "id": "demon-ruins--lower",
+     "orden": 34,
+     "nombre_es": "Zona baja",
+     "nombre_en": "Lower Ruins",
+     "viaje": false
+    }
+   ]
+  },
+  {
+   "id": "lost-izalith",
+   "orden": 20,
+   "area_es": "Izalith perdida",
+   "area_en": "Lost Izalith",
+   "dlc": null,
+   "nota": "Recomendable llevar el Anillo calcinado naranja para cruzar la lava.",
+   "hogueras": [
+    {
+     "id": "lost-izalith--lava-pits",
+     "orden": 35,
+     "nombre_es": "Fosos de lava",
+     "nombre_en": "Lava Pits",
+     "viaje": false
+    },
+    {
+     "id": "lost-izalith--illusory-wall",
+     "orden": 36,
+     "nombre_es": "Pared ilusoria",
+     "nombre_en": "Illusory Wall",
+     "viaje": false
+    },
+    {
+     "id": "lost-izalith--heart-of-chaos",
+     "orden": 37,
+     "nombre_es": "Corazón del Caos",
+     "nombre_en": "Heart of Chaos",
+     "viaje": false
+    }
+   ]
+  },
+  {
+   "id": "the-abyss",
+   "orden": 21,
+   "area_es": "El Abismo",
+   "area_en": "The Abyss",
+   "dlc": null,
+   "nota": "",
+   "hogueras": [
+    {
+     "id": "the-abyss--the-abyss",
+     "orden": 38,
+     "nombre_es": "El Abismo",
+     "nombre_en": "The Abyss",
+     "viaje": true
+    }
+   ]
+  },
+  {
+   "id": "sanctuary-garden",
+   "orden": 22,
+   "area_es": "Jardín del Santuario",
+   "area_en": "Sanctuary Garden",
+   "dlc": "Artorias of the Abyss",
+   "nota": "",
+   "hogueras": [
+    {
+     "id": "sanctuary-garden--sanctuary-garden",
+     "orden": 39,
+     "nombre_es": "Jardín del Santuario",
+     "nombre_en": "Sanctuary Garden",
+     "viaje": true
+    }
+   ]
+  },
+  {
+   "id": "oolacile-sanctuary",
+   "orden": 23,
+   "area_es": "Santuario de Oolacile",
+   "area_en": "Oolacile Sanctuary",
+   "dlc": "Artorias of the Abyss",
+   "nota": "",
+   "hogueras": [
+    {
+     "id": "oolacile-sanctuary--oolacile-sanctuary",
+     "orden": 40,
+     "nombre_es": "Santuario de Oolacile",
+     "nombre_en": "Oolacile Sanctuary",
+     "viaje": true
+    }
+   ]
+  },
+  {
+   "id": "oolacile-township",
+   "orden": 24,
+   "area_es": "Ciudad de Oolacile",
+   "area_en": "Oolacile Township",
+   "dlc": "Artorias of the Abyss",
+   "nota": "",
+   "hogueras": [
+    {
+     "id": "oolacile-township--oolacile-township",
+     "orden": 41,
+     "nombre_es": "Ciudad de Oolacile",
+     "nombre_en": "Oolacile Township",
+     "viaje": true
+    },
+    {
+     "id": "oolacile-township--dungeon",
+     "orden": 42,
+     "nombre_es": "Mazmorras",
+     "nombre_en": "Dungeon",
+     "viaje": true
+    }
+   ]
+  },
+  {
+   "id": "chasm-of-the-abyss",
+   "orden": 25,
+   "area_es": "Sima del Abismo",
+   "area_en": "Chasm of the Abyss",
+   "dlc": "Artorias of the Abyss",
+   "nota": "",
+   "hogueras": [
+    {
+     "id": "chasm-of-the-abyss--chasm-of-the-abyss",
+     "orden": 43,
+     "nombre_es": "Sima del Abismo",
+     "nombre_en": "Chasm of the Abyss",
+     "viaje": true
+    }
+   ]
+  }
+ ]
+}

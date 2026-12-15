@@ -1,0 +1,733 @@
+{
+ "undead-asylum--courtyard": {
+  "from": null,
+  "req": [
+   "",
+   ""
+  ],
+  "jefe": [
+   "",
+   ""
+  ],
+  "ruta": [
+   "Es la primera hoguera del juego, en el tramo inicial del Refugio, tras escapar de la celda con la ayuda de Oscar. Todavía no se puede descansar en ella hasta llegar.",
+   "The first bonfire of the game, in the opening stretch of the Asylum after escaping your cell with Oscar's help."
+  ],
+  "opt": false,
+  "conf": "b"
+ },
+ "undead-asylum--after-the-boss": {
+  "from": "undead-asylum--courtyard",
+  "req": [
+   "",
+   ""
+  ],
+  "jefe": [
+   "Demonio del Refugio",
+   "Asylum Demon"
+  ],
+  "ruta": [
+   "Está pasado el Demonio del Refugio, en el camino hacia la salida. El cuervo te lleva de aquí al Santuario de Enlace de Fuego.",
+   "Past the Asylum Demon, on the way to the exit. The giant crow carries you from here to Firelink Shrine."
+  ],
+  "opt": false,
+  "conf": "b"
+ },
+ "firelink-shrine--firelink-shrine": {
+  "from": "undead-asylum--after-the-boss",
+  "req": [
+   "",
+   ""
+  ],
+  "jefe": [
+   "",
+   ""
+  ],
+  "ruta": [
+   "El cuervo del Refugio te deja justo antes de esta hoguera. Es el punto central al que vuelves una y otra vez, y el único al que siempre se puede viajar tras conseguir la Orbe del señor.",
+   "The Asylum crow drops you right before this bonfire. It is the hub you keep returning to, and the one place you can always warp to once you have the Lordvessel."
+  ],
+  "opt": false,
+  "conf": "a"
+ },
+ "undead-burg--undead-burg": {
+  "from": "firelink-shrine--firelink-shrine",
+  "req": [
+   "",
+   ""
+  ],
+  "jefe": [
+   "",
+   ""
+  ],
+  "ruta": [
+   "Desde el Santuario entra en el Burgo, mata a los esqueletos del principio y ve avanzando hasta la sala central. La hoguera está tras acabar con el arquero hueco de esa zona.",
+   "From the Shrine enter the Burg, deal with the skeletons at the start and work up to the central room. The bonfire is there once the hollow archer is down."
+  ],
+  "opt": false,
+  "conf": "m"
+ },
+ "undead-burg--sunlight-altar": {
+  "from": "undead-burg--undead-burg",
+  "req": [
+   "",
+   ""
+  ],
+  "jefe": [
+   "Dragón del puente (Hellkite)",
+   "Bridge Hellkite Drake"
+  ],
+  "ruta": [
+   "Cruza el puente del Burgo superior, donde te espera el dragón (puedes correr hasta el otro lado). La hoguera está a continuación; cerca queda el altar del pacto Guerrero de la luz solar.",
+   "Cross the Upper Burg bridge where the drake waits (you can simply run past). The bonfire is just beyond; the Warrior of Sunlight covenant altar is close by."
+  ],
+  "opt": true,
+  "conf": "m"
+ },
+ "undead-parish--undead-parish": {
+  "from": "undead-burg--sunlight-altar",
+  "req": [
+   "",
+   ""
+  ],
+  "jefe": [
+   "",
+   ""
+  ],
+  "ruta": [
+   "Pasado el puente del Burgo llegas a la Parroquia. La hoguera está junto a la estatua, cerca del herrero Andre. Aquí se toca la primera campana del despertar, en la iglesia.",
+   "Past the Burg bridge you reach the Parish. The bonfire is by the statue, near Andre the blacksmith. The first Bell of Awakening is rung in the church here."
+  ],
+  "opt": false,
+  "conf": "m"
+ },
+ "darkroot-garden--darkroot-garden": {
+  "from": "undead-parish--undead-parish",
+  "req": [
+   "",
+   ""
+  ],
+  "jefe": [
+   "",
+   ""
+  ],
+  "ruta": [
+   "Desde Andre baja por las escaleras siguientes (puedes esquivar al Demonio de Titanita). La hoguera está tras una pared ilusoria junto a la puerta del escudo de Artorias.",
+   "Go down the stairs past Andre (you can skip the Titanite Demon). The bonfire is behind an illusory wall next to the Crest of Artorias door."
+  ],
+  "opt": true,
+  "conf": "m"
+ },
+ "darkroot-basin--darkroot-basin": {
+  "from": "darkroot-garden--darkroot-garden",
+  "req": [
+   "",
+   ""
+  ],
+  "jefe": [
+   "",
+   ""
+  ],
+  "ruta": [
+   "Sigue por el Jardín Tenebroso hasta la cuenca. La hoguera está en un túnel que lleva al ascensor del Valle de Dragones. También se llega desde el Burgo con la llave maestra.",
+   "Continue through Darkroot Garden into the basin. The bonfire sits in the tunnel leading to the Valley of Drakes elevator. You can also come from the Burg with the Master Key."
+  ],
+  "opt": true,
+  "conf": "m"
+ },
+ "the-depths--the-depths": {
+  "from": "undead-burg--undead-burg",
+  "req": [
+   "Llave de las Profundidades",
+   "Depths Key"
+  ],
+  "jefe": [
+   "Demonio de Aries",
+   "Capra Demon"
+  ],
+  "ruta": [
+   "Baja a los niveles inferiores del Burgo y derrota al Demonio de Aries. Con la llave que suelta abres la puerta de las Profundidades; la hoguera está justo pasada la puerta de los limos.",
+   "Drop into the lower Burg and defeat the Capra Demon. The key it drops opens the Depths door; the bonfire is just past the slime door."
+  ],
+  "opt": false,
+  "conf": "m"
+ },
+ "blighttown--catwalk": {
+  "from": "the-depths--the-depths",
+  "req": [
+   "",
+   ""
+  ],
+  "jefe": [
+   "",
+   ""
+  ],
+  "ruta": [
+   "Entra desde las Profundidades por el pasaje de Domhnall y baja por las pasarelas oscilantes; la hoguera está en una de ellas.",
+   "Enter from the Depths past Domhnall and descend the swaying catwalks; the bonfire sits on one of them."
+  ],
+  "opt": false,
+  "conf": "m"
+ },
+ "blighttown--swamp": {
+  "from": "blighttown--catwalk",
+  "req": [
+   "",
+   ""
+  ],
+  "jefe": [
+   "",
+   ""
+  ],
+  "ruta": [
+   "Sigue bajando hasta el pantano. La hoguera está en un túnel (un desagüe) cerca del ascensor.",
+   "Keep descending to the swamp. The bonfire is inside a drain tunnel near the elevator."
+  ],
+  "opt": false,
+  "conf": "m"
+ },
+ "quelaags-domain--daughter-of-chaos": {
+  "from": "blighttown--swamp",
+  "req": [
+   "",
+   ""
+  ],
+  "jefe": [
+   "Quelaag, la Bruja del Caos",
+   "Chaos Witch Quelaag"
+  ],
+  "ruta": [
+   "Tras derrotar a Quelaag, la hoguera de su hermana está tras una pared ilusoria bajo la campana. Aquí suena la segunda campana del despertar.",
+   "After beating Quelaag, her sister's bonfire is behind an illusory wall beneath the bell. The second Bell of Awakening is rung here."
+  ],
+  "opt": false,
+  "conf": "m"
+ },
+ "sens-fortress--sens-fortress": {
+  "from": "undead-parish--undead-parish",
+  "req": [
+   "Las dos campanas del despertar",
+   "Both Bells of Awakening"
+  ],
+  "jefe": [
+   "",
+   ""
+  ],
+  "ruta": [
+   "Con las dos campanas tocadas se abre el portón de la Parroquia. La hoguera aparece al saltar el segundo balcón mientras huyes del gigante que lanza bombas.",
+   "With both bells rung, the Parish gate opens. The bonfire appears after jumping off the second balcony while fleeing the bomb-throwing giant."
+  ],
+  "opt": false,
+  "conf": "m"
+ },
+ "anor-londo--anor-londo": {
+  "from": "sens-fortress--sens-fortress",
+  "req": [
+   "",
+   ""
+  ],
+  "jefe": [
+   "Gólem de hierro",
+   "Iron Golem"
+  ],
+  "ruta": [
+   "Tras vencer al Gólem de hierro en lo alto de la Fortaleza eres llevado a Anor Londo. La hoguera está bajando de la gran sala abierta.",
+   "After defeating the Iron Golem atop the Fortress you are carried to Anor Londo. The bonfire is downstairs from the large open area."
+  ],
+  "opt": false,
+  "conf": "m"
+ },
+ "anor-londo--darkmoon-tomb": {
+  "from": "anor-londo--anor-londo",
+  "req": [
+   "",
+   ""
+  ],
+  "jefe": [
+   "",
+   ""
+  ],
+  "ruta": [
+   "En la sala de las estatuas junto a la escalera de caracol. Allí se une el pacto Hoja de la Luna Oscura.",
+   "In the statue room near the spiral staircase, where the Blade of the Darkmoon covenant is joined."
+  ],
+  "opt": true,
+  "conf": "m"
+ },
+ "anor-londo--residence": {
+  "from": "anor-londo--anor-londo",
+  "req": [
+   "",
+   ""
+  ],
+  "jefe": [
+   "",
+   ""
+  ],
+  "ruta": [
+   "En una sala con chimenea, en una habitación lateral justo bajo el Demonio de Titanita.",
+   "In a fireplace room, a side chamber just below the Titanite Demon."
+  ],
+  "opt": false,
+  "conf": "m"
+ },
+ "anor-londo--chamber-of-the-princess": {
+  "from": "anor-londo--residence",
+  "req": [
+   "",
+   ""
+  ],
+  "jefe": [
+   "Ornstein y Smough",
+   "Ornstein & Smough"
+  ],
+  "ruta": [
+   "Tras derrotar a Ornstein y Smough accedes a la cámara de la princesa, con la hoguera y el pacto de la Guardia de la princesa.",
+   "After defeating Ornstein and Smough you enter the Princess's chamber, with the bonfire and the Princess's Guard covenant."
+  ],
+  "opt": false,
+  "conf": "m"
+ },
+ "painted-world-of-ariamis--painted-world-of-ariamis": {
+  "from": "anor-londo--anor-londo",
+  "req": [
+   "Muñeca peculiar",
+   "Peculiar Doll"
+  ],
+  "jefe": [
+   "",
+   ""
+  ],
+  "ruta": [
+   "Examina el gran cuadro de Anor Londo con la Muñeca peculiar. La hoguera está tras el puente de entrada.",
+   "Examine the large painting in Anor Londo with the Peculiar Doll. The bonfire is after the entrance bridge."
+  ],
+  "opt": true,
+  "conf": "m"
+ },
+ "the-great-hollow--the-great-hollow": {
+  "from": "blighttown--swamp",
+  "req": [
+   "",
+   ""
+  ],
+  "jefe": [
+   "",
+   ""
+  ],
+  "ruta": [
+   "Desde el pantano de la Ciudad Infestada baja por el gran árbol. La hoguera está a la entrada, antes de descender.",
+   "From the Blighttown swamp climb down the giant tree. The bonfire is at the entrance, before the descent."
+  ],
+  "opt": true,
+  "conf": "m"
+ },
+ "ash-lake--ash-lake": {
+  "from": "the-great-hollow--the-great-hollow",
+  "req": [
+   "",
+   ""
+  ],
+  "jefe": [
+   "",
+   ""
+  ],
+  "ruta": [
+   "Tras bajar el árbol del Gran Hueco sales a la playa del lago, donde está la hoguera.",
+   "After descending the Great Hollow tree you step onto the lake beach, where the bonfire is."
+  ],
+  "opt": true,
+  "conf": "m"
+ },
+ "ash-lake--stone-dragon": {
+  "from": "ash-lake--ash-lake",
+  "req": [
+   "",
+   ""
+  ],
+  "jefe": [
+   "",
+   ""
+  ],
+  "ruta": [
+   "Sigue la playa hasta el final: la hoguera está junto al Dragón ancestral y el pacto del Camino del dragón.",
+   "Follow the beach to its end: the bonfire is next to the Ancient Dragon and the Path of the Dragon covenant."
+  ],
+  "opt": true,
+  "conf": "m"
+ },
+ "the-dukes-archives--prison-cell": {
+  "from": "anor-londo--anor-londo",
+  "req": [
+   "",
+   ""
+  ],
+  "jefe": [
+   "",
+   ""
+  ],
+  "ruta": [
+   "Al entrar en los Archivos despiertas encerrado en una celda; la hoguera está junto a donde despiertas. Está aislada: desde ella no se puede viajar.",
+   "Entering the Archives, you wake locked in a cell; the bonfire is beside where you wake. It is isolated: you cannot warp from it."
+  ],
+  "opt": false,
+  "conf": "m"
+ },
+ "the-dukes-archives--before-seath": {
+  "from": "the-dukes-archives--prison-cell",
+  "req": [
+   "",
+   ""
+  ],
+  "jefe": [
+   "",
+   ""
+  ],
+  "ruta": [
+   "Tras matar al segundo jabalí mecánico, en el camino hacia Seath.",
+   "After killing the second mecha boar, on the way to Seath."
+  ],
+  "opt": false,
+  "conf": "m"
+ },
+ "the-dukes-archives--balcony": {
+  "from": "the-dukes-archives--before-seath",
+  "req": [
+   "",
+   ""
+  ],
+  "jefe": [
+   "",
+   ""
+  ],
+  "ruta": [
+   "En el nivel más bajo, bajo los hechiceros, en un balcón junto a la salida hacia la Cueva de cristal.",
+   "On the lowest level below the casters, on a balcony near the way out to the Crystal Cave."
+  ],
+  "opt": false,
+  "conf": "m"
+ },
+ "crystal-cave--crystal-cave": {
+  "from": "the-dukes-archives--balcony",
+  "req": [
+   "",
+   ""
+  ],
+  "jefe": [
+   "Seath el Descamado",
+   "Seath the Scaleless"
+  ],
+  "ruta": [
+   "Sal de los Archivos y entra por la izquierda del bosque de golems de cristal. La hoguera aparece tras derrotar a Seath.",
+   "Leave the Archives and enter through the left of the crystal golem forest. The bonfire appears after defeating Seath."
+  ],
+  "opt": false,
+  "conf": "m"
+ },
+ "the-catacombs--entrance": {
+  "from": "firelink-shrine--firelink-shrine",
+  "req": [
+   "",
+   ""
+  ],
+  "jefe": [
+   "",
+   ""
+  ],
+  "ruta": [
+   "La entrada está en el cementerio del Santuario de Enlace de Fuego. La hoguera está cerca del primer nigromante.",
+   "The entrance is in Firelink Shrine's graveyard. The bonfire is near the first necromancer."
+  ],
+  "opt": false,
+  "conf": "m"
+ },
+ "the-catacombs--illusory-wall": {
+  "from": "the-catacombs--entrance",
+  "req": [
+   "",
+   ""
+  ],
+  "jefe": [
+   "",
+   ""
+  ],
+  "ruta": [
+   "Escondida tras una pared ilusoria antes del segundo puente giratorio, junto al mecanismo donde encuentras a Patches.",
+   "Hidden by an illusory wall before the second turning bridge, near the contraption where you first meet Patches."
+  ],
+  "opt": false,
+  "conf": "m"
+ },
+ "the-catacombs--vamos": {
+  "from": "the-catacombs--illusory-wall",
+  "req": [
+   "",
+   ""
+  ],
+  "jefe": [
+   "",
+   ""
+  ],
+  "ruta": [
+   "Junto al herrero Vamos. Es la hoguera nueva del Dark Souls Remastered y se puede usar para viajar.",
+   "Next to Vamos the blacksmith. This is the extra bonfire added in Dark Souls Remastered, and it can be warped to."
+  ],
+  "opt": false,
+  "conf": "b"
+ },
+ "tomb-of-the-giants--patches": {
+  "from": "the-catacombs--vamos",
+  "req": [
+   "",
+   ""
+  ],
+  "jefe": [
+   "Molinete",
+   "Pinwheel"
+  ],
+  "ruta": [
+   "Tras vencer a Molinete en las Catacumbas, sube la escalerilla de la esquina. La hoguera está cerca de tu segundo encuentro con Patches.",
+   "After beating Pinwheel in the Catacombs, climb the ladder in the corner. The bonfire is near your second meeting with Patches."
+  ],
+  "opt": false,
+  "conf": "b"
+ },
+ "tomb-of-the-giants--middle": {
+  "from": "tomb-of-the-giants--patches",
+  "req": [
+   "",
+   ""
+  ],
+  "jefe": [
+   "",
+   ""
+  ],
+  "ruta": [
+   "A mitad de la tumba, cerca del segundo esqueleto bestia.",
+   "Midway through the tomb, close to the second skeleton beast."
+  ],
+  "opt": false,
+  "conf": "b"
+ },
+ "tomb-of-the-giants--altar-of-the-gravelord": {
+  "from": "tomb-of-the-giants--middle",
+  "req": [
+   "",
+   ""
+  ],
+  "jefe": [
+   "Nito, Rey del Cementerio",
+   "Gravelord Nito"
+  ],
+  "ruta": [
+   "Tras derrotar a Nito. Aquí se une el pacto Siervo del Señor de las Tumbas.",
+   "After defeating Nito. The Gravelord Servant covenant is joined here."
+  ],
+  "opt": false,
+  "conf": "m"
+ },
+ "demon-ruins--entrance": {
+  "from": "quelaags-domain--daughter-of-chaos",
+  "req": [
+   "",
+   ""
+  ],
+  "jefe": [
+   "",
+   ""
+  ],
+  "ruta": [
+   "Desde los Dominios de Quelaag sube la torre y baja por la escalera de caracol hasta el fondo. La hoguera está nada más entrar.",
+   "From Quelaag's Domain go up the tower and down the spiral stairs to the bottom. The bonfire is right as you enter."
+  ],
+  "opt": false,
+  "conf": "m"
+ },
+ "demon-ruins--staircase": {
+  "from": "demon-ruins--entrance",
+  "req": [
+   "",
+   ""
+  ],
+  "jefe": [
+   "",
+   ""
+  ],
+  "ruta": [
+   "En la ruina de los Demonios Capra, vigilada por un gusano de roca.",
+   "In the ruin with the Capra Demons, guarded by a rockworm."
+  ],
+  "opt": false,
+  "conf": "m"
+ },
+ "demon-ruins--lower": {
+  "from": "demon-ruins--staircase",
+  "req": [
+   "",
+   ""
+  ],
+  "jefe": [
+   "",
+   ""
+  ],
+  "ruta": [
+   "Justo antes del combate con el Demonio ciempiés, debajo del ascensor de la Hija del Caos.",
+   "Just before the Centipede Demon fight, below the Daughter of Chaos elevator."
+  ],
+  "opt": false,
+  "conf": "m"
+ },
+ "lost-izalith--lava-pits": {
+  "from": "demon-ruins--lower",
+  "req": [
+   "Anillo calcinado naranja",
+   "Orange Charred Ring"
+  ],
+  "jefe": [
+   "Demonio ciempiés",
+   "Centipede Demon"
+  ],
+  "ruta": [
+   "Tras derrotar al Demonio ciempiés, ve por el túnel de la izquierda hasta Izalith perdida. Junto a la hoguera está Solaire si lo has ayudado.",
+   "After the Centipede Demon, take the left tunnel into Lost Izalith. Solaire waits by the bonfire if you have helped him."
+  ],
+  "opt": false,
+  "conf": "m"
+ },
+ "lost-izalith--illusory-wall": {
+  "from": "lost-izalith--lava-pits",
+  "req": [
+   "",
+   ""
+  ],
+  "jefe": [
+   "",
+   ""
+  ],
+  "ruta": [
+   "En el campo de lava, en un edificio con pared ilusoria, antes de la gran rama que lleva a la zona superior.",
+   "In the lava field, in a building behind an illusory wall, before the big branch that leads to the upper area."
+  ],
+  "opt": false,
+  "conf": "m"
+ },
+ "lost-izalith--heart-of-chaos": {
+  "from": "lost-izalith--illusory-wall",
+  "req": [
+   "",
+   ""
+  ],
+  "jefe": [
+   "Lecho del Caos",
+   "Bed of Chaos"
+  ],
+  "ruta": [
+   "Aparece tras derrotar al Lecho del Caos, junto al núcleo del jefe.",
+   "Appears after defeating the Bed of Chaos, next to the boss core."
+  ],
+  "opt": false,
+  "conf": "m"
+ },
+ "the-abyss--the-abyss": {
+  "from": "firelink-shrine--firelink-shrine",
+  "req": [
+   "Vaciar las Ruinas de Nuevo Londo",
+   "Drain New Londo Ruins"
+  ],
+  "jefe": [
+   "Cuatro Reyes",
+   "Four Kings"
+  ],
+  "ruta": [
+   "Baja en el ascensor bajo el Santuario hasta Nuevo Londo, vacíalo abriendo la compuerta del Valle de Dragones y llega al Abismo. La hoguera aparece tras vencer a los Cuatro Reyes y se puede usar también sin la Orbe del señor.",
+   "Take the elevator under the Shrine to New Londo, drain it via the Valley of Drakes sluice, and reach the Abyss. The bonfire appears after the Four Kings and works even without the Lordvessel."
+  ],
+  "opt": false,
+  "conf": "m"
+ },
+ "sanctuary-garden--sanctuary-garden": {
+  "from": "darkroot-garden--darkroot-garden",
+  "req": [
+   "Colgante roto",
+   "Broken Pendant"
+  ],
+  "jefe": [
+   "",
+   ""
+  ],
+  "ruta": [
+   "Entrada del DLC. Con el Colgante roto (tras rescatar a Dusk) viajas a Oolacile; la hoguera está justo al llegar.",
+   "DLC entrance. With the Broken Pendant (after rescuing Dusk) you travel to Oolacile; the bonfire is right where you arrive."
+  ],
+  "opt": true,
+  "conf": "b"
+ },
+ "oolacile-sanctuary--oolacile-sanctuary": {
+  "from": "sanctuary-garden--sanctuary-garden",
+  "req": [
+   "",
+   ""
+  ],
+  "jefe": [
+   "Guardián del Santuario",
+   "Sanctuary Guardian"
+  ],
+  "ruta": [
+   "Tras derrotar al Guardián del Santuario, cruza la puerta del fondo. La hoguera está al lado de la mercader Elizabeth, en una zona segura.",
+   "After beating the Sanctuary Guardian, go through the far door. The bonfire is next to the merchant Elizabeth, in a safe area."
+  ],
+  "opt": true,
+  "conf": "m"
+ },
+ "oolacile-township--oolacile-township": {
+  "from": "oolacile-sanctuary--oolacile-sanctuary",
+  "req": [
+   "",
+   ""
+  ],
+  "jefe": [
+   "Artorias",
+   "Knight Artorias"
+  ],
+  "ruta": [
+   "Cruza el Bosque Real y derrota a Artorias; la hoguera está justo después.",
+   "Cross the Royal Wood and defeat Artorias; the bonfire is right after."
+  ],
+  "opt": true,
+  "conf": "m"
+ },
+ "oolacile-township--dungeon": {
+  "from": "oolacile-township--oolacile-township",
+  "req": [
+   "",
+   ""
+  ],
+  "jefe": [
+   "Prisionero encadenado",
+   "Chained Prisoner"
+  ],
+  "ruta": [
+   "Tras derrotar al Prisionero encadenado, baja en el ascensor hasta las mazmorras.",
+   "After beating the Chained Prisoner, take the elevator down to the dungeon."
+  ],
+  "opt": true,
+  "conf": "m"
+ },
+ "chasm-of-the-abyss--chasm-of-the-abyss": {
+  "from": "oolacile-township--dungeon",
+  "req": [
+   "",
+   ""
+  ],
+  "jefe": [
+   "Manus",
+   "Manus, Father of the Abyss"
+  ],
+  "ruta": [
+   "Aparece tras derrotar a Manus, el último jefe del DLC.",
+   "Appears after defeating Manus, the final boss of the DLC."
+  ],
+  "opt": true,
+  "conf": "m"
+ }
+}
