@@ -139,7 +139,7 @@ ${intro}
 <div class="note" id="note">${fmt(T.tagline,{n:total,m:areas.length})} ${T.credits}</div>
 <div id="dim"></div><aside id="detail" role="dialog" aria-label="${esc(h?nm(h,l,'nombre'):'')}"${h?' data-initial':' hidden'}>${h?detail(l,a,h):''}</aside>
 <aside id="routes" aria-label="${T.map}" hidden></aside>
-<audio id="aud" loop preload="none"${existsSync('firelink.mp3')?' src="/firelink.mp3"':''}></audio>
+<audio id="aud" loop preload="none"${existsSync('public/musica.mp3')?' src="/musica.mp3"':''}></audio>
 <script src="/app.js?v=${V.js}" defer></script></body></html>`;
 }
 
@@ -163,5 +163,4 @@ write('index.html',`<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><
 write('404.html',`<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>404</title><meta name="viewport" content="width=device-width,initial-scale=1"><style>body{background:#1a0f07;color:#e8e2d4;font:22px/1.5 Georgia,serif;display:grid;place-items:center;height:100vh;margin:0;text-align:center}a{color:#f6c77a}</style></head><body><p>404 — ???<br><a href="/es/">Hogueras de Lordran</a> · <a href="/en/">Bonfires of Lordran</a></p></body></html>`);
 cpSync('public','dist',{recursive:true});
 cpSync('src/style.css','dist/style.css');cpSync('src/app.js','dist/app.js');
-if(existsSync('firelink.mp3'))cpSync('firelink.mp3','dist/firelink.mp3')
 console.log(`OK: ${urls.length} páginas, ${total} hogueras, ${areas.length} áreas, SITE=${SITE}`);

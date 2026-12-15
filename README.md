@@ -37,9 +37,4 @@ node build.mjs && npx http-server dist -p 8080
 `SITE_URL` cambia el dominio de canónicas y sitemap (por defecto `https://ds1bonfires.romandev.app`).
 
 ## Música
-`firelink.mp3` no se versiona (derechos de Bandai Namco / FromSoftware). Si existe en la raíz al construir, se copia a `dist/`; si no, la web permite cargar un archivo propio.
-
-## Coolify
-Build Pack **Dockerfile** (compila con Node y sirve con nginx), puerto 80.
-
-> Dark Souls y su música son propiedad de FromSoftware / Bandai Namco. Proyecto de fans sin ánimo de lucro. Nombres: Fextralife, Wikidot y EliteGuias. Imágenes: Fextralife.
+«Fantasy: Lament for a Warrior's Soul», de RandomMind, licencia CC0 ([OpenGameArt](https://opengameart.org/content/fantasy-lament-for-a-warriors-soul)). Está recortada a 152 s con entrada y salida suaves y comprimida a 96 kbps en public/musica.mp3. Suena en bucle desde el primer clic o tecla; la web también deja cargar un archivo propio.
