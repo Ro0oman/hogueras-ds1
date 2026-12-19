@@ -1,0 +1,2792 @@
+{
+ "_nota": "Fichas de la wiki interna. Datos resumidos de darksouls.wiki.fextralife.com; imágenes en public/img/wiki/<id>.webp.",
+ "entradas": [
+  {
+   "id": "solaire",
+   "cat": "npc",
+   "es": "Solaire de Astora",
+   "en": "Solaire of Astora",
+   "alias": [
+    "Solaire de Astora",
+    "Solaire of Astora",
+    "Solaire"
+   ],
+   "pagina": "Solaire_of_Astora",
+   "desc": "Caballero alegre que se hizo no muerto a propósito para buscar «su propio sol». Es el aliado más famoso de la saga: se le puede invocar contra muchos jefes y su historia tiene final feliz o trágico según lo que hagas.",
+   "datos": [
+    [
+     "Primera aparición",
+     "Burgo de los no muertos, junto al puente del dragón"
+    ],
+    [
+     "Invocación",
+     "Gárgolas del campanario, Ornstein y Smough, Demonio ciempiés y más"
+    ],
+    [
+     "Gesto",
+     "Praise the Sun"
+    ]
+   ]
+  },
+  {
+   "id": "siegmeyer",
+   "cat": "npc",
+   "es": "Siegmeyer de Catarina",
+   "en": "Siegmeyer of Catarina",
+   "alias": [
+    "Siegmeyer de Catarina",
+    "Siegmeyer of Catarina",
+    "Siegmeyer"
+   ],
+   "pagina": "Siegmeyer_of_Catarina",
+   "desc": "Caballero de Catarina con una armadura que parece una cebolla. Se pasa media aventura sentado pensando, pero es valiente y simpático. Le ayudas en varios puntos de Lordran.",
+   "datos": [
+    [
+     "Primera aparición",
+     "Fortaleza de Sen, ante la puerta cerrada"
+    ],
+    [
+     "Armadura",
+     "Catarina Set"
+    ]
+   ]
+  },
+  {
+   "id": "sieglinde",
+   "cat": "npc",
+   "es": "Sieglinde de Catarina",
+   "en": "Sieglinde of Catarina",
+   "alias": [
+    "Sieglinde de Catarina",
+    "Sieglinde of Catarina",
+    "Sieglinde"
+   ],
+   "pagina": "Sieglinde_of_Catarina",
+   "desc": "Hija de Siegmeyer, que viaja a Lordran buscando a su padre. Termina su historia si completas la de Siegmeyer.",
+   "datos": [
+    [
+     "Primera aparición",
+     "Los Archivos del Duque, atrapada en un gólem de cristal"
+    ]
+   ]
+  },
+  {
+   "id": "lautrec",
+   "cat": "npc",
+   "es": "Lautrec de Carim",
+   "en": "Knight Lautrec of Carim",
+   "alias": [
+    "Lautrec de Carim",
+    "Knight Lautrec of Carim",
+    "Lautrec"
+   ],
+   "pagina": "Knight_Lautrec",
+   "desc": "Caballero de Carim, egoísta y sin escrúpulos. Si lo liberas, más tarde traiciona a la gente del Santuario de Enlace de Fuego. Al matarlo suelta el Ring of Favor and Protection.",
+   "datos": [
+    [
+     "Primera aparición",
+     "Parroquia de los no muertos, encerrado en una celda"
+    ],
+    [
+     "Suelta",
+     "Ring of Favor and Protection"
+    ]
+   ]
+  },
+  {
+   "id": "anastacia",
+   "cat": "npc",
+   "es": "Anastacia de Astora",
+   "en": "Anastacia of Astora",
+   "alias": [
+    "Anastacia de Astora",
+    "Anastacia of Astora",
+    "Anastacia",
+    "Guardiana del fuego"
+   ],
+   "pagina": "Anastacia_of_Astora",
+   "desc": "La guardiana del fuego del Santuario de Enlace de Fuego. Está encerrada bajo el santuario y no habla. Le das almas de guardiana del fuego para mejorar el Estus.",
+   "datos": [
+    [
+     "Ubicación",
+     "Santuario de Enlace de Fuego"
+    ]
+   ]
+  },
+  {
+   "id": "laurentius",
+   "cat": "npc",
+   "es": "Laurentius del Gran Pantano",
+   "en": "Laurentius of the Great Swamp",
+   "alias": [
+    "Laurentius del Gran Pantano",
+    "Laurentius of the Great Swamp",
+    "Laurentius"
+   ],
+   "pagina": "Laurentius_of_the_Great_Swamp",
+   "desc": "Piromántico del Gran Pantano. Si lo rescatas en las Profundidades, se instala en el Santuario de Enlace de Fuego y te enseña piromancias.",
+   "datos": [
+    [
+     "Primera aparición",
+     "Profundidades, atado dentro de un barril"
+    ],
+    [
+     "Enseña",
+     "piromancias y te da la Pyromancy Flame"
+    ]
+   ]
+  },
+  {
+   "id": "quelana",
+   "cat": "npc",
+   "es": "Quelana de Izalith",
+   "en": "Quelana of Izalith",
+   "alias": [
+    "Quelana de Izalith",
+    "Quelana of Izalith",
+    "Quelana"
+   ],
+   "pagina": "Quelana_of_Izalith",
+   "desc": "Una de las hijas de la Bruja de Izalith y la madre de la piromancia. Enseña las piromancias más fuertes a quien tiene la llama bien mejorada.",
+   "datos": [
+    [
+     "Ubicación",
+     "Ciudad Infestada, en el pantano"
+    ],
+    [
+     "Requisito",
+     "Pyromancy Flame +10"
+    ]
+   ]
+  },
+  {
+   "id": "griggs",
+   "cat": "npc",
+   "es": "Griggs de Vinheim",
+   "en": "Griggs of Vinheim",
+   "alias": [
+    "Griggs de Vinheim",
+    "Griggs of Vinheim",
+    "Griggs"
+   ],
+   "pagina": "Griggs_of_Vinheim",
+   "desc": "Hechicero de Vinheim que busca a su maestro Logan. Si lo rescatas, te enseña hechicerías en el Santuario de Enlace de Fuego.",
+   "datos": [
+    [
+     "Primera aparición",
+     "Burgo de los no muertos (parte baja), encerrado en una casa"
+    ],
+    [
+     "Enseña",
+     "hechicerías básicas"
+    ]
+   ]
+  },
+  {
+   "id": "logan",
+   "cat": "npc",
+   "es": "Logan el del gran sombrero",
+   "en": "Big Hat Logan",
+   "alias": [
+    "Logan el del gran sombrero",
+    "Big Hat Logan",
+    "Logan",
+    "Big Hat"
+   ],
+   "pagina": "Big_Hat_Logan",
+   "desc": "Gran maestro de la hechicería, famoso por su sombrero enorme. Vende las hechicerías más fuertes, pero su búsqueda del conocimiento le lleva a la locura.",
+   "datos": [
+    [
+     "Primera aparición",
+     "Fortaleza de Sen, encerrado en una jaula"
+    ],
+    [
+     "Suelta",
+     "Logan's Catalyst"
+    ]
+   ]
+  },
+  {
+   "id": "rhea",
+   "cat": "npc",
+   "es": "Rhea de Thorolund",
+   "en": "Rhea of Thorolund",
+   "alias": [
+    "Rhea de Thorolund",
+    "Rhea of Thorolund",
+    "Reah of Thorolund",
+    "Rhea",
+    "Reah"
+   ],
+   "pagina": "Rhea_of_Thorolund",
+   "desc": "Joven clériga de Thorolund que viaja a Lordran con dos guardias y Petrus. Busca el Rite of Kindling en las Catacumbas. Vende milagros.",
+   "datos": [
+    [
+     "Primera aparición",
+     "Santuario de Enlace de Fuego"
+    ],
+    [
+     "Enseña",
+     "Wrath of the Gods y otros milagros"
+    ]
+   ]
+  },
+  {
+   "id": "petrus",
+   "cat": "npc",
+   "es": "Petrus de Thorolund",
+   "en": "Petrus of Thorolund",
+   "alias": [
+    "Petrus de Thorolund",
+    "Petrus of Thorolund",
+    "Petrus"
+   ],
+   "pagina": "Petrus_of_Thorolund",
+   "desc": "Clérigo de Thorolund que acompaña a Rhea. Es el primer maestro de milagros que encuentras. No te fíes del todo de él.",
+   "datos": [
+    [
+     "Ubicación",
+     "Santuario de Enlace de Fuego"
+    ],
+    [
+     "Enseña",
+     "Heal y otros milagros"
+    ]
+   ]
+  },
+  {
+   "id": "patches",
+   "cat": "npc",
+   "es": "Patches",
+   "en": "Patches the Hyena",
+   "alias": [
+    "Patches",
+    "Patches the Hyena",
+    "Trusty Patches"
+   ],
+   "pagina": "Patches",
+   "desc": "El tramposo de la saga: te empuja a agujeros y luego se disculpa. Si sobrevives a sus trampas, acaba vendiendo objetos en el Santuario de Enlace de Fuego.",
+   "datos": [
+    [
+     "Primera aparición",
+     "Tumba de los gigantes, junto a la primera hoguera"
+    ],
+    [
+     "Vende",
+     "milagros y objetos de clérigo"
+    ]
+   ]
+  },
+  {
+   "id": "andre",
+   "cat": "npc",
+   "es": "Herrero Andre",
+   "en": "Andre of Astora",
+   "alias": [
+    "Herrero Andre",
+    "Andre of Astora",
+    "Andre"
+   ],
+   "pagina": "Blacksmith_Andre",
+   "desc": "El herrero más querido de la saga. Mejora armas y escudos y vende la Crest of Artorias.",
+   "datos": [
+    [
+     "Ubicación",
+     "Parroquia de los no muertos, junto a la hoguera"
+    ]
+   ]
+  },
+  {
+   "id": "frampt",
+   "cat": "npc",
+   "es": "Frampt el buscarreyes",
+   "en": "Kingseeker Frampt",
+   "alias": [
+    "Frampt el buscarreyes",
+    "Kingseeker Frampt",
+    "Frampt"
+   ],
+   "pagina": "Kingseeker_Frampt",
+   "desc": "Una de las dos serpientes primordiales. Duerme bajo el Santuario de Enlace de Fuego hasta que tocas las dos campanas. Te pide colocar el Lordvessel para que sucedas a Gwyn.",
+   "datos": [
+    [
+     "Ubicación",
+     "Santuario de Enlace de Fuego"
+    ],
+    [
+     "Alianza",
+     "Buscadores de reyes"
+    ]
+   ]
+  },
+  {
+   "id": "kaathe",
+   "cat": "npc",
+   "es": "Kaathe el acechador",
+   "en": "Darkstalker Kaathe",
+   "alias": [
+    "Kaathe el acechador",
+    "Darkstalker Kaathe",
+    "Kaathe"
+   ],
+   "pagina": "Darkstalker_Kaathe",
+   "desc": "La otra serpiente primordial. Vive en el Abismo y te cuenta una versión muy distinta de la historia de Gwyn. Te propone otro final.",
+   "datos": [
+    [
+     "Ubicación",
+     "El Abismo"
+    ],
+    [
+     "Alianza",
+     "Espectros oscuros"
+    ]
+   ]
+  },
+  {
+   "id": "oswald",
+   "cat": "npc",
+   "es": "Oswald de Carim",
+   "en": "Oswald of Carim",
+   "alias": [
+    "Oswald de Carim",
+    "Oswald of Carim",
+    "Oswald"
+   ],
+   "pagina": "Oswald_of_Carim",
+   "desc": "Perdonador de Carim, devoto de Velka. Absuelve pecados y vende objetos raros.",
+   "datos": [
+    [
+     "Ubicación",
+     "Parroquia de los no muertos, en lo alto del campanario"
+    ]
+   ]
+  },
+  {
+   "id": "vamos",
+   "cat": "npc",
+   "es": "Herrero Vamos",
+   "en": "Vamos",
+   "alias": [
+    "Herrero Vamos",
+    "Vamos"
+   ],
+   "pagina": "Blacksmith_Vamos",
+   "desc": "Herrero esqueleto de las Catacumbas. Hace armas de fuego y de caos.",
+   "datos": [
+    [
+     "Ubicación",
+     "Catacumbas, junto a su hoguera"
+    ]
+   ]
+  },
+  {
+   "id": "herrero-gigante",
+   "cat": "npc",
+   "es": "Herrero gigante",
+   "en": "Giant Blacksmith",
+   "alias": [
+    "Herrero gigante",
+    "Giant Blacksmith"
+   ],
+   "pagina": "Giant_Blacksmith",
+   "desc": "Herrero enorme de Anor Londo. Mejora armas de dragón y forja armas con almas de jefe.",
+   "datos": [
+    [
+     "Ubicación",
+     "Anor Londo"
+    ]
+   ]
+  },
+  {
+   "id": "dusk",
+   "cat": "npc",
+   "es": "Dusk de Oolacile",
+   "en": "Dusk of Oolacile",
+   "alias": [
+    "Dusk de Oolacile",
+    "Dusk of Oolacile",
+    "Dusk",
+    "Princesa Dusk"
+   ],
+   "pagina": "Dusk_of_Oolacile",
+   "desc": "Princesa de Oolacile, atrapada en un gólem de cristal dorado en la Cuenca Tenebrosa. Si la liberas, abre el camino al DLC Artorias of the Abyss.",
+   "datos": [
+    [
+     "Ubicación",
+     "Cuenca Tenebrosa (gólem de cristal dorado)"
+    ],
+    [
+     "Enseña",
+     "hechicerías de Oolacile"
+    ]
+   ]
+  },
+  {
+   "id": "gough",
+   "cat": "npc",
+   "es": "Gough el ojo de halcón",
+   "en": "Hawkeye Gough",
+   "alias": [
+    "Gough el ojo de halcón",
+    "Hawkeye Gough",
+    "Gough"
+   ],
+   "pagina": "Hawkeye_Gough",
+   "desc": "Uno de los cuatro caballeros de Gwyn, un gigante arquero. Te ayuda a derribar al dragón negro Kalameet en el DLC.",
+   "datos": [
+    [
+     "Ubicación",
+     "Ciudad de Oolacile (tras la Crest Key)"
+    ]
+   ]
+  },
+  {
+   "id": "elizabeth",
+   "cat": "npc",
+   "es": "Elizabeth",
+   "en": "Elizabeth",
+   "alias": [
+    "Elizabeth"
+   ],
+   "pagina": "Elizabeth",
+   "desc": "Una seta gigante y amable que cuidó de la princesa Dusk. Vende objetos en el Santuario de Oolacile y te pide que salves a Dusk.",
+   "datos": [
+    [
+     "Ubicación",
+     "Santuario de Oolacile"
+    ]
+   ]
+  },
+  {
+   "id": "ciaran",
+   "cat": "npc",
+   "es": "Ciaran",
+   "en": "Lord's Blade Ciaran",
+   "alias": [
+    "Ciaran",
+    "Lord's Blade Ciaran"
+   ],
+   "pagina": "Lord's_Blade_Ciaran",
+   "desc": "Otra de los cuatro caballeros de Gwyn. Aparece en el DLC junto a la tumba de Artorias, tras vencerle.",
+   "datos": [
+    [
+     "Ubicación",
+     "Bosque real, donde luchas contra Artorias"
+    ],
+    [
+     "Da",
+     "Gold Tracer y Dark Silver Tracer a cambio de la Soul of Artorias"
+    ]
+   ]
+  },
+  {
+   "id": "shiva",
+   "cat": "npc",
+   "es": "Shiva del Este",
+   "en": "Shiva of the East",
+   "alias": [
+    "Shiva del Este",
+    "Shiva of the East",
+    "Shiva"
+   ],
+   "pagina": "Shiva_of_the_East",
+   "desc": "Mercader de Oriente con un guardaespaldas ninja. Vende armas raras si estás en la alianza de los Cazadores del bosque.",
+   "datos": [
+    [
+     "Ubicación",
+     "Jardín Tenebroso"
+    ],
+    [
+     "Vende",
+     "Uchigatana y otras armas"
+    ]
+   ]
+  },
+  {
+   "id": "chester",
+   "cat": "npc",
+   "es": "Chester el maravilloso",
+   "en": "Marvelous Chester",
+   "alias": [
+    "Chester el maravilloso",
+    "Marvelous Chester",
+    "Chester"
+   ],
+   "pagina": "Marvelous_Chester",
+   "desc": "Viajero del futuro arrastrado a Oolacile, como tú. Sarcástico y misterioso; vende objetos e invade en el DLC.",
+   "datos": [
+    [
+     "Ubicación",
+     "Bosque real y Ciudad de Oolacile"
+    ]
+   ]
+  },
+  {
+   "id": "eingyi",
+   "cat": "npc",
+   "es": "Eingyi",
+   "en": "Eingyi of the Great Swamp",
+   "alias": [
+    "Eingyi",
+    "Eingyi of the Great Swamp"
+   ],
+   "pagina": "Eingyi",
+   "desc": "Piromántico hereje que guarda la puerta de la Guardiana del Caos, la hermana de Quelaag. Habla contigo si eres hueco o estás en la alianza del Caos.",
+   "datos": [
+    [
+     "Ubicación",
+     "Dominios de Quelaag"
+    ]
+   ]
+  },
+  {
+   "id": "crestfallen",
+   "cat": "npc",
+   "es": "Guerrero abatido",
+   "en": "Crestfallen Warrior",
+   "alias": [
+    "Guerrero abatido",
+    "Crestfallen Warrior"
+   ],
+   "pagina": "Crestfallen_Warrior",
+   "desc": "El primer personaje que te encuentras en el Santuario de Enlace de Fuego. Pesimista, pero te da pistas sobre las campanas.",
+   "datos": [
+    [
+     "Ubicación",
+     "Santuario de Enlace de Fuego"
+    ]
+   ]
+  },
+  {
+   "id": "mercader-no-muerto",
+   "cat": "npc",
+   "es": "Mercader no muerto",
+   "en": "Undead Merchant",
+   "alias": [
+    "Mercader no muerto",
+    "Undead Merchant"
+   ],
+   "pagina": "Undead_Merchant",
+   "desc": "Mercader hueco que vende objetos útiles al principio, como la Residence Key o armas básicas.",
+   "datos": [
+    [
+     "Ubicación",
+     "Burgo de los no muertos"
+    ]
+   ]
+  },
+  {
+   "id": "domhnall",
+   "cat": "npc",
+   "es": "Domhnall de Zena",
+   "en": "Domhnall of Zena",
+   "alias": [
+    "Domhnall de Zena",
+    "Domhnall of Zena",
+    "Domhnall"
+   ],
+   "pagina": "Domhnall_of_Zena",
+   "desc": "Aventurero de Zena que vende armaduras de los que mueren y armas de cristal.",
+   "datos": [
+    [
+     "Primera aparición",
+     "Profundidades"
+    ]
+   ]
+  },
+  {
+   "id": "alvina",
+   "cat": "npc",
+   "es": "Alvina",
+   "en": "Alvina of the Darkroot Wood",
+   "alias": [
+    "Alvina",
+    "Alvina of the Darkroot Wood"
+   ],
+   "pagina": "Alvina_of_the_Darkroot_Wood",
+   "desc": "Gata blanca que lidera la alianza de los Cazadores del bosque, que protegen el bosque de los intrusos.",
+   "datos": [
+    [
+     "Ubicación",
+     "Jardín Tenebroso"
+    ],
+    [
+     "Alianza",
+     "Cazadores del bosque"
+    ]
+   ]
+  },
+  {
+   "id": "demonio-del-refugio",
+   "cat": "jefe",
+   "es": "Demonio del Refugio",
+   "en": "Asylum Demon",
+   "alias": [
+    "Demonio del Refugio",
+    "Asylum Demon"
+   ],
+   "pagina": "Asylum_Demon",
+   "desc": "El primer jefe del juego: un demonio enorme con un martillo. Al principio huyes de él; luego le caes encima desde arriba.",
+   "datos": [
+    [
+     "Ubicación",
+     "Refugio de los no muertos"
+    ],
+    [
+     "PV",
+     "813"
+    ],
+    [
+     "Almas",
+     "2.000"
+    ]
+   ]
+  },
+  {
+   "id": "demonio-tauro",
+   "cat": "jefe",
+   "es": "Demonio Tauro",
+   "en": "Taurus Demon",
+   "alias": [
+    "Demonio Tauro",
+    "Taurus Demon"
+   ],
+   "pagina": "Taurus_Demon",
+   "desc": "Demonio gigante que te corta el paso en un puente estrecho del Burgo. Truco: sube a la torre y cae sobre él con un ataque en picado.",
+   "datos": [
+    [
+     "Ubicación",
+     "Burgo de los no muertos"
+    ],
+    [
+     "PV",
+     "1.215"
+    ],
+    [
+     "Almas",
+     "3.000"
+    ]
+   ]
+  },
+  {
+   "id": "gargolas",
+   "cat": "jefe",
+   "es": "Gárgolas del campanario",
+   "en": "Bell Gargoyles",
+   "alias": [
+    "Gárgolas del campanario",
+    "Bell Gargoyles",
+    "Bell Gargoyle",
+    "Gárgolas"
+   ],
+   "pagina": "Bell_Gargoyle",
+   "desc": "Dos gárgolas que defienden la primera campana del despertar, en el tejado de la iglesia. Primero sale una y luego otra.",
+   "datos": [
+    [
+     "Ubicación",
+     "Parroquia de los no muertos"
+    ],
+    [
+     "PV",
+     "1.000 y 480"
+    ],
+    [
+     "Almas",
+     "10.000"
+    ],
+    [
+     "Invocación",
+     "Solaire de Astora"
+    ]
+   ]
+  },
+  {
+   "id": "demonio-capra",
+   "cat": "jefe",
+   "es": "Demonio Capra",
+   "en": "Capra Demon",
+   "alias": [
+    "Demonio Capra",
+    "Capra Demon",
+    "Demonio de Aries"
+   ],
+   "pagina": "Capra_Demon",
+   "desc": "Demonio con dos machetes y dos perros en una sala muy pequeña. Mata primero a los perros. Suelta la llave de las Profundidades.",
+   "datos": [
+    [
+     "Ubicación",
+     "Burgo de los no muertos (parte baja)"
+    ],
+    [
+     "PV",
+     "1.176"
+    ],
+    [
+     "Almas",
+     "6.000"
+    ]
+   ]
+  },
+  {
+   "id": "dragon-boquiabierto",
+   "cat": "jefe",
+   "es": "Dragón boquiabierto",
+   "en": "Gaping Dragon",
+   "alias": [
+    "Dragón boquiabierto",
+    "Gaping Dragon"
+   ],
+   "pagina": "Gaping_Dragon",
+   "desc": "Dragón deforme con una boca enorme en el pecho, al fondo de las Profundidades. Suelta la llave de la Ciudad Infestada.",
+   "datos": [
+    [
+     "Ubicación",
+     "Profundidades"
+    ],
+    [
+     "PV",
+     "4.660"
+    ],
+    [
+     "Almas",
+     "25.000"
+    ]
+   ]
+  },
+  {
+   "id": "quelaag",
+   "cat": "jefe",
+   "es": "Quelaag, la Bruja del Caos",
+   "en": "Chaos Witch Quelaag",
+   "alias": [
+    "Quelaag, la Bruja del Caos",
+    "Chaos Witch Quelaag",
+    "Quelaag"
+   ],
+   "pagina": "Chaos_Witch_Quelaag",
+   "desc": "Hija de la Bruja de Izalith, mitad mujer y mitad araña, que escupe lava. Tras ella está la segunda campana del despertar.",
+   "datos": [
+    [
+     "Ubicación",
+     "Ciudad Infestada (Dominios de Quelaag)"
+    ],
+    [
+     "PV",
+     "3.139"
+    ],
+    [
+     "Almas",
+     "20.000"
+    ]
+   ]
+  },
+  {
+   "id": "mariposa-lunar",
+   "cat": "jefe",
+   "es": "Mariposa lunar",
+   "en": "Moonlight Butterfly",
+   "alias": [
+    "Mariposa lunar",
+    "Moonlight Butterfly"
+   ],
+   "pagina": "Moonlight_Butterfly",
+   "desc": "Mariposa gigante que lanza magia desde lejos. Es un combate opcional en una torre del Jardín Tenebroso.",
+   "datos": [
+    [
+     "Ubicación",
+     "Jardín Tenebroso"
+    ],
+    [
+     "PV",
+     "1.255"
+    ],
+    [
+     "Almas",
+     "10.000"
+    ]
+   ]
+  },
+  {
+   "id": "golem-de-hierro",
+   "cat": "jefe",
+   "es": "Gólem de hierro",
+   "en": "Iron Golem",
+   "alias": [
+    "Gólem de hierro",
+    "Iron Golem"
+   ],
+   "pagina": "Iron_Golem",
+   "desc": "Gigante de hierro en lo alto de la Fortaleza de Sen. Golpéale los tobillos para tirarlo de la plataforma.",
+   "datos": [
+    [
+     "Ubicación",
+     "Fortaleza de Sen"
+    ],
+    [
+     "PV",
+     "2.880"
+    ],
+    [
+     "Almas",
+     "40.000"
+    ]
+   ]
+  },
+  {
+   "id": "ornstein-y-smough",
+   "cat": "jefe",
+   "es": "Ornstein y Smough",
+   "en": "Ornstein and Smough",
+   "alias": [
+    "Ornstein y Smough",
+    "Ornstein and Smough",
+    "Ornstein",
+    "Smough"
+   ],
+   "pagina": "Ornstein_and_Smough",
+   "desc": "Ornstein, el matadragones rápido, y Smough, el verdugo enorme y lento. Los dos a la vez: uno de los combates más famosos de la saga.",
+   "datos": [
+    [
+     "Ubicación",
+     "Anor Londo"
+    ],
+    [
+     "Almas",
+     "50.000"
+    ],
+    [
+     "Invocación",
+     "Solaire de Astora"
+    ]
+   ]
+  },
+  {
+   "id": "sif",
+   "cat": "jefe",
+   "es": "Sif, el gran lobo gris",
+   "en": "Great Grey Wolf Sif",
+   "alias": [
+    "Sif, el gran lobo gris",
+    "Great Grey Wolf Sif",
+    "Sif"
+   ],
+   "pagina": "Great_Grey_Wolf_Sif",
+   "desc": "Lobo gigante que guarda la tumba de su amigo Artorias con su espada en la boca. Al vencerlo te da el anillo que permite cruzar el Abismo.",
+   "datos": [
+    [
+     "Ubicación",
+     "Jardín Tenebroso"
+    ],
+    [
+     "PV",
+     "3.432"
+    ],
+    [
+     "Almas",
+     "40.000"
+    ],
+    [
+     "Suelta",
+     "Covenant of Artorias"
+    ]
+   ]
+  },
+  {
+   "id": "seath",
+   "cat": "jefe",
+   "es": "Seath el Descamado",
+   "en": "Seath the Scaleless",
+   "alias": [
+    "Seath el Descamado",
+    "Seath the Scaleless",
+    "Seath"
+   ],
+   "pagina": "Seath_the_Scaleless",
+   "desc": "Dragón sin escamas que traicionó a los suyos y se alió con Gwyn. Es inmortal hasta que rompes su cristal primordial.",
+   "datos": [
+    [
+     "Ubicación",
+     "Cueva de cristal"
+    ],
+    [
+     "PV",
+     "5.525"
+    ],
+    [
+     "Almas",
+     "60.000"
+    ]
+   ]
+  },
+  {
+   "id": "cuatro-reyes",
+   "cat": "jefe",
+   "es": "Los Cuatro Reyes",
+   "en": "Four Kings",
+   "alias": [
+    "Los Cuatro Reyes",
+    "Four Kings",
+    "Cuatro Reyes"
+   ],
+   "pagina": "Four_Kings",
+   "desc": "Los antiguos reyes de Nuevo Londo, corrompidos por el Abismo. Van apareciendo uno tras otro: hay que hacer mucho daño rápido.",
+   "datos": [
+    [
+     "Ubicación",
+     "El Abismo"
+    ],
+    [
+     "PV",
+     "9.504 en total"
+    ],
+    [
+     "Almas",
+     "60.000"
+    ],
+    [
+     "Requisito",
+     "Covenant of Artorias"
+    ]
+   ]
+  },
+  {
+   "id": "molinete",
+   "cat": "jefe",
+   "es": "Molinete",
+   "en": "Pinwheel",
+   "alias": [
+    "Molinete",
+    "Pinwheel"
+   ],
+   "pagina": "Pinwheel",
+   "desc": "Nigromante con tres máscaras que se multiplica. Es de los jefes más fáciles del juego.",
+   "datos": [
+    [
+     "Ubicación",
+     "Catacumbas"
+    ],
+    [
+     "PV",
+     "1.326"
+    ],
+    [
+     "Almas",
+     "15.000"
+    ],
+    [
+     "Suelta",
+     "Rite of Kindling"
+    ]
+   ]
+  },
+  {
+   "id": "nito",
+   "cat": "jefe",
+   "es": "Nito, Rey del Cementerio",
+   "en": "Gravelord Nito",
+   "alias": [
+    "Nito, Rey del Cementerio",
+    "Gravelord Nito",
+    "Nito"
+   ],
+   "pagina": "Nito",
+   "desc": "El primero de los muertos, uno de los señores que encontraron un alma de señor. Rodeado de esqueletos en la oscuridad.",
+   "datos": [
+    [
+     "Ubicación",
+     "Tumba de los gigantes"
+    ],
+    [
+     "PV",
+     "4.317"
+    ],
+    [
+     "Almas",
+     "60.000"
+    ]
+   ]
+  },
+  {
+   "id": "lecho-del-caos",
+   "cat": "jefe",
+   "es": "Lecho del Caos",
+   "en": "Bed of Chaos",
+   "alias": [
+    "Lecho del Caos",
+    "Bed of Chaos"
+   ],
+   "pagina": "The_Bed_of_Chaos",
+   "desc": "Lo que queda de la Bruja de Izalith: un árbol de fuego. Hay que romper dos raíces y luego el núcleo, sin caer al vacío.",
+   "datos": [
+    [
+     "Ubicación",
+     "Izalith perdida"
+    ],
+    [
+     "Almas",
+     "60.000"
+    ]
+   ]
+  },
+  {
+   "id": "descarga-incesante",
+   "cat": "jefe",
+   "es": "Descarga incesante",
+   "en": "Ceaseless Discharge",
+   "alias": [
+    "Descarga incesante",
+    "Ceaseless Discharge"
+   ],
+   "pagina": "Ceaseless_Discharge",
+   "desc": "Hijo de la Bruja de Izalith, un demonio de lava. Se puede vencer haciéndole caer al vacío.",
+   "datos": [
+    [
+     "Ubicación",
+     "Ruinas de los Demonios"
+    ],
+    [
+     "PV",
+     "4.200"
+    ],
+    [
+     "Almas",
+     "20.000"
+    ]
+   ]
+  },
+  {
+   "id": "sabio-demonio-de-fuego",
+   "cat": "jefe",
+   "es": "Sabio demonio de fuego",
+   "en": "Demon Firesage",
+   "alias": [
+    "Sabio demonio de fuego",
+    "Demon Firesage"
+   ],
+   "pagina": "Demon_Firesage",
+   "desc": "Demonio gigante con fuego mágico, muy parecido al Demonio del Refugio.",
+   "datos": [
+    [
+     "Ubicación",
+     "Ruinas de los Demonios"
+    ],
+    [
+     "PV",
+     "5.448"
+    ],
+    [
+     "Almas",
+     "20.000"
+    ]
+   ]
+  },
+  {
+   "id": "demonio-ciempies",
+   "cat": "jefe",
+   "es": "Demonio ciempiés",
+   "en": "Centipede Demon",
+   "alias": [
+    "Demonio ciempiés",
+    "Centipede Demon"
+   ],
+   "pagina": "Centipede_Demon",
+   "desc": "Demonio con brazos de ciempiés en un mar de lava. Suelta el anillo que te deja caminar sobre la lava.",
+   "datos": [
+    [
+     "Ubicación",
+     "Ruinas de los Demonios"
+    ],
+    [
+     "PV",
+     "3.432"
+    ],
+    [
+     "Almas",
+     "40.000"
+    ],
+    [
+     "Suelta",
+     "Orange Charred Ring"
+    ]
+   ]
+  },
+  {
+   "id": "priscilla",
+   "cat": "jefe",
+   "es": "Priscilla la mestiza",
+   "en": "Crossbreed Priscilla",
+   "alias": [
+    "Priscilla la mestiza",
+    "Crossbreed Priscilla",
+    "Priscilla"
+   ],
+   "pagina": "Crossbreed_Priscilla",
+   "desc": "Mitad dragón, mitad humana, vive en el Mundo pintado de Ariamis. No ataca si tú no atacas: puedes irte sin luchar.",
+   "datos": [
+    [
+     "Ubicación",
+     "Mundo pintado de Ariamis"
+    ],
+    [
+     "PV",
+     "2.300"
+    ],
+    [
+     "Almas",
+     "30.000"
+    ]
+   ]
+  },
+  {
+   "id": "demonio-extraviado",
+   "cat": "jefe",
+   "es": "Demonio extraviado",
+   "en": "Stray Demon",
+   "alias": [
+    "Demonio extraviado",
+    "Stray Demon"
+   ],
+   "pagina": "Stray_Demon",
+   "desc": "Demonio que espera bajo el suelo del Refugio de los no muertos, cuando vuelves allí más tarde.",
+   "datos": [
+    [
+     "Ubicación",
+     "Refugio de los no muertos (al volver)"
+    ],
+    [
+     "PV",
+     "5.250"
+    ],
+    [
+     "Almas",
+     "20.000"
+    ]
+   ]
+  },
+  {
+   "id": "gwyndolin",
+   "cat": "jefe",
+   "es": "Gwyndolin, el Sol Oscuro",
+   "en": "Dark Sun Gwyndolin",
+   "alias": [
+    "Gwyndolin, el Sol Oscuro",
+    "Dark Sun Gwyndolin",
+    "Gwyndolin"
+   ],
+   "pagina": "Dark_Sun_Gwyndolin",
+   "desc": "Hijo menor de Gwyn, que dirige la alianza de los Espadas de la Luna Oscura. Combate opcional en un pasillo infinito.",
+   "datos": [
+    [
+     "Ubicación",
+     "Anor Londo (Tumba de la Luna Oscura)"
+    ],
+    [
+     "PV",
+     "2.000"
+    ],
+    [
+     "Almas",
+     "40.000"
+    ]
+   ]
+  },
+  {
+   "id": "gwyn",
+   "cat": "jefe",
+   "es": "Gwyn, Señor de la Ceniza",
+   "en": "Gwyn, Lord of Cinder",
+   "alias": [
+    "Gwyn, Señor de la Ceniza",
+    "Gwyn, Lord of Cinder",
+    "Gwyn"
+   ],
+   "pagina": "Gwyn_Lord_of_Cinder",
+   "desc": "El rey de los dioses, que dio comienzo a la Era del Fuego y se sacrificó para mantenerla. Es el último jefe del juego.",
+   "datos": [
+    [
+     "Ubicación",
+     "Horno de la Primera Llama"
+    ],
+    [
+     "PV",
+     "4.185"
+    ],
+    [
+     "Almas",
+     "70.000"
+    ]
+   ]
+  },
+  {
+   "id": "hidra",
+   "cat": "jefe",
+   "es": "Hidra",
+   "en": "Hydra",
+   "alias": [
+    "Hidra",
+    "Hydra"
+   ],
+   "pagina": "Hydra",
+   "desc": "Serpiente de varias cabezas en el lago de la Cuenca Tenebrosa. Ataca con agua mágica desde lejos.",
+   "datos": [
+    [
+     "Ubicación",
+     "Cuenca Tenebrosa"
+    ],
+    [
+     "PV",
+     "2.520"
+    ],
+    [
+     "Almas",
+     "5.000"
+    ]
+   ]
+  },
+  {
+   "id": "guardian-del-santuario",
+   "cat": "jefe",
+   "es": "Guardián del Santuario",
+   "en": "Sanctuary Guardian",
+   "alias": [
+    "Guardián del Santuario",
+    "Sanctuary Guardian"
+   ],
+   "pagina": "Sanctuary_Guardian",
+   "desc": "Quimera alada con cola venenosa, el primer jefe del DLC Artorias of the Abyss.",
+   "datos": [
+    [
+     "Ubicación",
+     "Jardín del Santuario (DLC)"
+    ],
+    [
+     "PV",
+     "2.560"
+    ],
+    [
+     "Almas",
+     "30.000"
+    ]
+   ]
+  },
+  {
+   "id": "artorias",
+   "cat": "jefe",
+   "es": "Artorias, el Caminante del Abismo",
+   "en": "Knight Artorias",
+   "alias": [
+    "Artorias, el Caminante del Abismo",
+    "Knight Artorias",
+    "Artorias the Abysswalker",
+    "Artorias"
+   ],
+   "pagina": "Artorias_the_Abysswalker",
+   "desc": "El legendario caballero de Gwyn, corrompido por el Abismo que intentó detener. Rápido y muy agresivo: de los mejores combates de la saga.",
+   "datos": [
+    [
+     "Ubicación",
+     "Bosque real (DLC)"
+    ],
+    [
+     "PV",
+     "3.750"
+    ],
+    [
+     "Almas",
+     "50.000"
+    ]
+   ]
+  },
+  {
+   "id": "kalameet",
+   "cat": "jefe",
+   "es": "Kalameet, el dragón negro",
+   "en": "Black Dragon Kalameet",
+   "alias": [
+    "Kalameet, el dragón negro",
+    "Black Dragon Kalameet",
+    "Kalameet"
+   ],
+   "pagina": "Black_Dragon_Kalameet",
+   "desc": "Dragón negro que sobrevivió a la guerra de los dragones. Para luchar contra él necesitas que Gough lo derribe con sus flechas.",
+   "datos": [
+    [
+     "Ubicación",
+     "Bosque real (DLC)"
+    ],
+    [
+     "PV",
+     "5.400"
+    ],
+    [
+     "Almas",
+     "60.000"
+    ]
+   ]
+  },
+  {
+   "id": "manus",
+   "cat": "jefe",
+   "es": "Manus, padre del Abismo",
+   "en": "Manus, Father of the Abyss",
+   "alias": [
+    "Manus, padre del Abismo",
+    "Manus, Father of the Abyss",
+    "Manus"
+   ],
+   "pagina": "Manus,_Father_of_the_Abyss",
+   "desc": "El origen del Abismo que destruyó Oolacile. Último jefe del DLC. El Silver Pendant bloquea su magia oscura.",
+   "datos": [
+    [
+     "Ubicación",
+     "Sima del Abismo (DLC)"
+    ],
+    [
+     "PV",
+     "6.665"
+    ],
+    [
+     "Almas",
+     "60.000"
+    ]
+   ]
+  },
+  {
+   "id": "lordvessel",
+   "cat": "llave",
+   "es": "Lordvessel",
+   "en": "Lordvessel",
+   "alias": [
+    "Lordvessel",
+    "Vasija del señor"
+   ],
+   "pagina": "Lordvessel",
+   "desc": "El recipiente que Gwyn dejó para su sucesor. Te lo da Gwynevere en Anor Londo. Colocado en el Santuario de Enlace de Fuego, te deja viajar entre hogueras y abre la puerta a las almas de los señores.",
+   "datos": [
+    [
+     "Dónde",
+     "te lo da Gwynevere en Anor Londo"
+    ]
+   ]
+  },
+  {
+   "id": "broken-pendant",
+   "cat": "llave",
+   "es": "Broken Pendant",
+   "en": "Broken Pendant",
+   "alias": [
+    "Broken Pendant",
+    "Colgante roto"
+   ],
+   "pagina": "Broken_Pendant",
+   "desc": "Colgante de piedra que da entrada al DLC Artorias of the Abyss.",
+   "datos": [
+    [
+     "Dónde",
+     "lo suelta el gólem de cristal de la entrada de los Archivos del Duque, si antes has liberado a Dusk"
+    ],
+    [
+     "Uso",
+     "llévalo al lugar donde estaba el gólem de Dusk, en la Cuenca Tenebrosa"
+    ]
+   ]
+  },
+  {
+   "id": "master-key",
+   "cat": "llave",
+   "es": "Master Key",
+   "en": "Master Key",
+   "alias": [
+    "Master Key",
+    "Llave maestra"
+   ],
+   "pagina": "Master_Key",
+   "desc": "Abre muchas puertas sencillas de Lordran y deja tomar atajos desde el principio. Muy buena como regalo inicial.",
+   "datos": [
+    [
+     "Dónde",
+     "regalo inicial (y equipo inicial del Ladrón)"
+    ]
+   ]
+  },
+  {
+   "id": "crest-of-artorias",
+   "cat": "llave",
+   "es": "Crest of Artorias",
+   "en": "Crest of Artorias",
+   "alias": [
+    "Crest of Artorias"
+   ],
+   "pagina": "Crest_of_Artorias",
+   "desc": "Abre la puerta del Jardín Tenebroso que lleva hacia Sif.",
+   "datos": [
+    [
+     "Dónde",
+     "la vende el Herrero Andre por 20.000 almas"
+    ]
+   ]
+  },
+  {
+   "id": "key-to-the-seal",
+   "cat": "llave",
+   "es": "Key to the Seal",
+   "en": "Key to the Seal",
+   "alias": [
+    "Key to the Seal"
+   ],
+   "pagina": "Key_to_the_Seal",
+   "desc": "Abre el sello que vacía el agua de Nuevo Londo.",
+   "datos": [
+    [
+     "Dónde",
+     "te la da Ingward en las Ruinas de Nuevo Londo cuando tienes el Lordvessel"
+    ]
+   ]
+  },
+  {
+   "id": "peculiar-doll",
+   "cat": "llave",
+   "es": "Peculiar Doll",
+   "en": "Peculiar Doll",
+   "alias": [
+    "Peculiar Doll",
+    "Muñeca peculiar"
+   ],
+   "pagina": "Peculiar_Doll",
+   "desc": "Muñeca que te deja entrar en el Mundo pintado de Ariamis.",
+   "datos": [
+    [
+     "Dónde",
+     "en tu celda del Refugio de los no muertos, al volver allí"
+    ]
+   ]
+  },
+  {
+   "id": "covenant-of-artorias",
+   "cat": "anillo",
+   "es": "Covenant of Artorias",
+   "en": "Covenant of Artorias",
+   "alias": [
+    "Covenant of Artorias",
+    "Pacto de Artorias"
+   ],
+   "pagina": "Covenant_of_Artorias",
+   "desc": "Anillo que te deja caminar por el Abismo sin morir. Imprescindible para luchar contra los Cuatro Reyes.",
+   "datos": [
+    [
+     "Dónde",
+     "te lo da Sif al vencerlo"
+    ]
+   ]
+  },
+  {
+   "id": "crest-key",
+   "cat": "llave",
+   "es": "Crest Key",
+   "en": "Crest Key",
+   "alias": [
+    "Crest Key"
+   ],
+   "pagina": "Crest_Key",
+   "desc": "Abre la puerta de la torre donde está Gough, en el DLC.",
+   "datos": [
+    [
+     "Dónde",
+     "en un cofre mímico de la Ciudad de Oolacile"
+    ]
+   ]
+  },
+  {
+   "id": "silver-pendant",
+   "cat": "objeto",
+   "es": "Silver Pendant",
+   "en": "Silver Pendant",
+   "alias": [
+    "Silver Pendant",
+    "Colgante de plata"
+   ],
+   "pagina": "Silver_Pendant",
+   "desc": "Colgante que, al usarlo, desvía la magia oscura. Muy útil contra Manus.",
+   "datos": [
+    [
+     "Dónde",
+     "en un cofre de una sala oculta de la Ciudad de Oolacile (se ve con una fuente de luz)"
+    ]
+   ]
+  },
+  {
+   "id": "elizabeths-mushroom",
+   "cat": "objeto",
+   "es": "Elizabeth's Mushroom",
+   "en": "Elizabeth's Mushroom",
+   "alias": [
+    "Elizabeth's Mushroom",
+    "Seta de Elizabeth"
+   ],
+   "pagina": "Elizabeth's_Mushroom",
+   "desc": "Seta que te cura durante un buen rato.",
+   "datos": [
+    [
+     "Dónde",
+     "una en un cadáver del Bosque real; Elizabeth te da tres tras vencer a Manus"
+    ]
+   ]
+  },
+  {
+   "id": "estus-flask",
+   "cat": "objeto",
+   "es": "Frasco de Estus",
+   "en": "Estus Flask",
+   "alias": [
+    "Frasco de Estus",
+    "Estus Flask",
+    "Estus"
+   ],
+   "pagina": "Estus_Flask",
+   "desc": "Tu curación principal. Cada vez que descansas en una hoguera se rellena. La hoguera da más cargas si la avivas con Humanidad.",
+   "datos": [
+    [
+     "Mejora",
+     "con almas de guardiana del fuego, hasta +7"
+    ]
+   ]
+  },
+  {
+   "id": "humanity",
+   "cat": "objeto",
+   "es": "Humanidad",
+   "en": "Humanity",
+   "alias": [
+    "Humanidad",
+    "Humanity",
+    "Humanidades"
+   ],
+   "pagina": "Humanity",
+   "desc": "Te devuelve a la forma humana en una hoguera y sirve para avivarla. En forma humana puedes invocar ayuda, pero también te pueden invadir.",
+   "datos": [
+    [
+     "Dónde",
+     "de ratas, del cuerpo de algunos enemigos y en cadáveres por todo Lordran"
+    ]
+   ]
+  },
+  {
+   "id": "rite-of-kindling",
+   "cat": "objeto",
+   "es": "Rite of Kindling",
+   "en": "Rite of Kindling",
+   "alias": [
+    "Rite of Kindling",
+    "Rito de avivar"
+   ],
+   "pagina": "Rite_of_Kindling",
+   "desc": "Te deja avivar las hogueras más, hasta 20 frascos de Estus.",
+   "datos": [
+    [
+     "Dónde",
+     "lo suelta el Molinete en las Catacumbas"
+    ]
+   ]
+  },
+  {
+   "id": "firekeeper-soul",
+   "cat": "objeto",
+   "es": "Alma de guardiana del fuego",
+   "en": "Fire Keeper Soul",
+   "alias": [
+    "Alma de guardiana del fuego",
+    "Fire Keeper Soul",
+    "Fire Keeper Souls"
+   ],
+   "pagina": "Fire_Keeper_Soul",
+   "desc": "Alma de una guardiana del fuego. Dásela a una guardiana para mejorar el Estus.",
+   "datos": [
+    [
+     "Dónde",
+     "hay varias; la primera, en un altar de la iglesia de la Parroquia de los no muertos"
+    ]
+   ]
+  },
+  {
+   "id": "homeward-bone",
+   "cat": "objeto",
+   "es": "Hueso de regreso",
+   "en": "Homeward Bone",
+   "alias": [
+    "Hueso de regreso",
+    "Homeward Bone"
+   ],
+   "pagina": "Homeward_Bone",
+   "desc": "Te devuelve a la última hoguera en la que descansaste.",
+   "datos": [
+    [
+     "Dónde",
+     "lo venden el Mercader no muerto, Vamos y Oswald por 500 almas"
+    ]
+   ]
+  },
+  {
+   "id": "drake-sword",
+   "cat": "arma",
+   "es": "Drake Sword",
+   "en": "Drake Sword",
+   "alias": [
+    "Drake Sword",
+    "Espada de draco"
+   ],
+   "pagina": "Drake_Sword",
+   "desc": "Espada de dragón que se consigue muy pronto y pega muchísimo al principio. Su ataque fuerte a dos manos lanza una onda.",
+   "datos": [
+    [
+     "Requisitos",
+     "Fuerza 16, Destreza 10"
+    ],
+    [
+     "Dónde",
+     "cortando la cola al dragón del puente del Burgo de los no muertos (se puede disparar con flechas desde debajo del puente)"
+    ]
+   ]
+  },
+  {
+   "id": "longsword",
+   "cat": "arma",
+   "es": "Longsword",
+   "en": "Longsword",
+   "alias": [
+    "Longsword",
+    "Espada larga"
+   ],
+   "pagina": "Longsword",
+   "desc": "La espada recta clásica: rápida, fiable y fácil de manejar. Arma inicial del Guerrero.",
+   "datos": [
+    [
+     "Requisitos",
+     "Fuerza 10, Destreza 10"
+    ],
+    [
+     "Escalado",
+     "Fuerza C, Destreza C"
+    ],
+    [
+     "Dónde",
+     "la vende el Herrero Andre por 1.000 almas"
+    ]
+   ]
+  },
+  {
+   "id": "balder-side-sword",
+   "cat": "arma",
+   "es": "Balder Side Sword",
+   "en": "Balder Side Sword",
+   "alias": [
+    "Balder Side Sword"
+   ],
+   "pagina": "Balder_Side_Sword",
+   "desc": "Espada recta que corta y apuñala, muy buena para personajes de Destreza.",
+   "datos": [
+    [
+     "Requisitos",
+     "Fuerza 10, Destreza 14"
+    ],
+    [
+     "Dónde",
+     "la sueltan muy de vez en cuando los caballeros de Balder de la Parroquia de los no muertos"
+    ]
+   ]
+  },
+  {
+   "id": "claymore",
+   "cat": "arma",
+   "es": "Claymore",
+   "en": "Claymore",
+   "alias": [
+    "Claymore"
+   ],
+   "pagina": "Claymore",
+   "desc": "Mandoble que corta y apuñala con buen alcance. De las armas más completas para empezar.",
+   "datos": [
+    [
+     "Requisitos",
+     "Fuerza 16, Destreza 10"
+    ],
+    [
+     "Dónde",
+     "en un cadáver del puente del dragón, en el Burgo de los no muertos"
+    ]
+   ]
+  },
+  {
+   "id": "zweihander",
+   "cat": "arma",
+   "es": "Zweihander",
+   "en": "Zweihander",
+   "alias": [
+    "Zweihander"
+   ],
+   "pagina": "Zweihander",
+   "desc": "Espadón enorme que derriba enemigos. Se consigue casi al principio si te atreves con los esqueletos.",
+   "datos": [
+    [
+     "Requisitos",
+     "Fuerza 24, Destreza 10"
+    ],
+    [
+     "Dónde",
+     "en un cadáver del cementerio que hay detrás del Santuario de Enlace de Fuego, protegido por esqueletos"
+    ]
+   ]
+  },
+  {
+   "id": "black-knight-sword",
+   "cat": "arma",
+   "es": "Black Knight Sword",
+   "en": "Black Knight Sword",
+   "alias": [
+    "Black Knight Sword"
+   ],
+   "pagina": "Black_Knight_Sword",
+   "desc": "Mandoble de los caballeros negros, con mucho daño y más daño contra demonios.",
+   "datos": [
+    [
+     "Requisitos",
+     "Fuerza 20, Destreza 18"
+    ],
+    [
+     "Dónde",
+     "lo sueltan (no siempre) los Caballeros negros de espada"
+    ]
+   ]
+  },
+  {
+   "id": "black-knight-halberd",
+   "cat": "arma",
+   "es": "Black Knight Halberd",
+   "en": "Black Knight Halberd",
+   "alias": [
+    "Black Knight Halberd"
+   ],
+   "pagina": "Black_Knight_Halberd",
+   "desc": "Alabarda con muchísimo daño y alcance.",
+   "datos": [
+    [
+     "Requisitos",
+     "Fuerza 32, Destreza 18"
+    ],
+    [
+     "Dónde",
+     "la suelta (no siempre) el Caballero negro de alabarda de la Cuenca Tenebrosa"
+    ]
+   ]
+  },
+  {
+   "id": "uchigatana",
+   "cat": "arma",
+   "es": "Uchigatana",
+   "en": "Uchigatana",
+   "alias": [
+    "Uchigatana"
+   ],
+   "pagina": "Uchigatana",
+   "desc": "Katana rápida que hace sangrar. La favorita de los personajes de Destreza.",
+   "datos": [
+    [
+     "Requisitos",
+     "Fuerza 14, Destreza 14"
+    ],
+    [
+     "Dónde",
+     "la suelta el Mercader no muerto del Burgo si lo matas; también la vende Shiva del Este"
+    ]
+   ]
+  },
+  {
+   "id": "estoc",
+   "cat": "arma",
+   "es": "Estoc",
+   "en": "Estoc",
+   "alias": [
+    "Estoc"
+   ],
+   "pagina": "Estoc",
+   "desc": "Espada perforante de largo alcance, para apuñalar detrás del escudo.",
+   "datos": [
+    [
+     "Requisitos",
+     "Fuerza 10, Destreza 12"
+    ],
+    [
+     "Dónde",
+     "en un cadáver de la parte baja del Santuario de Enlace de Fuego, camino de Nuevo Londo"
+    ]
+   ]
+  },
+  {
+   "id": "winged-spear",
+   "cat": "arma",
+   "es": "Winged Spear",
+   "en": "Winged Spear",
+   "alias": [
+    "Winged Spear",
+    "Lanza alada"
+   ],
+   "pagina": "Winged_Spear",
+   "desc": "Lanza larga para atacar con el escudo levantado.",
+   "datos": [
+    [
+     "Requisitos",
+     "Fuerza 13, Destreza 15"
+    ],
+    [
+     "Dónde",
+     "en el cementerio del Santuario de Enlace de Fuego"
+    ]
+   ]
+  },
+  {
+   "id": "battle-axe",
+   "cat": "arma",
+   "es": "Battle Axe",
+   "en": "Battle Axe",
+   "alias": [
+    "Battle Axe",
+    "Hacha de batalla"
+   ],
+   "pagina": "Battle_Axe",
+   "desc": "Hacha sencilla con buen daño desde el principio.",
+   "datos": [
+    [
+     "Requisitos",
+     "Fuerza 12, Destreza 8"
+    ],
+    [
+     "Dónde",
+     "la vende el Herrero Andre por 1.000 almas"
+    ]
+   ]
+  },
+  {
+   "id": "mace",
+   "cat": "arma",
+   "es": "Mace",
+   "en": "Mace",
+   "alias": [
+    "Mace"
+   ],
+   "pagina": "Mace",
+   "desc": "Maza de golpe contundente, muy buena contra esqueletos y enemigos con armadura.",
+   "datos": [
+    [
+     "Requisitos",
+     "Fuerza 12"
+    ],
+    [
+     "Dónde",
+     "arma inicial del Clérigo; en un cadáver de las Catacumbas antes del Molinete"
+    ]
+   ]
+  },
+  {
+   "id": "reinforced-club",
+   "cat": "arma",
+   "es": "Reinforced Club",
+   "en": "Reinforced Club",
+   "alias": [
+    "Reinforced Club",
+    "Garrote reforzado"
+   ],
+   "pagina": "Reinforced_Club",
+   "desc": "Garrote con pinchos que pega muy fuerte para lo poco que pide.",
+   "datos": [
+    [
+     "Requisitos",
+     "Fuerza 12"
+    ],
+    [
+     "Dónde",
+     "lo vende el Mercader no muerto del Burgo"
+    ]
+   ]
+  },
+  {
+   "id": "great-club",
+   "cat": "arma",
+   "es": "Great Club",
+   "en": "Great Club",
+   "alias": [
+    "Great Club",
+    "Gran garrote"
+   ],
+   "pagina": "Great_Club",
+   "desc": "Garrote gigante para personajes de Fuerza pura. Tumba a casi todo.",
+   "datos": [
+    [
+     "Requisitos",
+     "Fuerza 28"
+    ],
+    [
+     "Dónde",
+     "Ciudad Infestada, en una isla con bárbaros que lanzan rocas, cerca de los Dominios de Quelaag"
+    ]
+   ]
+  },
+  {
+   "id": "great-scythe",
+   "cat": "arma",
+   "es": "Great Scythe",
+   "en": "Great Scythe",
+   "alias": [
+    "Great Scythe",
+    "Gran guadaña"
+   ],
+   "pagina": "Great_Scythe",
+   "desc": "Guadaña de largo alcance que hace sangrar.",
+   "datos": [
+    [
+     "Requisitos",
+     "Fuerza 14, Destreza 14"
+    ],
+    [
+     "Dónde",
+     "Catacumbas, saltando desde el segundo puente giratorio con pinchos"
+    ]
+   ]
+  },
+  {
+   "id": "quelaags-furysword",
+   "cat": "arma",
+   "es": "Quelaag's Furysword",
+   "en": "Quelaag's Furysword",
+   "alias": [
+    "Quelaag's Furysword"
+   ],
+   "pagina": "Quelaag's_Furysword",
+   "desc": "Espada curva de fuego hecha con el alma de Quelaag. Pega más cuanta más Humanidad llevas.",
+   "datos": [
+    [
+     "Requisitos",
+     "Fuerza 11, Destreza 13"
+    ],
+    [
+     "Dónde",
+     "el Herrero gigante la forja con una espada curva +10 y el alma de Quelaag"
+    ]
+   ]
+  },
+  {
+   "id": "dragonslayer-spear",
+   "cat": "arma",
+   "es": "Dragonslayer Spear",
+   "en": "Dragonslayer Spear",
+   "alias": [
+    "Dragonslayer Spear"
+   ],
+   "pagina": "Dragonslayer_Spear",
+   "desc": "La lanza de rayo de Ornstein. Su ataque fuerte lanza un rayo.",
+   "datos": [
+    [
+     "Requisitos",
+     "Fuerza 24, Destreza 24"
+    ],
+    [
+     "Dónde",
+     "el Herrero gigante la forja con una lanza +10 y el alma de Ornstein"
+    ]
+   ]
+  },
+  {
+   "id": "moonlight-greatsword",
+   "cat": "arma",
+   "es": "Moonlight Greatsword",
+   "en": "Moonlight Greatsword",
+   "alias": [
+    "Moonlight Greatsword",
+    "Espada lunar"
+   ],
+   "pagina": "Moonlight_Greatsword",
+   "desc": "La legendaria espada lunar, hecha de la cola de Seath. Escala con Inteligencia y lanza ondas de magia.",
+   "datos": [
+    [
+     "Requisitos",
+     "Fuerza 16, Destreza 10, Inteligencia 28"
+    ],
+    [
+     "Dónde",
+     "cortando la cola a Seath el Descamado"
+    ]
+   ]
+  },
+  {
+   "id": "gold-tracer",
+   "cat": "arma",
+   "es": "Gold Tracer",
+   "en": "Gold Tracer",
+   "alias": [
+    "Gold Tracer"
+   ],
+   "pagina": "Gold_Tracer",
+   "desc": "Espada curva de Ciaran: rapidísima y con mucho sangrado.",
+   "datos": [
+    [
+     "Requisitos",
+     "Fuerza 9, Destreza 25"
+    ],
+    [
+     "Dónde",
+     "Ciaran te la da a cambio de la Soul of Artorias (DLC)"
+    ]
+   ]
+  },
+  {
+   "id": "artorias-greatsword",
+   "cat": "arma",
+   "es": "Greatsword of Artorias",
+   "en": "Greatsword of Artorias",
+   "alias": [
+    "Greatsword of Artorias",
+    "Espada de Artorias"
+   ],
+   "pagina": "Greatsword_of_Artorias",
+   "desc": "El espadón de Artorias, hecho con el alma de Sif.",
+   "datos": [
+    [
+     "Requisitos",
+     "Fuerza 24, Destreza 18, Inteligencia 20, Fe 20"
+    ],
+    [
+     "Dónde",
+     "el Herrero gigante la forja con la Broken Straight Sword +10 y el alma de Sif"
+    ]
+   ]
+  },
+  {
+   "id": "grass-crest-shield",
+   "cat": "escudo",
+   "es": "Grass Crest Shield",
+   "en": "Grass Crest Shield",
+   "alias": [
+    "Grass Crest Shield"
+   ],
+   "pagina": "Grass_Crest_Shield",
+   "desc": "Escudo mediano que recupera antes el aguante. De los mejores escudos para cualquier personaje.",
+   "datos": [
+    [
+     "Dónde",
+     "Cuenca Tenebrosa, al pie del Jardín Tenebroso, vigilado por un Caballero negro"
+    ]
+   ]
+  },
+  {
+   "id": "crest-shield",
+   "cat": "escudo",
+   "es": "Crest Shield",
+   "en": "Crest Shield",
+   "alias": [
+    "Crest Shield"
+   ],
+   "pagina": "Crest_Shield",
+   "desc": "Escudo con muchísima defensa mágica y pocos requisitos.",
+   "datos": [
+    [
+     "Dónde",
+     "lo suelta Oscar de Astora cuando vuelves al Refugio de los no muertos"
+    ]
+   ]
+  },
+  {
+   "id": "black-knight-shield",
+   "cat": "escudo",
+   "es": "Black Knight Shield",
+   "en": "Black Knight Shield",
+   "alias": [
+    "Black Knight Shield"
+   ],
+   "pagina": "Black_Knight_Shield",
+   "desc": "Escudo pesado que para muy bien el fuego.",
+   "datos": [
+    [
+     "Dónde",
+     "lo sueltan (pocas veces) los Caballeros negros"
+    ]
+   ]
+  },
+  {
+   "id": "spider-shield",
+   "cat": "escudo",
+   "es": "Spider Shield",
+   "en": "Spider Shield",
+   "alias": [
+    "Spider Shield"
+   ],
+   "pagina": "Spider_Shield",
+   "desc": "Escudo pequeño que para el veneno: útil en la Ciudad Infestada.",
+   "datos": [
+    [
+     "Dónde",
+     "Profundidades, cayendo por el agujero tras el primer carnicero; equipo inicial del Bandido"
+    ]
+   ]
+  },
+  {
+   "id": "greatshield-of-artorias",
+   "cat": "escudo",
+   "es": "Greatshield of Artorias",
+   "en": "Greatshield of Artorias",
+   "alias": [
+    "Greatshield of Artorias"
+   ],
+   "pagina": "Greatshield_of_Artorias",
+   "desc": "Gran escudo con la mayor estabilidad del juego. Lo para casi todo sin cansarte.",
+   "datos": [
+    [
+     "Dónde",
+     "el Herrero gigante lo forja con un escudo +10 y el alma de Sif"
+    ]
+   ]
+  },
+  {
+   "id": "sorcerers-catalyst",
+   "cat": "catalizador",
+   "es": "Sorcerer's Catalyst",
+   "en": "Sorcerer's Catalyst",
+   "alias": [
+    "Sorcerer's Catalyst"
+   ],
+   "pagina": "Sorcerer's_Catalyst",
+   "desc": "Catalizador básico para lanzar hechicerías.",
+   "datos": [
+    [
+     "Dónde",
+     "en la misma sala donde rescatas a Griggs; también lo vende Griggs"
+    ]
+   ]
+  },
+  {
+   "id": "logans-catalyst",
+   "cat": "catalizador",
+   "es": "Logan's Catalyst",
+   "en": "Logan's Catalyst",
+   "alias": [
+    "Logan's Catalyst"
+   ],
+   "pagina": "Logan's_Catalyst",
+   "desc": "El catalizador de Logan, con más potencia de hechicería.",
+   "datos": [
+    [
+     "Dónde",
+     "al final de la historia de Logan, en los Archivos del Duque"
+    ]
+   ]
+  },
+  {
+   "id": "talisman",
+   "cat": "catalizador",
+   "es": "Talisman",
+   "en": "Talisman",
+   "alias": [
+    "Talisman",
+    "Talismán"
+   ],
+   "pagina": "Talisman",
+   "desc": "Talismán básico para lanzar milagros.",
+   "datos": [
+    [
+     "Dónde",
+     "en un cofre del Santuario de Enlace de Fuego, bajo el ascensor a la Parroquia; también lo vende Petrus"
+    ]
+   ]
+  },
+  {
+   "id": "canvas-talisman",
+   "cat": "catalizador",
+   "es": "Canvas Talisman",
+   "en": "Canvas Talisman",
+   "alias": [
+    "Canvas Talisman"
+   ],
+   "pagina": "Canvas_Talisman",
+   "desc": "Talismán con más potencia para milagros cuando tienes mucha Fe.",
+   "datos": [
+    [
+     "Dónde",
+     "equipo inicial del Clérigo; lo vende Patches"
+    ]
+   ]
+  },
+  {
+   "id": "pyromancy-flame",
+   "cat": "catalizador",
+   "es": "Pyromancy Flame",
+   "en": "Pyromancy Flame",
+   "alias": [
+    "Pyromancy Flame",
+    "Llama de piromancia"
+   ],
+   "pagina": "Pyromancy_Flame",
+   "desc": "La llama para lanzar piromancias. No pide atributos: su daño solo depende de lo que la mejores.",
+   "datos": [
+    [
+     "Dónde",
+     "equipo inicial del Piromántico; te la da Laurentius si lo rescatas en las Profundidades"
+    ]
+   ]
+  },
+  {
+   "id": "soul-arrow",
+   "cat": "hechiceria",
+   "es": "Soul Arrow",
+   "en": "Soul Arrow",
+   "alias": [
+    "Soul Arrow",
+    "Flecha de alma"
+   ],
+   "pagina": "Soul_Arrow",
+   "desc": "La primera hechicería: un proyectil de magia.",
+   "datos": [
+    [
+     "Dónde",
+     "la venden Griggs y Logan"
+    ]
+   ]
+  },
+  {
+   "id": "great-heavy-soul-arrow",
+   "cat": "hechiceria",
+   "es": "Great Heavy Soul Arrow",
+   "en": "Great Heavy Soul Arrow",
+   "alias": [
+    "Great Heavy Soul Arrow"
+   ],
+   "pagina": "Great_Heavy_Soul_Arrow",
+   "desc": "Flecha de alma lenta pero muy fuerte.",
+   "datos": [
+    [
+     "Dónde",
+     "la venden Griggs y Logan"
+    ]
+   ]
+  },
+  {
+   "id": "homing-soulmass",
+   "cat": "hechiceria",
+   "es": "Homing Soulmass",
+   "en": "Homing Soulmass",
+   "alias": [
+    "Homing Soulmass"
+   ],
+   "pagina": "Homing_Soulmass",
+   "desc": "Orbes de magia que flotan a tu alrededor y persiguen al enemigo. Más Inteligencia, más orbes.",
+   "datos": [
+    [
+     "Dónde",
+     "la venden Griggs y Logan"
+    ]
+   ]
+  },
+  {
+   "id": "crystal-soul-spear",
+   "cat": "hechiceria",
+   "es": "Crystal Soul Spear",
+   "en": "Crystal Soul Spear",
+   "alias": [
+    "Crystal Soul Spear"
+   ],
+   "pagina": "Crystal_Soul_Spear",
+   "desc": "La hechicería de ataque más fuerte del juego.",
+   "datos": [
+    [
+     "Dónde",
+     "la vende Logan en los Archivos del Duque"
+    ]
+   ]
+  },
+  {
+   "id": "great-magic-weapon",
+   "cat": "hechiceria",
+   "es": "Great Magic Weapon",
+   "en": "Great Magic Weapon",
+   "alias": [
+    "Great Magic Weapon"
+   ],
+   "pagina": "Great_Magic_Weapon",
+   "desc": "Añade mucho daño mágico a tu arma durante un rato.",
+   "datos": [
+    [
+     "Dónde",
+     "Anor Londo, cortando la lámpara de la pasarela ante la entrada al Mundo pintado"
+    ]
+   ]
+  },
+  {
+   "id": "heal",
+   "cat": "milagro",
+   "es": "Heal",
+   "en": "Heal",
+   "alias": [
+    "Heal"
+   ],
+   "pagina": "Heal",
+   "desc": "Milagro básico de curación.",
+   "datos": [
+    [
+     "Dónde",
+     "lo venden Petrus, Rhea y Patches"
+    ]
+   ]
+  },
+  {
+   "id": "great-heal-excerpt",
+   "cat": "milagro",
+   "es": "Great Heal Excerpt",
+   "en": "Great Heal Excerpt",
+   "alias": [
+    "Great Heal Excerpt"
+   ],
+   "pagina": "Great_Heal_Excerpt",
+   "desc": "Curación grande con pocos usos.",
+   "datos": [
+    [
+     "Dónde",
+     "lo venden Petrus, Rhea y Patches"
+    ]
+   ]
+  },
+  {
+   "id": "lightning-spear",
+   "cat": "milagro",
+   "es": "Lightning Spear",
+   "en": "Lightning Spear",
+   "alias": [
+    "Lightning Spear"
+   ],
+   "pagina": "Lightning_Spear",
+   "desc": "Lanza de rayo, el milagro de ataque básico. Muy fuerte contra dragones.",
+   "datos": [
+    [
+     "Dónde",
+     "regalo al unirte a la alianza Guerreros de la luz solar (Parroquia de los no muertos)"
+    ]
+   ]
+  },
+  {
+   "id": "sunlight-spear",
+   "cat": "milagro",
+   "es": "Sunlight Spear",
+   "en": "Sunlight Spear",
+   "alias": [
+    "Sunlight Spear"
+   ],
+   "pagina": "Sunlight_Spear",
+   "desc": "La lanza de rayo más poderosa del juego.",
+   "datos": [
+    [
+     "Dónde",
+     "alianza Guerreros de la luz solar, ofreciendo el alma de Gwyn"
+    ]
+   ]
+  },
+  {
+   "id": "wrath-of-the-gods",
+   "cat": "milagro",
+   "es": "Wrath of the Gods",
+   "en": "Wrath of the Gods",
+   "alias": [
+    "Wrath of the Gods"
+   ],
+   "pagina": "Wrath_of_the_Gods",
+   "desc": "Onda de fuerza alrededor de ti que derriba a los enemigos.",
+   "datos": [
+    [
+     "Dónde",
+     "lo vende Rhea de Thorolund por 10.000 almas"
+    ]
+   ]
+  },
+  {
+   "id": "fireball",
+   "cat": "piromancia",
+   "es": "Fireball",
+   "en": "Fireball",
+   "alias": [
+    "Fireball",
+    "Bola de fuego"
+   ],
+   "pagina": "Fireball",
+   "desc": "La piromancia básica: una bola de fuego que explota.",
+   "datos": [
+    [
+     "Dónde",
+     "la venden Laurentius y Quelana"
+    ]
+   ]
+  },
+  {
+   "id": "combustion",
+   "cat": "piromancia",
+   "es": "Combustion",
+   "en": "Combustion",
+   "alias": [
+    "Combustion"
+   ],
+   "pagina": "Combustion",
+   "desc": "Llamarada a corta distancia que pega muchísimo.",
+   "datos": [
+    [
+     "Dónde",
+     "la venden Laurentius y Quelana"
+    ]
+   ]
+  },
+  {
+   "id": "great-combustion",
+   "cat": "piromancia",
+   "es": "Great Combustion",
+   "en": "Great Combustion",
+   "alias": [
+    "Great Combustion"
+   ],
+   "pagina": "Great_Combustion",
+   "desc": "La versión mejorada de Combustion, de las piromancias que más daño hacen.",
+   "datos": [
+    [
+     "Dónde",
+     "la vende Quelana por 5.000 almas"
+    ]
+   ]
+  },
+  {
+   "id": "great-chaos-fireball",
+   "cat": "piromancia",
+   "es": "Great Chaos Fireball",
+   "en": "Great Chaos Fireball",
+   "alias": [
+    "Great Chaos Fireball"
+   ],
+   "pagina": "Great_Chaos_Fireball",
+   "desc": "Gran bola de fuego del caos que deja lava en el suelo.",
+   "datos": [
+    [
+     "Dónde",
+     "regalo al unirte a la alianza Siervos del Caos"
+    ]
+   ]
+  },
+  {
+   "id": "power-within",
+   "cat": "piromancia",
+   "es": "Power Within",
+   "en": "Power Within",
+   "alias": [
+    "Power Within",
+    "Poder interior"
+   ],
+   "pagina": "Power_Within",
+   "desc": "Sube mucho tu daño y tu aguante a cambio de ir perdiendo vida.",
+   "datos": [
+    [
+     "Dónde",
+     "Ciudad Infestada, bajo el enemigo pegado a la pared"
+    ]
+   ]
+  },
+  {
+   "id": "elite-knight-set",
+   "cat": "equipo",
+   "es": "Conjunto de caballero de élite",
+   "en": "Elite Knight Set",
+   "alias": [
+    "Conjunto de caballero de élite",
+    "Elite Knight Set"
+   ],
+   "pagina": "Elite_Knight_Set",
+   "desc": "La armadura del Caballero: equilibrada y con buen aspecto.",
+   "datos": [
+    [
+     "Dónde",
+     "Jardín Tenebroso, en el bosque que hay tras la niebla blanca, a la derecha de la gran puerta sellada"
+    ]
+   ]
+  },
+  {
+   "id": "havels-set",
+   "cat": "equipo",
+   "es": "Conjunto de Havel",
+   "en": "Havel's Set",
+   "alias": [
+    "Conjunto de Havel",
+    "Havel's Set"
+   ],
+   "pagina": "Havel's_Set",
+   "desc": "La armadura más pesada y resistente. Necesitas mucho peso libre para moverte con ella.",
+   "datos": [
+    [
+     "Dónde",
+     "Anor Londo, en el sótano del edificio principal, tras una chimenea falsa"
+    ]
+   ]
+  },
+  {
+   "id": "silver-knight-set",
+   "cat": "equipo",
+   "es": "Conjunto de caballero de plata",
+   "en": "Silver Knight Set",
+   "alias": [
+    "Conjunto de caballero de plata",
+    "Silver Knight Set"
+   ],
+   "pagina": "Silver_Knight_Set",
+   "desc": "La armadura de los caballeros de plata de Anor Londo.",
+   "datos": [
+    [
+     "Dónde",
+     "Anor Londo, en un cofre vigilado por un Caballero de plata con lanza"
+    ]
+   ]
+  },
+  {
+   "id": "black-iron-set",
+   "cat": "equipo",
+   "es": "Conjunto de hierro negro",
+   "en": "Black Iron Set",
+   "alias": [
+    "Conjunto de hierro negro",
+    "Black Iron Set"
+   ],
+   "pagina": "Black_Iron_Set",
+   "desc": "La armadura de Tarkus: muy pesada y muy resistente al fuego.",
+   "datos": [
+    [
+     "Dónde",
+     "Anor Londo, en el cadáver de Tarkus, a la izquierda del cuadro del Mundo pintado"
+    ]
+   ]
+  },
+  {
+   "id": "wanderer-set",
+   "cat": "equipo",
+   "es": "Conjunto de vagabundo",
+   "en": "Wanderer Set",
+   "alias": [
+    "Conjunto de vagabundo",
+    "Wanderer Set"
+   ],
+   "pagina": "Wanderer_Set",
+   "desc": "Armadura ligera para personajes rápidos.",
+   "datos": [
+    [
+     "Dónde",
+     "equipo inicial del Vagabundo; también en la Ciudad Infestada"
+    ]
+   ]
+  },
+  {
+   "id": "havels-ring",
+   "cat": "anillo",
+   "es": "Havel's Ring",
+   "en": "Havel's Ring",
+   "alias": [
+    "Havel's Ring",
+    "Anillo de Havel"
+   ],
+   "pagina": "Havel's_Ring",
+   "desc": "Aumenta mucho el peso que puedes llevar.",
+   "datos": [
+    [
+     "Dónde",
+     "lo suelta Havel la Roca en la torre que une el Burgo con la Cuenca Tenebrosa (necesitas la Master Key o la llave del sótano)"
+    ]
+   ]
+  },
+  {
+   "id": "ring-of-favor",
+   "cat": "anillo",
+   "es": "Ring of Favor and Protection",
+   "en": "Ring of Favor and Protection",
+   "alias": [
+    "Ring of Favor and Protection",
+    "Anillo de favor y protección"
+   ],
+   "pagina": "Ring_of_Favor_and_Protection",
+   "desc": "Sube vida, aguante y peso máximo a la vez, pero se rompe si te lo quitas.",
+   "datos": [
+    [
+     "Dónde",
+     "lo suelta Lautrec al matarlo"
+    ]
+   ]
+  },
+  {
+   "id": "hornet-ring",
+   "cat": "anillo",
+   "es": "Hornet Ring",
+   "en": "Hornet Ring",
+   "alias": [
+    "Hornet Ring",
+    "Anillo del avispón"
+   ],
+   "pagina": "Hornet_Ring",
+   "desc": "Sube muchísimo el daño de los golpes críticos.",
+   "datos": [
+    [
+     "Dónde",
+     "tras la tumba donde aparece Sif, en el Jardín Tenebroso (se puede coger sin luchar)"
+    ]
+   ]
+  },
+  {
+   "id": "cloranthy-ring",
+   "cat": "anillo",
+   "es": "Cloranthy Ring",
+   "en": "Cloranthy Ring",
+   "alias": [
+    "Cloranthy Ring",
+    "Anillo de cloranto"
+   ],
+   "pagina": "Cloranthy_Ring",
+   "desc": "Recupera antes el aguante.",
+   "datos": [
+    [
+     "Dónde",
+     "en una zona oculta en el centro del Gran Hueco, saltando al centro del árbol"
+    ]
+   ]
+  },
+  {
+   "id": "red-tearstone-ring",
+   "cat": "anillo",
+   "es": "Red Tearstone Ring",
+   "en": "Red Tearstone Ring",
+   "alias": [
+    "Red Tearstone Ring",
+    "Anillo de lágrima roja"
+   ],
+   "pagina": "Red_Tearstone_Ring",
+   "desc": "Con poca vida, tu daño sube muchísimo.",
+   "datos": [
+    [
+     "Dónde",
+     "Valle de los dragones, encima de la gran puerta"
+    ]
+   ]
+  },
+  {
+   "id": "rare-ring-of-sacrifice",
+   "cat": "anillo",
+   "es": "Rare Ring of Sacrifice",
+   "en": "Rare Ring of Sacrifice",
+   "alias": [
+    "Rare Ring of Sacrifice"
+   ],
+   "pagina": "Rare_Ring_of_Sacrifice",
+   "desc": "Si mueres con él, no pierdes almas ni humanidad, pero se rompe.",
+   "datos": [
+    [
+     "Dónde",
+     "Fortaleza de Sen, en la torre del arquero Ricard; hay más en Nuevo Londo e Izalith"
+    ]
+   ]
+  },
+  {
+   "id": "wolf-ring",
+   "cat": "anillo",
+   "es": "Wolf Ring",
+   "en": "Wolf Ring",
+   "alias": [
+    "Wolf Ring",
+    "Anillo del lobo"
+   ],
+   "pagina": "Wolf_Ring",
+   "desc": "Aumenta el aguante (poise) para que no te interrumpan.",
+   "datos": [
+    [
+     "Dónde",
+     "Jardín Tenebroso, en la parte baja, a la derecha de la gran puerta"
+    ]
+   ]
+  },
+  {
+   "id": "ring-of-steel-protection",
+   "cat": "anillo",
+   "es": "Ring of Steel Protection",
+   "en": "Ring of Steel Protection",
+   "alias": [
+    "Ring of Steel Protection"
+   ],
+   "pagina": "Ring_of_Steel_Protection",
+   "desc": "Aumenta la defensa física.",
+   "datos": [
+    [
+     "Dónde",
+     "Fortaleza de Sen, en un cofre en lo alto de la primera zona de rocas rodantes"
+    ]
+   ]
+  },
+  {
+   "id": "dark-wood-grain-ring",
+   "cat": "anillo",
+   "es": "Dark Wood Grain Ring",
+   "en": "Dark Wood Grain Ring",
+   "alias": [
+    "Dark Wood Grain Ring"
+   ],
+   "pagina": "Dark_Wood_Grain_Ring",
+   "desc": "Cambia tu voltereta por un salto mortal si llevas poco peso.",
+   "datos": [
+    [
+     "Dónde",
+     "lo suelta el ninja guardaespaldas de Shiva del Este"
+    ]
+   ]
+  },
+  {
+   "id": "ring-of-the-evil-eye",
+   "cat": "anillo",
+   "es": "Ring of the Evil Eye",
+   "en": "Ring of the Evil Eye",
+   "alias": [
+    "Ring of the Evil Eye"
+   ],
+   "pagina": "Ring_of_the_Evil_Eye",
+   "desc": "Recuperas vida cada vez que matas a un enemigo.",
+   "datos": [
+    [
+     "Dónde",
+     "Profundidades, en la zona de los basiliscos"
+    ]
+   ]
+  },
+  {
+   "id": "white-seance-ring",
+   "cat": "anillo",
+   "es": "White Seance Ring",
+   "en": "White Seance Ring",
+   "alias": [
+    "White Seance Ring"
+   ],
+   "pagina": "White_Seance_Ring",
+   "desc": "Da más ranuras para memorizar hechizos.",
+   "datos": [
+    [
+     "Dónde",
+     "Los Archivos del Duque, cerca de la salida de la prisión"
+    ]
+   ]
+  },
+  {
+   "id": "dusk-crown-ring",
+   "cat": "anillo",
+   "es": "Dusk Crown Ring",
+   "en": "Dusk Crown Ring",
+   "alias": [
+    "Dusk Crown Ring"
+   ],
+   "pagina": "Dusk_Crown_Ring",
+   "desc": "Duplica los usos de tus hechizos a cambio de la mitad de la vida.",
+   "datos": [
+    [
+     "Dónde",
+     "aparece tras vencer a la Hidra de la Cuenca Tenebrosa"
+    ]
+   ]
+  }
+ ]
+}

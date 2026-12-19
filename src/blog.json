@@ -1,0 +1,418 @@
+{
+ "_nota": "Entradas del blog (solo en español). tipo: guia | ruta | reto. img: wiki:<id> o hoguera:<id>. Texto con [[hoguera]], [[a:zona]], *cursiva*; las fichas de la wiki se enlazan solas. equipo: ids de wiki.json que salen como tarjetas.",
+ "posts": [
+  {
+   "slug": "guia-novato-dark-souls-sin-spoilers",
+   "tipo": "guia",
+   "sinSpoilers": true,
+   "titulo": "Guía de novato de Dark Souls sin spoilers",
+   "fecha": "2026-12-19",
+   "img": "hoguera:firelink-shrine--firelink-shrine",
+   "resumen": "Lo que conviene saber antes de tu primera partida a Dark Souls: qué clase y regalo elegir, cómo funcionan las almas, la Humanidad y las hogueras, y los errores que más cuestan. Sin destripar la historia.",
+   "intro": "Dark Souls tiene fama de injusto, pero casi todo lo que te mata se puede aprender. Esta guía te cuenta lo básico para no sufrir de más, sin destripar la historia, los jefes ni los secretos. Lo demás es mejor descubrirlo.",
+   "secciones": [
+    {
+     "h": "Qué clase y qué regalo elegir",
+     "p": [
+      "La clase solo decide cómo empiezas: con el tiempo puedes subir lo que quieras. Para una primera partida, el Caballero (mucha vida y buena armadura) o el Guerrero (buena arma y escudo) son lo más cómodo. El Piromántico empieza flojo, pero su magia crece muy rápido y es muy fácil de usar.",
+      "De regalo, la *Master Key* es la favorita: abre muchas puertas y atajos desde el principio. Si te ves perdido, es la mejor elección."
+     ]
+    },
+    {
+     "h": "Las almas y la Humanidad",
+     "p": [
+      "Las almas sirven para todo: subir de nivel, comprar y mejorar armas. Si mueres, se quedan donde caíste; si vuelves sin morir, las recuperas. Si mueres antes, se pierden. Gástalas a menudo y no te las juegues con muchas encima.",
+      "La Humanidad te devuelve la forma humana en una hoguera. Humano puedes invocar ayuda contra los jefes, pero también te pueden invadir otros jugadores. Gastando Humanidad en la hoguera la *avivas*: te da más frascos de Estus."
+     ]
+    },
+    {
+     "h": "Las hogueras y el mundo",
+     "p": [
+      "Descansar en una hoguera rellena tu vida y tu Estus, pero hace que vuelvan casi todos los enemigos. Durante gran parte del juego no puedes viajar entre hogueras: te mueves a pie, y por eso los atajos son tan importantes. Abre cada puerta y cada ascensor que veas.",
+      "Desde [[firelink-shrine--firelink-shrine]] salen varios caminos. Si un camino tiene enemigos a los que no consigues hacer daño, probablemente no es por ahí todavía: busca otra salida."
+     ]
+    },
+    {
+     "h": "Cómo pelear sin morir tanto",
+     "p": [
+      "Mira la barra de aguante: atacar, rodar y cubrirte la gastan. Si te quedas sin ella, estás vendido. Ataca una o dos veces y vuelve a cubrirte o a apartarte; la avaricia es lo que más mata.",
+      "No lleves más peso del necesario. Con menos de la mitad del peso máximo ruedas bien; si pasas de la mitad, ruedas torpe y lento.",
+      "Mejora una sola arma en lugar de muchas. El herrero Andre, en la Parroquia de los no muertos, mejora armas con *titanita*, que encontrarás por el camino. Un arma +5 a tiempo vale más que diez armas nuevas."
+     ]
+    },
+    {
+     "h": "Errores típicos de la primera partida",
+     "p": [
+      "Atacar sin querer a un personaje amistoso: se vuelve hostil y pierdes lo que te vendía. Si pasa, existe una forma de pedir perdón, pero cuesta.",
+      "Saltarse personajes: hablar con todos hasta agotar el diálogo abre muchas historias y tiendas.",
+      "Gastar los objetos raros en cuanto los encuentras. Lee siempre qué hace un objeto antes de usarlo."
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "mejores-armas-primera-partida-dark-souls",
+   "tipo": "guia",
+   "titulo": "Mejores armas para tu primera partida a Dark Souls",
+   "fecha": "2026-12-19",
+   "img": "wiki:claymore",
+   "resumen": "Las armas que más ayudan en una primera partida a Dark Souls, dónde conseguirlas pronto y por qué son mejores que lo que llevas, según tu estilo.",
+   "intro": "No hace falta buscar el arma perfecta: cualquier arma bien mejorada sirve para terminar el juego. Pero algunas se consiguen muy pronto y facilitan mucho las primeras horas. Estas son las más recomendadas, con dónde están y para qué tipo de personaje sirven.",
+   "secciones": [
+    {
+     "h": "Para empezar fuerte desde el principio",
+     "p": [
+      "La *Drake Sword* se consigue cortando la cola al dragón del puente del Burgo, a veces con unas flechas desde abajo. Pega muchísimo durante las primeras zonas, aunque no escala con atributos y se queda corta a mitad del juego.",
+      "La *Claymore* está en un cadáver del mismo puente del dragón. Corta y apuñala, tiene buen alcance y sirve hasta el final. Para muchos jugadores es la mejor arma de una primera partida."
+     ],
+     "equipo": ["drake-sword", "claymore", "zweihander"]
+    },
+    {
+     "h": "Para personajes rápidos (Destreza)",
+     "p": [
+      "La *Uchigatana* hace sangrar y es muy rápida. La *Balder Side Sword* corta y apuñala, pero cuesta conseguirla. El *Estoc* apuñala desde lejos y está nada más empezar, bajando del Santuario."
+     ],
+     "equipo": ["uchigatana", "balder-side-sword", "estoc", "winged-spear"]
+    },
+    {
+     "h": "Para personajes de Fuerza",
+     "p": [
+      "Las armas de golpe son muy buenas contra esqueletos y enemigos con armadura. El *Reinforced Club* pega mucho para lo poco que pide; la *Mace* es más fiable. Si subes mucho la Fuerza, el *Great Club* lo tumba casi todo."
+     ],
+     "equipo": ["reinforced-club", "mace", "battle-axe", "great-club"]
+    },
+    {
+     "h": "Las armas de los Caballeros negros",
+     "p": [
+      "Los Caballeros negros, que encuentras por todo Lordran, a veces sueltan sus armas. Son de las más fuertes del juego, pero piden mucha Fuerza y Destreza y no se pueden encantar. Si una te cae pronto, merece la pena subir atributos para usarla."
+     ],
+     "equipo": ["black-knight-sword", "black-knight-halberd"]
+    }
+   ]
+  },
+  {
+   "slug": "ruta-build-fuerza-dark-souls",
+   "tipo": "ruta",
+   "titulo": "Build de Fuerza en Dark Souls: qué subir y qué recoger",
+   "fecha": "2026-12-19",
+   "img": "wiki:havels-set",
+   "resumen": "Ruta para un personaje de Fuerza y armadura pesada en Dark Souls: qué atributos subir, qué armas, armaduras y anillos recoger y en qué orden.",
+   "intro": "Es el estilo más directo: mucha vida, armadura pesada y golpes que tumban. No depende de hechizos ni de esquivar con precisión. Empieza con el Caballero o el Guerrero.",
+   "secciones": [
+    {
+     "h": "Qué atributos subir",
+     "p": [
+      "Vitalidad (vida) hasta 30 pronto. Aguante hasta 30, para atacar y cubrirte sin cansarte. Fuerza poco a poco hasta 40. Resistencia (peso y aguante) lo justo para llevar tu armadura sin pasar de la mitad del peso."
+     ]
+    },
+    {
+     "h": "Ruta: qué ir recogiendo",
+     "pasos": [
+      {
+       "h": "firelink-shrine--firelink-shrine",
+       "t": "Si te atreves, la *Zweihander* está en el cementerio detrás del Santuario, entre esqueletos. Ve rápido, cógela y vuelve."
+      },
+      {
+       "h": "undead-burg--undead-burg",
+       "t": "En el puente del dragón, la *Claymore*. Si te sobran flechas, corta la cola al dragón para la *Drake Sword*."
+      },
+      {
+       "h": "undead-parish--undead-parish",
+       "t": "Haz amistad con el herrero Andre y mejora tu arma. Con la *Master Key* o la llave del sótano, baja a la torre que lleva a la Cuenca Tenebrosa: allí espera Havel, un enemigo durísimo que suelta el *Havel's Ring*."
+      },
+      {
+       "h": "darkroot-basin--darkroot-basin",
+       "t": "Vigilado por un Caballero negro, el *Grass Crest Shield*: recupera antes el aguante."
+      },
+      {
+       "h": "sens-fortress--sens-fortress",
+       "t": "En lo alto de la primera rampa de rocas, el *Ring of Steel Protection*."
+      },
+      {
+       "h": "anor-londo--anor-londo",
+       "t": "En el sótano del edificio principal, tras una chimenea falsa, el conjunto de Havel. Junto al cuadro del Mundo pintado, el conjunto de Tarkus (*Black Iron Set*)."
+      }
+     ],
+     "equipo": ["claymore", "zweihander", "havels-ring", "grass-crest-shield", "havels-set", "black-iron-set"]
+    }
+   ]
+  },
+  {
+   "slug": "ruta-build-destreza-dark-souls",
+   "tipo": "ruta",
+   "titulo": "Build de Destreza en Dark Souls: armas rápidas y sangrado",
+   "fecha": "2026-12-19",
+   "img": "wiki:uchigatana",
+   "resumen": "Ruta para un personaje rápido de Destreza en Dark Souls: katanas, estoques y sangrado, con dónde conseguir cada pieza y qué anillos llevar.",
+   "intro": "Ataques rápidos, sangrado y armadura ligera para rodar bien. Es más exigente que la Fuerza, pero muy divertido. Empieza con el Guerrero, el Vagabundo o el Ladrón.",
+   "secciones": [
+    {
+     "h": "Qué atributos subir",
+     "p": [
+      "Vitalidad hasta 25-30 y Aguante hasta 25. Destreza hasta 40. Unos puntos de Fuerza para cumplir requisitos (14-16). Mantén el peso por debajo de la mitad para rodar rápido."
+     ]
+    },
+    {
+     "h": "Ruta: qué ir recogiendo",
+     "pasos": [
+      {
+       "h": "firelink-shrine--firelink-shrine",
+       "t": "Bajando del Santuario hacia Nuevo Londo, el *Estoc*. En el cementerio, la *Winged Spear*."
+      },
+      {
+       "h": "undead-burg--undead-burg",
+       "t": "El Mercader no muerto vende cosas útiles; si le matas suelta la *Uchigatana*, aunque pierdes su tienda. Más tarde Shiva del Este también la vende."
+      },
+      {
+       "h": "darkroot-garden--darkroot-garden",
+       "t": "En el Jardín Tenebroso, el conjunto de caballero de élite y, en la parte baja, el *Wolf Ring*. Tras la tumba de Sif, el *Hornet Ring*, que sube muchísimo los críticos."
+      },
+      {
+       "h": "the-depths--the-depths",
+       "t": "En la zona de los basiliscos, el *Ring of the Evil Eye*: recuperas vida al matar."
+      }
+     ],
+     "equipo": ["uchigatana", "estoc", "balder-side-sword", "hornet-ring", "dark-wood-grain-ring", "elite-knight-set"]
+    }
+   ]
+  },
+  {
+   "slug": "ruta-build-hechicero-dark-souls",
+   "tipo": "ruta",
+   "titulo": "Build de hechicero en Dark Souls: magia de principio a fin",
+   "fecha": "2026-12-19",
+   "img": "wiki:moonlight-greatsword",
+   "resumen": "Ruta de hechicero en Dark Souls: a quién rescatar para aprender hechicerías, qué catalizadores y anillos coger y cómo llegar a la espada lunar.",
+   "intro": "La hechicería mata desde lejos y hace la primera mitad del juego mucho más fácil. Necesitas rescatar a dos maestros y subir la Inteligencia. Empieza con el Hechicero.",
+   "secciones": [
+    {
+     "h": "Qué atributos subir",
+     "p": [
+      "Inteligencia hasta 40 o más; es lo que sube el daño. Memoria para tener más hechizos a la vez. Vitalidad hasta 25 como mínimo: un hechicero con poca vida muere de un golpe."
+     ]
+    },
+    {
+     "h": "Ruta: a quién rescatar y qué recoger",
+     "pasos": [
+      {
+       "h": "undead-burg--undead-burg",
+       "t": "Rescata a Griggs en el Burgo bajo; vende *Soul Arrow* y *Great Heavy Soul Arrow*. En su sala hay un *Sorcerer's Catalyst*."
+      },
+      {
+       "h": "darkroot-basin--darkroot-basin",
+       "t": "Vence a la Hidra: aparece el *Dusk Crown Ring*, que duplica los usos de tus hechizos. Libera a Dusk del gólem dorado: vende hechicerías propias."
+      },
+      {
+       "h": "sens-fortress--sens-fortress",
+       "t": "Libera a Logan. En el Santuario te vende *Homing Soulmass* y más, con 15 de Inteligencia o más."
+      },
+      {
+       "h": "anor-londo--anor-londo",
+       "t": "Corta la lámpara de la pasarela ante el cuadro del Mundo pintado: *Great Magic Weapon*."
+      },
+      {
+       "h": "the-dukes-archives--prison-cell",
+       "t": "En los Archivos, Logan vende *Crystal Soul Spear*. Busca también el *White Seance Ring*, con más ranuras de hechizo."
+      },
+      {
+       "h": "crystal-cave--crystal-cave",
+       "t": "Contra Seath, córtale la cola: es la *Moonlight Greatsword*, una espada que escala con Inteligencia."
+      }
+     ],
+     "equipo": ["sorcerers-catalyst", "logans-catalyst", "soul-arrow", "homing-soulmass", "crystal-soul-spear", "dusk-crown-ring", "moonlight-greatsword"]
+    }
+   ]
+  },
+  {
+   "slug": "ruta-build-milagros-dark-souls",
+   "tipo": "ruta",
+   "titulo": "Build de milagros en Dark Souls: Fe, rayos y curación",
+   "fecha": "2026-12-19",
+   "img": "wiki:lightning-spear",
+   "resumen": "Ruta para un personaje de Fe en Dark Souls: talismanes, curación, lanzas de rayo y dónde conseguir cada milagro, con qué personajes hablar.",
+   "intro": "Los milagros curan, lanzan rayos y apoyan el combate cuerpo a cuerpo. Un personaje de Fe pega fuerte con su arma y tiene curación de sobra. Empieza con el Clérigo.",
+   "secciones": [
+    {
+     "h": "Qué atributos subir",
+     "p": [
+      "Fe hasta 30-40: los mejores milagros piden 20-30. Memoria para varios milagros. Vitalidad y Aguante como un guerrero, porque vas a pelear de cerca."
+     ]
+    },
+    {
+     "h": "Ruta: qué recoger",
+     "pasos": [
+      {
+       "h": "firelink-shrine--firelink-shrine",
+       "t": "Bajo el ascensor del Santuario hay un cofre con un *Talisman*. Petrus vende *Heal* y otros milagros básicos."
+      },
+      {
+       "h": "undead-burg--sunlight-altar",
+       "t": "Únete a los Guerreros de la luz solar en este altar: te regalan *Lightning Spear*, la mejor arma a distancia de la Fe."
+      },
+      {
+       "h": "undead-parish--undead-parish",
+       "t": "Rescata a Rhea en la Tumba de los gigantes y vendrá a la iglesia de la Parroquia: vende *Wrath of the Gods* y *Great Heal*."
+      }
+     ],
+     "equipo": ["talisman", "canvas-talisman", "heal", "great-heal-excerpt", "lightning-spear", "wrath-of-the-gods", "sunlight-spear"]
+    }
+   ]
+  },
+  {
+   "slug": "ruta-build-piromante-dark-souls",
+   "tipo": "ruta",
+   "titulo": "Build de piromante en Dark Souls: la magia más fácil",
+   "fecha": "2026-12-19",
+   "img": "wiki:pyromancy-flame",
+   "resumen": "Ruta de piromante en Dark Souls: cómo conseguir y mejorar la llama, qué piromancias comprar a Laurentius y Quelana y cuáles son las mejores.",
+   "intro": "La piromancia no pide atributos: su daño depende solo de cuánto mejores la llama. Por eso es la magia más fácil para una primera partida, con cualquier clase. Combina muy bien con un arma y un escudo.",
+   "secciones": [
+    {
+     "h": "Qué atributos subir",
+     "p": [
+      "Como la llama no pide nada, sube lo que necesite tu arma, más Vitalidad y Aguante. Unos puntos de Memoria para llevar dos o tres piromancias. Las almas, gástalas en mejorar la llama."
+     ]
+    },
+    {
+     "h": "Ruta: qué recoger",
+     "pasos": [
+      {
+       "h": "the-depths--the-depths",
+       "t": "Rescata a Laurentius del barril: en el Santuario te da la *Pyromancy Flame* y vende *Fireball* y *Combustion*."
+      },
+      {
+       "h": "blighttown--catwalk",
+       "t": "Bajo el enemigo pegado a la pared de la Ciudad Infestada está *Power Within*, que sube mucho el daño a cambio de vida."
+      },
+      {
+       "h": "blighttown--swamp",
+       "t": "Con la llama a +10, busca a Quelana en el pantano: vende *Great Combustion* y las piromancias más fuertes, y te sube la llama hasta +15."
+      },
+      {
+       "h": "quelaags-domain--daughter-of-chaos",
+       "t": "Si te unes a la alianza de los Siervos del Caos te regalan *Great Chaos Fireball*."
+      }
+     ],
+     "equipo": ["pyromancy-flame", "fireball", "combustion", "great-combustion", "power-within", "great-chaos-fireball"]
+    }
+   ]
+  },
+  {
+   "slug": "mejores-armaduras-y-anillos-dark-souls",
+   "tipo": "guia",
+   "titulo": "Mejores armaduras, escudos y anillos de Dark Souls",
+   "fecha": "2026-12-19",
+   "img": "wiki:elite-knight-set",
+   "resumen": "Las armaduras, escudos y anillos más útiles de Dark Souls para una primera partida, con dónde están y por qué merece la pena ir a por ellos.",
+   "intro": "En Dark Souls la armadura importa menos que el peso: rodar bien vale más que unos puntos de defensa. Aun así, hay piezas y anillos que cambian la partida. Estos son los más recomendados.",
+   "secciones": [
+    {
+     "h": "Armaduras",
+     "p": [
+      "El conjunto de caballero de élite es equilibrado y se consigue pronto. El de Havel es el más resistente, pero pesa muchísimo. El de los caballeros de plata y el de hierro negro son buenas opciones a mitad del juego. Si prefieres ir ligero, el de vagabundo."
+     ],
+     "equipo": ["elite-knight-set", "havels-set", "silver-knight-set", "black-iron-set", "wanderer-set"]
+    },
+    {
+     "h": "Escudos",
+     "p": [
+      "El *Grass Crest Shield* recupera antes el aguante y es el favorito de muchos. El *Crest Shield* para casi toda la magia. El *Greatshield of Artorias* lo para todo, pero llega tarde."
+     ],
+     "equipo": ["grass-crest-shield", "crest-shield", "black-knight-shield", "spider-shield", "greatshield-of-artorias"]
+    },
+    {
+     "h": "Anillos",
+     "p": [
+      "El *Havel's Ring* deja llevar mucho más peso. El *Ring of Favor and Protection* sube vida, aguante y peso a la vez, pero se rompe si te lo quitas. El *Rare Ring of Sacrifice* te salva de perder almas al morir. El *Cloranthy Ring* recupera antes el aguante."
+     ],
+     "equipo": ["havels-ring", "ring-of-favor", "cloranthy-ring", "rare-ring-of-sacrifice", "red-tearstone-ring", "ring-of-steel-protection", "wolf-ring", "hornet-ring"]
+    }
+   ]
+  },
+  {
+   "slug": "reto-no-hit-dark-souls",
+   "tipo": "reto",
+   "titulo": "El reto no-hit: pasarse Dark Souls sin recibir un golpe",
+   "fecha": "2026-12-19",
+   "img": "wiki:ornstein-y-smough",
+   "resumen": "Qué es un no-hit run, quién lo consiguió primero en Dark Souls y cómo empezar a practicarlo tú, jefe a jefe.",
+   "intro": "Un no-hit run es terminar el juego sin que te toque ni un solo golpe. Si te dan una vez, se empieza de cero. Dark Souls fue el primero de la saga en caer, y desde entonces se ha ido más allá: hay quien lo ha hecho sin recibir ni daño por caída.",
+   "credito": [
+    {
+     "nombre": "The Happy Hob",
+     "url": "https://www.twitch.tv/the_happy_hob",
+     "que": "En febrero de 2016 terminó Dark Souls sin recibir un golpe, en unas cuatro horas y media: el primer no-hit conocido del juego. En marzo de 2018 repitió con la trilogía entera seguida.",
+     "fuente": "https://www.pcgamer.com/player-beats-dark-souls-without-being-hit",
+     "fuenteNombre": "PC Gamer"
+    },
+    {
+     "nombre": "Squilla",
+     "url": "https://twitter.com/OGSquilla",
+     "que": "En enero de 2020 terminó Dark Souls Remastered sin recibir nada de daño, ni siquiera por caídas, en unas tres horas y media.",
+     "fuente": "https://wccftech.com/dark-souls-remastered-no-damage/",
+     "fuenteNombre": "Wccftech"
+    }
+   ],
+   "secciones": [
+    {
+     "h": "Las reglas",
+     "p": [
+      "No hay reglamento oficial, pero casi todos siguen lo mismo: no recibir golpes de enemigos ni jefes. Bloquear con el escudo también cuenta. El daño por caída o por veneno suele permitirse en un no-hit; en un *no-damage* tampoco vale. Todo se graba en directo."
+     ]
+    },
+    {
+     "h": "Por qué Dark Souls tiene su truco",
+     "p": [
+      "Hay jefes con dos enemigos a la vez, como Ornstein y Smough, y zonas llenas de arqueros y trampas, como la Fortaleza de Sen o los arqueros de Anor Londo. Además, sin viajar entre hogueras hasta tarde, cada intento es largo."
+     ]
+    },
+    {
+     "h": "Cómo empezar tú",
+     "p": [
+      "Nadie empieza con el juego entero. Elige un jefe que domines y véncelo sin que te toque. Después, una zona completa. Luego, dos jefes seguidos. Graba tus intentos y fíjate en qué ataque te pilla siempre: casi siempre es uno solo.",
+      "Lleva poco peso para rodar rápido, un arma fiable y aprende a no atacar de más: la mayoría de golpes llegan por avaricia."
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "reto-nivel-1-dark-souls",
+   "tipo": "reto",
+   "titulo": "El reto de nivel 1 en Dark Souls: cómo se hace",
+   "fecha": "2026-12-19",
+   "img": "wiki:artorias",
+   "resumen": "Pasarse Dark Souls sin subir nunca de nivel: qué clase elegir, qué armas funcionan sin atributos y quién ha llevado el reto al extremo.",
+   "intro": "El reto de nivel 1 (SL1) consiste en terminar el juego sin subir ni un nivel. Solo puedes mejorar el equipo. Todo te mata de dos golpes, así que obliga a conocer cada jefe de memoria. Es uno de los retos más populares de la comunidad.",
+   "credito": [
+    {
+     "nombre": "dinossindgeil",
+     "url": "https://www.twitch.tv/dinossindgeil",
+     "que": "En febrero de 2025 completó siete juegos de FromSoftware seguidos a nivel 1 y sin recibir golpes, Dark Souls entre ellos.",
+     "fuente": "https://pcgamer.com/games/dark-souls/streamer-achieves-git-gud-godhood-by-beating-all-mainline-souls-games-at-level-1-back-to-back-without-getting-hit-then-explodes-into-tears-of-relief",
+     "fuenteNombre": "PC Gamer"
+    }
+   ],
+   "secciones": [
+    {
+     "h": "Qué clase elegir",
+     "p": [
+      "El Piromántico es la clase con el nivel inicial más bajo, así que se suele usar para el reto. Además, la llama de piromancia no pide atributos: su daño solo depende de cuánto la mejores, y eso no cuenta como subir de nivel."
+     ]
+    },
+    {
+     "h": "Qué armas funcionan",
+     "p": [
+      "Busca armas con pocos requisitos que no dependan de atributos. La *Drake Sword* no depende de atributos y pega mucho al principio; el Piromántico puede usarla a dos manos. Una espada o maza básica bien mejorada también sirve. Con la *Pyromancy Flame* al máximo, *Great Combustion* y *Power Within* hacen el resto."
+     ],
+     "equipo": ["pyromancy-flame", "drake-sword", "great-combustion", "power-within", "red-tearstone-ring"]
+    },
+    {
+     "h": "Consejos",
+     "p": [
+      "Usa el escudo y el *Red Tearstone Ring*: con tan poca vida, siempre estarás cerca del límite y el anillo sube mucho tu daño. Ve a por las mejoras de titanita antes que a por los jefes, y no tengas prisa: conocer cada jefe es más importante que el equipo."
+     ]
+    }
+   ]
+  }
+ ]
+}

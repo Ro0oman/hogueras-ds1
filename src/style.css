@@ -303,3 +303,12 @@ main{position:relative;display:flex;flex-direction:column;width:min(1480px,calc(
 .gridwrap{-webkit-mask-image:linear-gradient(90deg,transparent,#000 22px,#000 calc(100% - 22px),transparent);mask-image:linear-gradient(90deg,transparent,#000 22px,#000 calc(100% - 22px),transparent)}
 .pv{overflow-x:hidden}
 @media(min-width:761px){.top{flex-wrap:wrap;row-gap:4px}}
+
+/* misiones del blog en la ficha de la hoguera */
+#detail .quests ul{margin:0;padding:0;list-style:none}
+#detail .quests li{margin:0 0 8px;padding-left:16px;position:relative;line-height:1.35}
+#detail .quests li::before{content:"✦";position:absolute;left:0;top:1px;font-size:11px;color:var(--gold)}
+#detail .quests li a{font-weight:600}
+#detail .quests li span{display:block;font-size:15px;color:#cfc7b3}
+#detail .quests .more{font-size:15px}
+.sites a.blogl{border-color:#8f7a4c;color:#f0d38c}

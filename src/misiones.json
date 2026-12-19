@@ -1,0 +1,406 @@
+{
+ "_nota": "Guías de misiones de Dark Souls (solo en español). Datos resumidos de darksouls.wiki.fextralife.com. [[id-hoguera]] enlaza a la hoguera, [texto](slug) a otra misión, *x* en cursiva.",
+ "posts": [
+  {
+   "slug": "dlc-artorias-of-the-abyss",
+   "tipo": "dlc",
+   "npc": "Artorias of the Abyss",
+   "titulo": "DLC Artorias of the Abyss: cómo entrar y ruta",
+   "fecha": "2026-12-19",
+   "destacada": false,
+   "resumen": "Cómo entrar en el pasado de Oolacile: libera a Dusk, consigue el Broken Pendant y recorre el DLC en orden hasta Artorias, Kalameet y Manus.",
+   "intro": "Artorias of the Abyss es el único DLC de Dark Souls. Te lleva al pasado, a Oolacile, cuando el Abismo empezaba a tragarse la ciudad. Tiene cuatro jefes: el Guardián del Santuario, Artorias, el dragón negro Kalameet y Manus. Para entrar hacen falta dos cosas que se consiguen en partes muy distintas del juego, así que conviene prepararlo con tiempo. Es una zona difícil: lo normal es ir después de tener el Lordvessel.",
+   "empieza": "darkroot-basin--darkroot-basin",
+   "dificultad": "Alta: pensada para después de Anor Londo",
+   "pasos": [
+    {
+     "h": "darkroot-basin--darkroot-basin",
+     "a": "Vence a la Hidra y libera a Dusk del gólem dorado",
+     "t": "Desde [[darkroot-basin--darkroot-basin]] baja al lago y vence a la Hidra. Al fondo del lago, en una cueva, hay un gólem de cristal dorado: mátalo y sale la princesa Dusk. Habla con ella y dile que sí cuando te pregunte. Si el gólem no está, recarga la zona. Sin este paso, el colgante del siguiente no aparece."
+    },
+    {
+     "a": "Consigue el Broken Pendant en los Archivos del Duque",
+     "t": "En la entrada de los Archivos del Duque, nada más bajar del primer ascensor, hay un gólem de cristal. Si liberaste a Dusk, al matarlo suelta el *Broken Pendant*. Para llegar a los Archivos necesitas haber colocado el Lordvessel."
+    },
+    {
+     "h": "darkroot-basin--darkroot-basin",
+     "a": "Vuelve a la cueva de Dusk y entra en el portal",
+     "t": "Vuelve a [[darkroot-basin--darkroot-basin]] y entra en la cueva donde estaba el gólem de Dusk. Con el colgante en el inventario aparece un remolino oscuro. Tócalo y el Abismo te lleva al pasado."
+    },
+    {
+     "h": "sanctuary-garden--sanctuary-garden",
+     "a": "Vence al Guardián del Santuario",
+     "t": "Caes directamente en la niebla del Guardián del Santuario, una quimera con cola venenosa. Al vencerlo se enciende [[sanctuary-garden--sanctuary-garden]]."
+    },
+    {
+     "h": "oolacile-sanctuary--oolacile-sanctuary",
+     "a": "Habla con Elizabeth y cruza el Bosque real",
+     "t": "Sigue hasta [[oolacile-sanctuary--oolacile-sanctuary]]. Allí está Elizabeth, una seta gigante que vende objetos y te pide que salves a Dusk. Baja al Bosque real: verás al dragón Kalameet volar cerca de la cascada (haz que lo veas, luego te hará falta). Al final del bosque está la niebla de Artorias."
+    },
+    {
+     "h": "oolacile-sanctuary--oolacile-sanctuary",
+     "a": "Vence a Artorias",
+     "t": "Artorias, el Caminante del Abismo, es rápido y no para de atacar. Cuando se agacha y se rodea de una nube negra se está cargando: aléjate o golpéale mientras lo hace. Al vencerlo se abre el camino a la Ciudad de Oolacile."
+    },
+    {
+     "h": "oolacile-township--oolacile-township",
+     "a": "Explora la ciudad: Crest Key y Silver Pendant",
+     "t": "En [[oolacile-township--oolacile-township]] busca dos cosas. La *Crest Key*, en un cofre mímico de la parte baja, en el edificio lleno de vecinos con cabeza hinchada. Y el *Silver Pendant*, en una sala oculta tras una pared que solo se ve con una luz (por ejemplo, el hechizo *Cast Light*). El colgante desvía la magia oscura de Manus."
+    },
+    {
+     "h": "oolacile-township--oolacile-township",
+     "a": "Abre la torre de Gough y pídele que derribe a Kalameet",
+     "t": "Con la Crest Key abre la puerta de la torre y sube hasta Gough, el gigante arquero. Habla con él hasta que se le acabe el diálogo: si ya viste a Kalameet volar, lo derriba con sus flechas. Ahora Kalameet espera en el Bosque real, en un valle tras la cascada. Es opcional y muy duro."
+    },
+    {
+     "h": "oolacile-township--dungeon",
+     "a": "Baja a la Sima del Abismo y vence a Manus",
+     "t": "Desde [[oolacile-township--dungeon]] baja hasta [[chasm-of-the-abyss--chasm-of-the-abyss]]. Si en el presente no mataste a Sif, en la sima te encuentras a Sif de cachorro, atrapado: ayúdale y luego podrá ayudarte contra Manus. Manus es el último jefe: usa el Silver Pendant cuando lance su lluvia de magia oscura."
+    },
+    {
+     "h": "oolacile-sanctuary--oolacile-sanctuary",
+     "a": "Recoge las recompensas: Elizabeth y Ciaran",
+     "t": "Al vencer a Manus vuelves al Santuario de Oolacile. Elizabeth te da tres setas. Si vas al lugar donde luchaste contra Artorias, encontrarás a Ciaran junto a su tumba: a cambio de la *Soul of Artorias* te da sus dos espadas. Para volver al presente, vence a Manus y descansa en una hoguera: ya puedes viajar entre épocas."
+    }
+   ],
+   "recompensas": [
+    "*Soul of Artorias*: la forja el Herrero gigante, o se la das a Ciaran por sus espadas *Gold Tracer* y *Dark Silver Tracer*",
+    "*Elizabeth's Mushroom* x3, de Elizabeth al vencer a Manus",
+    "*Silver Pendant*, el colgante que desvía la magia oscura",
+    "Las hechicerías de Dusk, si hablas con ella al volver al presente (necesitas Inteligencia)"
+   ],
+   "fallos": [
+    "Matar a Sif en el presente antes de entrar: no verás a Sif de cachorro en la sima.",
+    "Atacar a Elizabeth o a Dusk: dejan de venderte cosas.",
+    "Ir a por Kalameet sin que Gough lo haya derribado: no se puede luchar contra él."
+   ],
+   "versiones": [
+    "En la versión original de consola el DLC se compraba aparte. En Prepare to Die Edition (PC) y en Remastered viene incluido."
+   ],
+   "relacionadas": [
+    "solaire-de-astora"
+   ],
+   "wiki": "artorias"
+  },
+  {
+   "slug": "solaire-de-astora",
+   "npc": "Solaire de Astora",
+   "titulo": "Misión de Solaire de Astora: cómo salvarle",
+   "fecha": "2026-12-19",
+   "destacada": true,
+   "resumen": "Dónde encontrar a Solaire en cada momento, cómo invocarle contra los jefes y qué hacer en Izalith para que no se vuelva loco y te acompañe contra Gwyn.",
+   "intro": "Solaire es un caballero alegre que busca «su propio sol». Te lo encuentras varias veces por Lordran y puedes invocarle contra varios jefes. Su historia tiene dos finales: si llega antes que tú a cierto bicho de Izalith, se vuelve loco y tienes que matarle; si llegas tú primero, sobrevive y te ayuda contra el jefe final.",
+   "empieza": "undead-burg--undead-burg",
+   "dificultad": "Media: el final depende de llegar antes que él",
+   "pasos": [
+    {
+     "h": "undead-burg--undead-burg",
+     "a": "Conócele junto al puente del dragón",
+     "t": "Tras vencer al Demonio Tauro, sal de la torre y gira a la derecha antes de cruzar el puente del dragón. Allí está Solaire mirando al sol. Habla con él: te da el *White Sign Soapstone*, para ayudar a otros jugadores."
+    },
+    {
+     "h": "undead-burg--sunlight-altar",
+     "a": "Encuéntrale en el Altar de la luz solar",
+     "t": "Más tarde aparece junto a [[undead-burg--sunlight-altar]], en la Parroquia de los no muertos. Allí está el altar de la alianza Guerreros de la luz solar, la de Solaire."
+    },
+    {
+     "h": "anor-londo--anor-londo",
+     "a": "Habla con él en Anor Londo e invócale contra Ornstein y Smough",
+     "t": "En Anor Londo, tras cruzar el contrafuerte y los arqueros, Solaire está sentado junto a [[anor-londo--anor-londo]]. Habla con él: después podrás invocarle ante la niebla de Ornstein y Smough si estás en forma humana."
+    },
+    {
+     "h": "demon-ruins--lower",
+     "a": "Encuéntrale tras el Demonio ciempiés",
+     "t": "Cuando vences al Demonio ciempiés, Solaire aparece junto a [[demon-ruins--lower]], cerca de la entrada a Izalith perdida. Habla con él. A partir de aquí empieza la carrera."
+    },
+    {
+     "a": "Mata al bicho del Caos antes de que llegue él",
+     "t": "En Izalith perdida hay un bicho del Caos de ojos rojos que lleva el *Sunlight Maggot*, un casco con forma de gusano brillante. Si Solaire lo encuentra primero, se lo pone y se vuelve loco. Tienes que matarlo tú antes. La forma más fácil: únete a la alianza de la Hija del Caos, dale 30 de Humanidad para abrir la puerta del atajo desde las Ruinas de los Demonios y mata a los nueve bichos que hay tras ella. Con la *Poison Mist* también puedes matarlo a través de la puerta."
+    },
+    {
+     "a": "Invócale contra Gwyn",
+     "t": "Si mataste al bicho a tiempo, Solaire aparece sentado y triste por no haber encontrado su sol, pero sigue cuerdo. Su señal de invocación aparece ante la niebla de Gwyn, en el Horno de la Primera Llama."
+    }
+   ],
+   "recompensas": [
+    "*White Sign Soapstone*, al conocerle",
+    "Ayuda contra las Gárgolas del campanario, Ornstein y Smough, el Demonio ciempiés y Gwyn",
+    "Su armadura y su escudo, si tienes que matarle"
+   ],
+   "fallos": [
+    "Dejar que Solaire encuentre el Sunlight Maggot: se vuelve loco y lucha contra ti.",
+    "Atacarle: se vuelve hostil y pierdes las invocaciones.",
+    "No hablar con él en Anor Londo ni tras el Demonio ciempiés: puede no avanzar su historia."
+   ],
+   "relacionadas": [
+    "siegmeyer-de-catarina",
+    "lautrec-de-carim"
+   ],
+   "wiki": "solaire"
+  },
+  {
+   "slug": "siegmeyer-de-catarina",
+   "npc": "Siegmeyer de Catarina",
+   "titulo": "Misión de Siegmeyer de Catarina: guía completa",
+   "fecha": "2026-12-19",
+   "destacada": false,
+   "resumen": "El caballero cebolla: dónde aparece Siegmeyer en cada momento, cuándo ayudarle, qué te da y cómo encontrar a su hija Sieglinde.",
+   "intro": "Siegmeyer es el caballero de la armadura con forma de cebolla. Pasa media historia sentado pensando, pero cuando le ayudas te da buenas recompensas. Su misión cruza todo el juego y se termina con su hija, Sieglinde. Es fácil perderle de vista: si no le encuentras, revisa este orden.",
+   "empieza": "sens-fortress--sens-fortress",
+   "dificultad": "Media: tiene pasos que se pasan por alto",
+   "pasos": [
+    {
+     "a": "Encuéntrale ante la Fortaleza de Sen",
+     "t": "Está sentado ante la puerta cerrada de la Fortaleza de Sen, antes de tocar las dos campanas. Se puede saltar, pero conviene hablar con él."
+    },
+    {
+     "h": "sens-fortress--sens-fortress",
+     "a": "Cambia el rumbo de las rocas en la fortaleza",
+     "t": "Dentro de la Fortaleza de Sen está en un saliente, junto a la primera rampa de rocas rodantes. Para que siga, gira la máquina de las rocas hasta que dejen de caer por esa rampa. Luego viaja a Anor Londo con los demonios murciélago: si no, no aparece allí."
+    },
+    {
+     "h": "anor-londo--anor-londo",
+     "a": "Ayúdale contra los caballeros de plata en Anor Londo",
+     "t": "Desde [[anor-londo--anor-londo]], dentro del castillo, Siegmeyer espera ante una sala con tres caballeros de plata. Mátalos y habla con él: te da el *Tiny Being's Ring*."
+    },
+    {
+     "h": "firelink-shrine--firelink-shrine",
+     "a": "Dile en el Santuario que tocaste las campanas",
+     "t": "Después de Anor Londo está en [[firelink-shrine--firelink-shrine]]. Cuando te pregunte si tocaste las dos campanas, dile que sí: te da el milagro *Emit Force*. Habla otra vez y se marcha a la Ciudad Infestada."
+    },
+    {
+     "h": "blighttown--swamp",
+     "a": "Dale tres Purple Moss Clump en el pantano",
+     "t": "Desde [[blighttown--swamp]], ve hacia el árbol que lleva al Gran Hueco y sigue un poco más: está dormido en una isla. Háblale dos veces; te pide tres *Purple Moss Clump*. Dáselas y te da el *Pierce Shield*."
+    },
+    {
+     "a": "Libera a Sieglinde en los Archivos del Duque",
+     "t": "Ante la entrada de la Cueva de cristal, en el bosque de gólems de cristal de los Archivos, hay un gólem dorado. Mátalo y sale Sieglinde, su hija. Dile que sí has visto a su padre. Luego vuelve al Santuario y dile otra vez que lo has visto."
+    },
+    {
+     "h": "lost-izalith--lava-pits",
+     "a": "Ayúdale en Izalith sin que pierda mucha vida",
+     "t": "En Izalith perdida está en una sala cuyo suelo se hunde, sobre un foso de devoradores del Caos. Antes de hablarle, baja y mata a casi todos; habla con él, salta y mata al último. Si termina con más de media vida, la historia sigue bien. Si no, se queda dormido y su final cambia."
+    },
+    {
+     "h": "ash-lake--ash-lake",
+     "a": "Despídete de él en el Lago de la Ceniza",
+     "t": "El final está junto a [[ash-lake--ash-lake]]: Siegmeyer termina allí su viaje y Sieglinde, a su lado, te da un *Titanite Slab*, uno de los objetos más raros del juego."
+    }
+   ],
+   "recompensas": [
+    "*Tiny Being's Ring*, en Anor Londo",
+    "*Emit Force*, en el Santuario de Enlace de Fuego",
+    "*Pierce Shield*, en la Ciudad Infestada",
+    "*Titanite Slab*, de Sieglinde al final"
+   ],
+   "fallos": [
+    "No cambiar el rumbo de las rocas o no viajar a Anor Londo con los demonios murciélago: no aparece en el castillo.",
+    "Hablarle en Izalith antes de matar a los devoradores del Caos: salta y puede morir.",
+    "Atacarle o atacar a Sieglinde."
+   ],
+   "relacionadas": [
+    "solaire-de-astora",
+    "logan-el-del-gran-sombrero"
+   ],
+   "wiki": "siegmeyer"
+  },
+  {
+   "slug": "lautrec-de-carim",
+   "npc": "Lautrec de Carim",
+   "titulo": "Lautrec y Anastacia: cómo recuperar a la guardiana",
+   "fecha": "2026-12-19",
+   "destacada": false,
+   "resumen": "Lautrec mata a la guardiana del fuego del Santuario. Cómo evitarlo o cómo vengarla en Anor Londo y devolverle la vida a Anastacia.",
+   "intro": "Lautrec es un caballero de Carim que encuentras encerrado en una celda. Si le liberas te ayuda un poco, pero tarde o temprano mata a Anastacia, la guardiana del fuego del Santuario de Enlace de Fuego, y le roba el alma. Sin guardiana no puedes descansar ni mejorar el Estus en esa hoguera. Esta guía explica cómo recuperarla.",
+   "empieza": "undead-parish--undead-parish",
+   "dificultad": "Media: Lautrec es un rival duro",
+   "pasos": [
+    {
+     "h": "undead-parish--undead-parish",
+     "a": "Libéralo de su celda en la Parroquia",
+     "t": "Cerca de [[undead-parish--undead-parish]], sube las escaleras a la derecha del ascensor y sigue por los pasillos de los caballeros de Balder hasta una puerta rota: detrás está su celda. Se abre con la llave que hay en un cadáver de la Parroquia o con la *Master Key*. Si no le liberas, sale solo después de las Gárgolas del campanario."
+    },
+    {
+     "h": "firelink-shrine--firelink-shrine",
+     "a": "Habla con él en el Santuario",
+     "t": "En [[firelink-shrine--firelink-shrine]] se sienta ante la celda de Anastacia. Si le liberaste tú, te da un *Sunlight Medal*. Aquí puedes matarle ya: es la forma de proteger a Anastacia, y suelta su anillo."
+    },
+    {
+     "h": "firelink-shrine--firelink-shrine",
+     "a": "Si sigue vivo, mata a Anastacia y se va",
+     "t": "Cuando tocas las dos campanas, o coges las almas de guardiana de la Parroquia y la Ciudad Infestada, Lautrec mata a Anastacia y desaparece. En la celda de ella queda su cuerpo y un *Black Eye Orb*."
+    },
+    {
+     "h": "anor-londo--chamber-of-the-princess",
+     "a": "Invádele en Anor Londo con el Black Eye Orb",
+     "t": "Usa el Black Eye Orb en Anor Londo, cerca de [[anor-londo--chamber-of-the-princess]], en las escaleras que llevan a Gwynevere. Invades el mundo de Lautrec y luchas contra él y dos ayudantes. Al vencerle recuperas el alma de Anastacia."
+    },
+    {
+     "h": "firelink-shrine--firelink-shrine",
+     "a": "Devuelve el alma a Anastacia",
+     "t": "Vuelve al Santuario y usa el alma con el cuerpo de Anastacia: vuelve a la vida y la hoguera funciona otra vez."
+    }
+   ],
+   "recompensas": [
+    "*Sunlight Medal*, si le liberas tú",
+    "*Ring of Favor and Protection*, al matarle",
+    "Su armadura y su espada curva *Shotel*",
+    "Recuperar a Anastacia y la hoguera del Santuario"
+   ],
+   "fallos": [
+    "No matarle a tiempo: Anastacia muere y la hoguera del Santuario se apaga hasta que la recuperes.",
+    "Perder el Black Eye Orb o no usarlo en el sitio correcto."
+   ],
+   "relacionadas": [
+    "rhea-de-thorolund",
+    "solaire-de-astora"
+   ],
+   "wiki": "lautrec"
+  },
+  {
+   "slug": "laurentius-y-quelana",
+   "npc": "Laurentius y Quelana",
+   "titulo": "Laurentius y Quelana: guía de la piromancia",
+   "fecha": "2026-12-19",
+   "destacada": false,
+   "resumen": "Cómo conseguir la Pyromancy Flame con cualquier clase, rescatar a Laurentius, no perderle y aprender las piromancias más fuertes con Quelana.",
+   "intro": "La piromancia es la magia más fácil de usar en Dark Souls: no pide atributos y su daño solo depende de lo que mejores la llama. Te la enseñan dos personajes: Laurentius, al que rescatas en las Profundidades, y Quelana, que espera escondida en la Ciudad Infestada. Esta guía junta los dos.",
+   "empieza": "the-depths--the-depths",
+   "dificultad": "Fácil, con un error típico",
+   "pasos": [
+    {
+     "h": "the-depths--the-depths",
+     "a": "Rescata a Laurentius del barril",
+     "t": "En las Profundidades, cerca de [[the-depths--the-depths]], tras el primer carnicero hay otro carnicero vigilando una sala. Mátalo: Laurentius está metido en un barril. Rómpelo y habla con él."
+    },
+    {
+     "h": "firelink-shrine--firelink-shrine",
+     "a": "Consigue la Pyromancy Flame en el Santuario",
+     "t": "Laurentius se va a [[firelink-shrine--firelink-shrine]]. Habla con él y dile que te interesa la piromancia: te da la *Pyromancy Flame* y te vende *Fireball*, *Combustion* y otras. También te mejora la llama a cambio de almas."
+    },
+    {
+     "h": "blighttown--swamp",
+     "a": "Encuentra a Quelana en el pantano",
+     "t": "En la Ciudad Infestada, desde [[blighttown--swamp]], busca una gran columna de piedra entre la orilla de los Dominios de Quelaag y la segunda noria. Quelana de Izalith solo aparece si tu llama está mejorada al menos a +10. Te vende las piromancias más fuertes, como *Great Combustion*, y te sube la llama hasta +15. Si vences al Lecho del Caos, te regala *Fire Tempest*."
+    }
+   ],
+   "recompensas": [
+    "*Pyromancy Flame*, de Laurentius",
+    "*Fireball*, *Combustion*, *Fire Orb* y más, de Laurentius",
+    "*Great Combustion* y otras piromancias fuertes, de Quelana",
+    "*Fire Tempest*, regalo de Quelana al vencer al Lecho del Caos",
+    "La llama ascendida, que te hace Quelana cuando la tienes al +15"
+   ],
+   "fallos": [
+    "Contarle a Laurentius dónde encontraste la piromancia del Caos: se va del Santuario, se vuelve hueco y te ataca en la Ciudad Infestada.",
+    "Vencer al Lecho del Caos antes de encontrar a Quelana: desaparece.",
+    "Atacar a Quelana."
+   ],
+   "relacionadas": [
+    "logan-el-del-gran-sombrero"
+   ],
+   "wiki": "laurentius"
+  },
+  {
+   "slug": "logan-el-del-gran-sombrero",
+   "npc": "Griggs y Logan",
+   "titulo": "Misión de Logan y Griggs: guía de la hechicería",
+   "fecha": "2026-12-19",
+   "destacada": false,
+   "resumen": "Rescata a Griggs y a Logan, compra sus hechicerías y sigue a Logan hasta los Archivos del Duque para ver su final y conseguir su catalizador.",
+   "intro": "Griggs de Vinheim y su maestro, Logan el del gran sombrero, son los profesores de hechicería de Dark Souls. Griggs es el primero que encuentras y vende lo básico. Logan vende las hechicerías más fuertes, pero su búsqueda del conocimiento le acaba llevando a la locura. Sus pasos están repartidos por media Lordran.",
+   "empieza": "undead-burg--undead-burg",
+   "dificultad": "Media: Logan pide comprar todo",
+   "pasos": [
+    {
+     "h": "undead-burg--undead-burg",
+     "a": "Libera a Griggs en el Burgo bajo",
+     "t": "Griggs está encerrado en una casa del Burgo de los no muertos (parte baja). La puerta se abre con la *Residence Key*, que vende el Mercader no muerto, o con la *Master Key*. Libérale y se va al Santuario de Enlace de Fuego, donde vende hechicerías básicas."
+    },
+    {
+     "h": "sens-fortress--sens-fortress",
+     "a": "Libera a Logan de su jaula en la Fortaleza de Sen",
+     "t": "Logan está en una jaula de la Fortaleza de Sen, detrás de una pared. Para romperla, gira la máquina de las rocas para que una roca la tire. La jaula se abre con la *Cage Key*, en la torre más alta de la fortaleza, o con la *Master Key*."
+    },
+    {
+     "h": "firelink-shrine--firelink-shrine",
+     "a": "Compra sus hechizos en el Santuario",
+     "t": "Logan se va a [[firelink-shrine--firelink-shrine]]. Allí te vende hechicerías avanzadas, como *Great Heavy Soul Arrow*, si tienes al menos 15 de Inteligencia. Cuando consigas el Lordvessel, se marcha a los Archivos del Duque."
+    },
+    {
+     "h": "the-dukes-archives--prison-cell",
+     "a": "Libérale de la celda grande de los Archivos",
+     "t": "Tras caer contra Seath despiertas en [[the-dukes-archives--prison-cell]]. Baja por la escalera de caracol: Logan está en una celda grande vigilada por monstruos. La llave de esa celda está en un cofre de la sala con la escalera que se pliega, en el edificio principal."
+    },
+    {
+     "a": "Cómprale todas sus hechicerías",
+     "t": "Logan se instala en la biblioteca, detrás de la estantería que abre el atajo al jardín de los gólems. Ahora vende las versiones de cristal, como *Crystal Soul Spear*. Tienes que comprárselas todas, aunque ya tengas alguna, para que su historia avance."
+    },
+    {
+     "a": "Vence a Seath y despídete de Logan",
+     "t": "Vence a Seath, habla con Logan y recarga la zona. Logan ya no estará: en su sitio hay un cofre con su catalizador y su ropa. Él, hueco, te espera en la sala de Seath."
+    }
+   ],
+   "recompensas": [
+    "Hechicerías básicas de Griggs y avanzadas de Logan",
+    "*Crystal Soul Spear* y las demás hechicerías de cristal",
+    "*Logan's Catalyst* y el *Big Hat* de Logan, al final"
+   ],
+   "fallos": [
+    "No comprarle todas las hechicerías en los Archivos: su historia se queda parada.",
+    "Matar a Logan antes de tiempo: la misión se pierde, aunque suelta algunos objetos."
+   ],
+   "relacionadas": [
+    "laurentius-y-quelana",
+    "siegmeyer-de-catarina"
+   ],
+   "wiki": "logan"
+  },
+  {
+   "slug": "rhea-de-thorolund",
+   "npc": "Rhea de Thorolund",
+   "titulo": "Misión de Rhea de Thorolund: cómo salvarla",
+   "fecha": "2026-12-19",
+   "destacada": false,
+   "resumen": "La clériga Rhea se pierde en las Catacumbas. Dónde rescatarla, qué milagros te vende y qué hacer para que Petrus no la mate.",
+   "intro": "Rhea de Thorolund llega al Santuario con Petrus y dos guardias. Buscan algo en las Catacumbas, pero el viaje sale mal: sus guardias se vuelven huecos y ella termina atrapada en la Tumba de los gigantes. Si la rescatas, vende los mejores milagros del juego. Pero hay prisa: Petrus tiene otros planes.",
+   "empieza": "firelink-shrine--firelink-shrine",
+   "dificultad": "Media: tiene un límite de tiempo",
+   "pasos": [
+    {
+     "h": "firelink-shrine--firelink-shrine",
+     "a": "Habla con Rhea en el Santuario",
+     "t": "Tras vencer al Demonio Capra, Rhea aparece en [[firelink-shrine--firelink-shrine]] con sus guardias, junto a Petrus. Habla con ella. Después se marchan a las Catacumbas."
+    },
+    {
+     "h": "tomb-of-the-giants--patches",
+     "a": "Encuéntrala en el foso de la Tumba de los gigantes",
+     "t": "En la Tumba de los gigantes, cerca de [[tomb-of-the-giants--patches]], Patches te empuja a un foso. Ahí está Rhea, también engañada por él, con sus dos guardias convertidos en huecos. Mata a los guardias y habla con ella: te da el milagro *Replenishment*."
+    },
+    {
+     "h": "undead-parish--undead-parish",
+     "a": "Cómprale milagros en la iglesia de la Parroquia",
+     "t": "Rhea se va a la iglesia de la Parroquia, cerca de [[undead-parish--undead-parish]], junto al altar de la primera alma de guardiana. Vende *Wrath of the Gods*, *Great Heal* y más. Ve pronto: si exploras otras dos zonas y vences a sus jefes sin pasar por allí, Petrus la mata."
+    },
+    {
+     "a": "Si compras todo, se marcha",
+     "t": "Si le compras todos los milagros, Rhea deja la Parroquia y se salva de Petrus. Más tarde la encontrarás convertida en hueca en una celda de los Archivos del Duque."
+    }
+   ],
+   "recompensas": [
+    "*Replenishment*, al rescatarla",
+    "*Wrath of the Gods*, *Great Heal* y otros milagros a la venta",
+    "Si Petrus la mata, puedes vengarla y recoger lo que deja"
+   ],
+   "fallos": [
+    "Tardar en visitarla en la Parroquia: Petrus la mata.",
+    "Matar a Petrus y a Lautrec en la iglesia: Rhea se vuelve hostil hasta que pidas el perdón de Oswald."
+   ],
+   "relacionadas": [
+    "lautrec-de-carim"
+   ],
+   "wiki": "rhea"
+  }
+ ]
+}
