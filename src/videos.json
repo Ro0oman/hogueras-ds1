@@ -1,1 +1,370 @@
-{"es":{"videos":{},"marks":{}},"en":{"videos":{},"marks":{}}}
+{
+ "es": {
+  "videos": {
+   "P7yJB0KPDCc": {
+    "by": "Sky InterPlayer"
+   },
+   "kOb0AiOMVTY": {
+    "by": "RogueAgent4"
+   }
+  },
+  "marks": {
+   "undead-asylum--courtyard": [
+    "P7yJB0KPDCc",
+    0
+   ],
+   "undead-asylum--after-the-boss": [
+    "P7yJB0KPDCc",
+    17
+   ],
+   "firelink-shrine--firelink-shrine": [
+    "P7yJB0KPDCc",
+    24
+   ],
+   "undead-burg--undead-burg": [
+    "P7yJB0KPDCc",
+    110
+   ],
+   "undead-burg--sunlight-altar": [
+    "P7yJB0KPDCc",
+    142
+   ],
+   "undead-parish--undead-parish": [
+    "P7yJB0KPDCc",
+    180
+   ],
+   "darkroot-basin--darkroot-basin": [
+    "P7yJB0KPDCc",
+    226
+   ],
+   "the-depths--the-depths": [
+    "P7yJB0KPDCc",
+    311
+   ],
+   "blighttown--catwalk": [
+    "P7yJB0KPDCc",
+    354
+   ],
+   "blighttown--swamp": [
+    "P7yJB0KPDCc",
+    388
+   ],
+   "quelaags-domain--daughter-of-chaos": [
+    "P7yJB0KPDCc",
+    457
+   ],
+   "the-great-hollow--the-great-hollow": [
+    "P7yJB0KPDCc",
+    482
+   ],
+   "ash-lake--ash-lake": [
+    "P7yJB0KPDCc",
+    515
+   ],
+   "ash-lake--stone-dragon": [
+    "P7yJB0KPDCc",
+    558
+   ],
+   "sens-fortress--sens-fortress": [
+    "P7yJB0KPDCc",
+    588
+   ],
+   "anor-londo--anor-londo": [
+    "P7yJB0KPDCc",
+    635
+   ],
+   "anor-londo--darkmoon-tomb": [
+    "P7yJB0KPDCc",
+    645
+   ],
+   "painted-world-of-ariamis--painted-world-of-ariamis": [
+    "P7yJB0KPDCc",
+    700
+   ],
+   "anor-londo--residence": [
+    "P7yJB0KPDCc",
+    725
+   ],
+   "anor-londo--chamber-of-the-princess": [
+    "P7yJB0KPDCc",
+    781
+   ],
+   "the-abyss--the-abyss": [
+    "P7yJB0KPDCc",
+    798
+   ],
+   "the-catacombs--entrance": [
+    "P7yJB0KPDCc",
+    913
+   ],
+   "the-catacombs--illusory-wall": [
+    "P7yJB0KPDCc",
+    951
+   ],
+   "the-catacombs--vamos": [
+    "P7yJB0KPDCc",
+    996
+   ],
+   "tomb-of-the-giants--patches": [
+    "P7yJB0KPDCc",
+    1022
+   ],
+   "tomb-of-the-giants--middle": [
+    "P7yJB0KPDCc",
+    1071
+   ],
+   "tomb-of-the-giants--altar-of-the-gravelord": [
+    "P7yJB0KPDCc",
+    1099
+   ],
+   "the-dukes-archives--prison-cell": [
+    "P7yJB0KPDCc",
+    1151
+   ],
+   "the-dukes-archives--before-seath": [
+    "P7yJB0KPDCc",
+    1200
+   ],
+   "the-dukes-archives--balcony": [
+    "P7yJB0KPDCc",
+    1329
+   ],
+   "crystal-cave--crystal-cave": [
+    "P7yJB0KPDCc",
+    1396
+   ],
+   "demon-ruins--entrance": [
+    "P7yJB0KPDCc",
+    1497
+   ],
+   "demon-ruins--staircase": [
+    "P7yJB0KPDCc",
+    1515
+   ],
+   "demon-ruins--lower": [
+    "P7yJB0KPDCc",
+    1557
+   ],
+   "lost-izalith--lava-pits": [
+    "P7yJB0KPDCc",
+    1587
+   ],
+   "lost-izalith--illusory-wall": [
+    "P7yJB0KPDCc",
+    1602
+   ],
+   "lost-izalith--heart-of-chaos": [
+    "P7yJB0KPDCc",
+    1636
+   ],
+   "sanctuary-garden--sanctuary-garden": [
+    "P7yJB0KPDCc",
+    1702
+   ],
+   "oolacile-sanctuary--oolacile-sanctuary": [
+    "P7yJB0KPDCc",
+    1751
+   ],
+   "oolacile-township--oolacile-township": [
+    "P7yJB0KPDCc",
+    1767
+   ],
+   "oolacile-township--dungeon": [
+    "P7yJB0KPDCc",
+    1780
+   ],
+   "chasm-of-the-abyss--chasm-of-the-abyss": [
+    "P7yJB0KPDCc",
+    1833
+   ],
+   "darkroot-garden--darkroot-garden": [
+    "kOb0AiOMVTY",
+    825
+   ]
+  }
+ },
+ "en": {
+  "videos": {
+   "P7yJB0KPDCc": {
+    "by": "Sky InterPlayer"
+   },
+   "kOb0AiOMVTY": {
+    "by": "RogueAgent4"
+   }
+  },
+  "marks": {
+   "undead-asylum--courtyard": [
+    "P7yJB0KPDCc",
+    0
+   ],
+   "undead-asylum--after-the-boss": [
+    "P7yJB0KPDCc",
+    17
+   ],
+   "firelink-shrine--firelink-shrine": [
+    "P7yJB0KPDCc",
+    24
+   ],
+   "undead-burg--undead-burg": [
+    "P7yJB0KPDCc",
+    110
+   ],
+   "undead-burg--sunlight-altar": [
+    "P7yJB0KPDCc",
+    142
+   ],
+   "undead-parish--undead-parish": [
+    "P7yJB0KPDCc",
+    180
+   ],
+   "darkroot-basin--darkroot-basin": [
+    "P7yJB0KPDCc",
+    226
+   ],
+   "the-depths--the-depths": [
+    "P7yJB0KPDCc",
+    311
+   ],
+   "blighttown--catwalk": [
+    "P7yJB0KPDCc",
+    354
+   ],
+   "blighttown--swamp": [
+    "P7yJB0KPDCc",
+    388
+   ],
+   "quelaags-domain--daughter-of-chaos": [
+    "P7yJB0KPDCc",
+    457
+   ],
+   "the-great-hollow--the-great-hollow": [
+    "P7yJB0KPDCc",
+    482
+   ],
+   "ash-lake--ash-lake": [
+    "P7yJB0KPDCc",
+    515
+   ],
+   "ash-lake--stone-dragon": [
+    "P7yJB0KPDCc",
+    558
+   ],
+   "sens-fortress--sens-fortress": [
+    "P7yJB0KPDCc",
+    588
+   ],
+   "anor-londo--anor-londo": [
+    "P7yJB0KPDCc",
+    635
+   ],
+   "anor-londo--darkmoon-tomb": [
+    "P7yJB0KPDCc",
+    645
+   ],
+   "painted-world-of-ariamis--painted-world-of-ariamis": [
+    "P7yJB0KPDCc",
+    700
+   ],
+   "anor-londo--residence": [
+    "P7yJB0KPDCc",
+    725
+   ],
+   "anor-londo--chamber-of-the-princess": [
+    "P7yJB0KPDCc",
+    781
+   ],
+   "the-abyss--the-abyss": [
+    "P7yJB0KPDCc",
+    798
+   ],
+   "the-catacombs--entrance": [
+    "P7yJB0KPDCc",
+    913
+   ],
+   "the-catacombs--illusory-wall": [
+    "P7yJB0KPDCc",
+    951
+   ],
+   "the-catacombs--vamos": [
+    "P7yJB0KPDCc",
+    996
+   ],
+   "tomb-of-the-giants--patches": [
+    "P7yJB0KPDCc",
+    1022
+   ],
+   "tomb-of-the-giants--middle": [
+    "P7yJB0KPDCc",
+    1071
+   ],
+   "tomb-of-the-giants--altar-of-the-gravelord": [
+    "P7yJB0KPDCc",
+    1099
+   ],
+   "the-dukes-archives--prison-cell": [
+    "P7yJB0KPDCc",
+    1151
+   ],
+   "the-dukes-archives--before-seath": [
+    "P7yJB0KPDCc",
+    1200
+   ],
+   "the-dukes-archives--balcony": [
+    "P7yJB0KPDCc",
+    1329
+   ],
+   "crystal-cave--crystal-cave": [
+    "P7yJB0KPDCc",
+    1396
+   ],
+   "demon-ruins--entrance": [
+    "P7yJB0KPDCc",
+    1497
+   ],
+   "demon-ruins--staircase": [
+    "P7yJB0KPDCc",
+    1515
+   ],
+   "demon-ruins--lower": [
+    "P7yJB0KPDCc",
+    1557
+   ],
+   "lost-izalith--lava-pits": [
+    "P7yJB0KPDCc",
+    1587
+   ],
+   "lost-izalith--illusory-wall": [
+    "P7yJB0KPDCc",
+    1602
+   ],
+   "lost-izalith--heart-of-chaos": [
+    "P7yJB0KPDCc",
+    1636
+   ],
+   "sanctuary-garden--sanctuary-garden": [
+    "P7yJB0KPDCc",
+    1702
+   ],
+   "oolacile-sanctuary--oolacile-sanctuary": [
+    "P7yJB0KPDCc",
+    1751
+   ],
+   "oolacile-township--oolacile-township": [
+    "P7yJB0KPDCc",
+    1767
+   ],
+   "oolacile-township--dungeon": [
+    "P7yJB0KPDCc",
+    1780
+   ],
+   "chasm-of-the-abyss--chasm-of-the-abyss": [
+    "P7yJB0KPDCc",
+    1833
+   ],
+   "darkroot-garden--darkroot-garden": [
+    "kOb0AiOMVTY",
+    825
+   ]
+  }
+ }
+}

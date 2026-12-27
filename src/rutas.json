@@ -61,8 +61,8 @@
    ""
   ],
   "ruta": [
-   "Desde el Santuario entra en el Burgo, mata a los esqueletos del principio y ve avanzando hasta la sala central. La hoguera está tras acabar con el arquero hueco de esa zona.",
-   "From the Shrine enter the Burg, deal with the skeletons at the start and work up to the central room. The bonfire is there once the hollow archer is down."
+   "Desde el Santuario sube las escaleras del acantilado, hacia el acueducto, y no las del cementerio: allí los esqueletos te matan en dos golpes. Avanza por el Burgo entre los huecos; la hoguera está en una sala, poco después de ver pasar al dragón.",
+   "From the Shrine take the stairs up the cliff towards the aqueduct, not the ones by the graveyard: the skeletons there kill you in two hits. Work your way through the hollows of the Burg; the bonfire is in a room shortly after the dragon flies past."
   ],
   "opt": false,
   "conf": "m"
@@ -142,11 +142,11 @@
    "Depths Key"
   ],
   "jefe": [
-   "Demonio de Aries",
+   "Demonio Capra",
    "Capra Demon"
   ],
   "ruta": [
-   "Baja a los niveles inferiores del Burgo y derrota al Demonio de Aries. Con la llave que suelta abres la puerta de las Profundidades; la hoguera está justo pasada la puerta de los limos.",
+   "Baja a los niveles inferiores del Burgo y derrota al Demonio Capra. Con la llave que suelta abres la puerta de las Profundidades; la hoguera está justo pasada la puerta de los limos.",
    "Drop into the lower Burg and defeat the Capra Demon. The key it drops opens the Depths door; the bonfire is just past the slime door."
   ],
   "opt": false,
@@ -180,8 +180,8 @@
    ""
   ],
   "ruta": [
-   "Sigue bajando hasta el pantano. La hoguera está en un túnel (un desagüe) cerca del ascensor.",
-   "Keep descending to the swamp. The bonfire is inside a drain tunnel near the elevator."
+   "Sigue bajando por las pasarelas hasta el pantano venenoso. La hoguera está dentro de un túnel de desagüe, cerca del ascensor que sube hacia el Valle de Dragones.",
+   "Keep going down the walkways to the poison swamp. The bonfire is inside a drain tunnel, near the lift that goes up towards the Valley of Drakes."
   ],
   "opt": false,
   "conf": "m"
@@ -469,8 +469,8 @@
    ""
   ],
   "ruta": [
-   "Junto al herrero Vamos. Es la hoguera nueva del Dark Souls Remastered y se puede usar para viajar.",
-   "Next to Vamos the blacksmith. This is the extra bonfire added in Dark Souls Remastered, and it can be warped to."
+   "Al fondo de las Catacumbas, junto al herrero Vamos, por el camino que deja atrás los puentes giratorios. Es la única hoguera que añadió Dark Souls Remastered y se puede usar para viajar.",
+   "At the bottom of the Catacombs, next to Vamos the blacksmith, past the rotating bridges. It is the only bonfire added in Dark Souls Remastered, and you can warp to it."
   ],
   "opt": false,
   "conf": "b"
@@ -631,22 +631,22 @@
  "the-abyss--the-abyss": {
   "from": "firelink-shrine--firelink-shrine",
   "req": [
-   "Vaciar las Ruinas de Nuevo Londo",
-   "Drain New Londo Ruins"
+   "Vaciar las Ruinas de Nuevo Londo y llevar puesto el Covenant of Artorias",
+   "Drain New Londo Ruins and wear the Covenant of Artorias"
   ],
   "jefe": [
    "Cuatro Reyes",
    "Four Kings"
   ],
   "ruta": [
-   "Baja en el ascensor bajo el Santuario hasta Nuevo Londo, vacíalo abriendo la compuerta del Valle de Dragones y llega al Abismo. La hoguera aparece tras vencer a los Cuatro Reyes y se puede usar también sin la Orbe del señor.",
-   "Take the elevator under the Shrine to New Londo, drain it via the Valley of Drakes sluice, and reach the Abyss. The bonfire appears after the Four Kings and works even without the Lordvessel."
+   "Baja en el ascensor bajo el Santuario hasta Nuevo Londo. Ingward te da la Key to the Seal para abrir la compuerta y vaciar la ciudad. Antes de saltar al Abismo ponte el Covenant of Artorias, el anillo de Sif: sin él mueres al caer. La hoguera aparece tras vencer a los Cuatro Reyes y se puede usar también sin la Orbe del señor.",
+   "Take the elevator under the Shrine to New Londo. Ingward gives you the Key to the Seal to open the sluice and drain the city. Before you drop into the Abyss, put on the Covenant of Artorias, Sif's ring: without it the fall kills you. The bonfire appears after the Four Kings and works even without the Lordvessel."
   ],
   "opt": false,
   "conf": "m"
  },
  "sanctuary-garden--sanctuary-garden": {
-  "from": "darkroot-garden--darkroot-garden",
+  "from": "darkroot-basin--darkroot-basin",
   "req": [
    "Colgante roto",
    "Broken Pendant"

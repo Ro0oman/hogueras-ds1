@@ -257,7 +257,7 @@ main{position:relative;display:flex;flex-direction:column;width:min(1480px,calc(
 .pv figure{margin:14px 0 8px;padding:3px;background:#0a0907;border:1px solid #9a844f;box-shadow:0 0 0 1px #000}
 .pv img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
 .pv figcaption{padding:.3em .1em 0;font-size:.66em;color:#9d957f}
-.ib{display:grid;grid-template-columns:2.2em minmax(0,1fr) auto;gap:12px;align-items:center;min-height:2.9em;padding:.4em 2px;border-bottom:1px solid rgba(255,255,255,.1)}
+.ib{display:grid;grid-template-columns:2.2em auto minmax(0,1fr);gap:12px;align-items:center;min-height:2.9em;padding:.4em 2px;border-bottom:1px solid rgba(255,255,255,.1)}
 .ib[hidden]{display:none}
 .ib span{color:#f1ebdb;font-size:1.05em}.ib b{color:#e0b25a;font-weight:400;text-align:right;font-size:1.05em}
 .ibt{padding:14px 2px 0}
@@ -312,3 +312,6 @@ main{position:relative;display:flex;flex-direction:column;width:min(1480px,calc(
 #detail .quests li span{display:block;font-size:15px;color:#cfc7b3}
 #detail .quests .more{font-size:15px}
 .sites a.blogl{border-color:#8f7a4c;color:#f0d38c}
+
+/* «Reiniciar mi partida» solo se ve si hay algo que reiniciar */
+.ctl[hidden]{display:none!important}
