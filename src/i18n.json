@@ -250,7 +250,108 @@
     "routeNote": [
       "Dark Souls deja ir casi a cualquier sitio desde el principio. Este es el orden más cómodo para una primera partida: las dos campanas, la Fortaleza de Sen, Anor Londo y después las cuatro grandes almas, que puedes hacer en el orden que quieras.",
       "El DLC se puede empezar tras Anor Londo; lo mejor es hacerlo justo antes de Gwyn."
-    ]
+    ],
+    "progLink": "Mi partida",
+    "navProg": "Partida",
+    "navTravel": "Viajar",
+    "navSearch": "Buscar",
+    "keepGoing": "Sigue por aquí",
+    "moreHome": "Ruta, jefes y guías",
+    "moreArea": "Ver la zona entera",
+    "goNext": "Ir a la siguiente",
+    "howGo": "Cómo se hace",
+    "progTitle": "Mi partida de Dark Souls: checklist de hogueras, jefes y objetos",
+    "progDesc": "Checklist de Dark Souls para seguir tu partida: qué hoguera y qué jefe te tocan ahora, objetos que te faltan, misiones a medias y notas. Gratis y sin registro.",
+    "progH1": "Mi partida",
+    "progLead": "Déjala abierta en el móvil mientras juegas. Marca lo que vas haciendo y te dice qué toca ahora. Sin cuenta ni registro, y también funciona sin conexión.",
+    "profile": "Partida",
+    "profileNew": "Nueva partida",
+    "profileDel": "Borrar esta",
+    "nextBonfire": "Siguiente hoguera",
+    "nextBoss": "Siguiente jefe",
+    "gotBonfire": "Encendida",
+    "gotBoss": "Vencido",
+    "itemsH2": "Objetos que no te puedes dejar",
+    "nCol": "objetos",
+    "seeGuide": "Ver la guía",
+    "notesH2": "Notas",
+    "notesPh": "Dónde dejaste las almas, qué puerta te falta, qué build llevas…",
+    "backupH2": "Llévatela a otro dispositivo",
+    "backupP": "Guarda una copia aquí y cárgala en el otro. Incluye esta partida y sus notas.",
+    "ckCol": "Marcar objeto conseguido",
+    "ckMis": "Marcar paso hecho",
+    "ptxt": {
+      "p1": "Partida 1",
+      "fin": "¡Todo hecho!",
+      "pideNombre": "¿Cómo se llama la partida? Por ejemplo: NG+ o Build de fe",
+      "existe": "Ese nombre ya está en uso.",
+      "borrar": "¿Borrar «{p}» con todo su progreso? No se puede deshacer.",
+      "notaOk": "Guardado en este navegador.",
+      "noGuarda": "Este navegador no deja guardar datos."
+    },
+    "landH2": "No es solo un menú",
+    "landGuides": "Guías para tu partida",
+    "landFaq": "Preguntas frecuentes",
+    "landArea": "{a}: cómo llegar a cada hoguera",
+    "landBosses": "Jefes de {a}",
+    "landPics": [
+      "/img/fondo.webp",
+      "w:artorias",
+      "w:siegmeyer",
+      "w:solaire"
+    ],
+    "landCards": [
+      [
+        "Ruta completa",
+        "Qué zona toca después y cómo llegar a cada hoguera."
+      ],
+      [
+        "Los 27 jefes",
+        "En orden, con un consejo para cada uno."
+      ],
+      [
+        "Mi partida",
+        "Tu checklist: qué te toca ahora y qué te falta."
+      ],
+      [
+        "Misiones",
+        "Solaire, Siegmeyer y los demás, sin fallarlas."
+      ]
+    ],
+    "landPosts": [
+      "guia-novato-dark-souls-sin-spoilers",
+      "viajar-entre-hogueras-dark-souls",
+      "ascuas-dark-souls",
+      "calculadora-almas-nivel-dark-souls"
+    ],
+    "faq": [
+      [
+        "¿Cuántas hogueras hay en Dark Souls?",
+        "{n} en las que puedes descansar, repartidas en {m} zonas y contando el DLC. Dark Souls Remastered añadió una, junto al herrero Vamos."
+      ],
+      [
+        "¿Cuándo se puede viajar entre hogueras?",
+        "Después de vencer a Ornstein y Smough, cuando Gwynevere te da el Lordvessel. Solo sirven como destino 21 hogueras: aquí tienes <a href=\"/es/blog/viajar-entre-hogueras-dark-souls/\">la lista completa</a>."
+      ],
+      [
+        "¿Por dónde se empieza?",
+        "Desde el Santuario de Enlace de Fuego, sube por el acantilado hacia el Burgo de los no muertos. Si te matan esqueletos en un cementerio, o fantasmas en unas ruinas inundadas, vas por donde no toca todavía. Mira <a href=\"/es/ruta/\">el orden de zonas</a>."
+      ],
+      [
+        "¿Cuántos jefes hay y cuáles son obligatorios?",
+        "Hay {j} contando el DLC y la Hidra. Para terminar el juego base tienes que vencer a {o}. En <a href=\"/es/jefes/\">la lista de jefes</a> puedes filtrarlos."
+      ],
+      [
+        "¿Cómo se entra en el DLC?",
+        "Libera a Dusk en la Cuenca Tenebrosa, consigue el Broken Pendant en los Archivos del Duque y vuelve a la cueva donde estaba Dusk. Tienes <a href=\"/es/misiones/dlc-artorias-of-the-abyss/\">la guía paso a paso</a>."
+      ]
+    ],
+    "landPostPics": {
+      "guia-novato-dark-souls-sin-spoilers": "/img/wiki/andre.webp",
+      "viajar-entre-hogueras-dark-souls": "/img/wiki/frampt.webp",
+      "ascuas-dark-souls": "/img/wiki/vamos.webp",
+      "calculadora-almas-nivel-dark-souls": "/img/wiki/anastacia.webp"
+    }
   },
   "en": {
     "locale": "en_US",
@@ -403,6 +504,89 @@
     "routeNote": [
       "Dark Souls lets you go almost anywhere from the start. This is the smoothest order for a first playthrough: both bells, Sen's Fortress, Anor Londo and then the four Lord Souls, which you can do in any order.",
       "You can start the DLC after Anor Londo; right before Gwyn is the best moment."
+    ],
+    "progLink": "My playthrough",
+    "navProg": "Progress",
+    "navTravel": "Travel",
+    "navSearch": "Search",
+    "keepGoing": "Keep going",
+    "moreHome": "Route, bosses and more",
+    "moreArea": "See the whole area",
+    "goNext": "Go to the next one",
+    "howGo": "How to do it",
+    "progTitle": "Dark Souls checklist: bonfires, bosses and items",
+    "progDesc": "A Dark Souls checklist to track your playthrough: which bonfire and boss come next, the items you are missing and your own notes. Free, no sign-up.",
+    "progH1": "My playthrough",
+    "progLead": "Keep it open on your phone while you play. Tick things off and it tells you what comes next. No account needed, and it works offline too.",
+    "profile": "Playthrough",
+    "profileNew": "New playthrough",
+    "profileDel": "Delete this one",
+    "nextBonfire": "Next bonfire",
+    "nextBoss": "Next boss",
+    "gotBonfire": "Lit",
+    "gotBoss": "Beaten",
+    "itemsH2": "Items you don't want to miss",
+    "nCol": "items",
+    "seeGuide": "See the guide",
+    "notesH2": "Notes",
+    "notesPh": "Where you dropped your souls, which door is still locked, your build…",
+    "backupH2": "Take it to another device",
+    "backupP": "Save a backup here and load it on the other one. It includes this playthrough and its notes.",
+    "ckCol": "Mark item as found",
+    "ckMis": "Mark step as done",
+    "ptxt": {
+      "p1": "Playthrough 1",
+      "fin": "All done!",
+      "pideNombre": "What is this playthrough called? For example: NG+ or Faith build",
+      "existe": "That name is already in use.",
+      "borrar": "Delete “{p}” and all its progress? This cannot be undone.",
+      "notaOk": "Saved in this browser.",
+      "noGuarda": "This browser doesn't allow saving data."
+    },
+    "landH2": "More than a menu",
+    "landFaq": "Frequently asked questions",
+    "landArea": "{a}: how to reach each bonfire",
+    "landBosses": "{a} bosses",
+    "landPics": [
+      "/img/fondo.webp",
+      "w:artorias",
+      "w:siegmeyer"
+    ],
+    "landCards": [
+      [
+        "Full route",
+        "Which area comes next and how to reach every bonfire."
+      ],
+      [
+        "All 27 bosses",
+        "In order, with a tip for each one."
+      ],
+      [
+        "My playthrough",
+        "Your checklist: what comes next and what you are missing."
+      ]
+    ],
+    "faq": [
+      [
+        "How many bonfires are there in Dark Souls?",
+        "{n} you can rest at, across {m} areas and including the DLC. Dark Souls Remastered added one, next to Vamos the blacksmith."
+      ],
+      [
+        "When can you warp between bonfires?",
+        "After beating Ornstein and Smough, when Gwynevere gives you the Lordvessel. Only 21 bonfires work as destinations; they carry the “warp” tag in <a href=\"/en/route/\">the route</a>."
+      ],
+      [
+        "Where should I go first?",
+        "From Firelink Shrine, climb the cliff stairs to the Undead Burg. If skeletons in a graveyard or ghosts in flooded ruins are killing you, you are going the wrong way for now. See <a href=\"/en/route/\">the area order</a>."
+      ],
+      [
+        "How many bosses are there, and which are mandatory?",
+        "There are {j}, counting the DLC and the Hydra. You need to beat {o} to finish the base game. You can filter them in <a href=\"/en/bosses/\">the boss list</a>."
+      ],
+      [
+        "How do I start the DLC?",
+        "Free Dusk in Darkroot Basin, get the Broken Pendant in the Duke's Archives and go back to the cave where Dusk was trapped."
+      ]
     ]
   }
 }

@@ -1,0 +1,19 @@
+{"_nota":"Listas de objetos para «Mi partida». es/en = nombre y dónde. h = hoguera más cercana. Según la wiki de Fextralife.",
+"listas":[
+{"id":"almas","es":"Fire Keeper Soul","en":"Fire Keeper Souls","nota":["Cada una sube un nivel el Estus. Estas cuatro no hacen daño a nadie.","Each raises your Estus by one level. These four don't harm anyone."],"guia":"mejorar-frasco-estus-dark-souls","items":[
+{"id":"fk-parroquia","h":"undead-parish--undead-parish","t":["Altar de la iglesia, con un caballero pesado delante","Church altar, guarded by a heavy knight"]},
+{"id":"fk-infestada","h":"blighttown--swamp","t":["Charca a media altura, bajando desde el Valle de Dragones","Wastewater pit halfway down from the Valley of Drakes"]},
+{"id":"fk-londo","h":"firelink-shrine--firelink-shrine","t":["Nuevo Londo, a la derecha de la pasarela estrecha","New Londo, right of the narrow walkway"]},
+{"id":"fk-archivos","h":"the-dukes-archives--prison-cell","t":["Fondo de la torre de la prisión (Archive Tower Giant Cell Key)","Bottom of the prison tower (Archive Tower Giant Cell Key)"]}]},
+{"id":"ascuas","es":"Ascuas","en":"Embers","nota":["Dáselas al herrero indicado para mejorar más tus armas. Se pierden en la nueva partida.","Give them to the listed blacksmith to push weapons further. They are lost in New Game+."],"guia":"ascuas-dark-souls","items":[
+{"id":"as-large","h":"the-depths--the-depths","n":"Large Ember","t":["Cofre tras el primer carnicero, en la cocina · Andre","Chest behind the first butcher, in the kitchen · Andre"]},
+{"id":"as-divine","h":"darkroot-garden--darkroot-garden","n":"Divine Ember","t":["Torre tras la Mariposa lunar, en el herrero petrificado · Andre","Tower after the Moonlight Butterfly, on the petrified blacksmith · Andre"]},
+{"id":"as-enchanted","h":"darkroot-garden--darkroot-garden","n":"Enchanted Ember","t":["Cofre en agua baja, entre los gatos y la torre de Alvina · Rickert","Chest in shallow water, between the cats and Alvina's tower · Rickert"]},
+{"id":"as-verylarge","h":"firelink-shrine--firelink-shrine","n":"Very Large Ember","t":["Nuevo Londo ya vaciado, tercer piso junto a la Masa de almas · Andre","Drained New Londo, third floor by the Mass of Souls · Andre"]},
+{"id":"as-dark","h":"painted-world-of-ariamis--painted-world-of-ariamis","n":"Dark Ember","t":["Anexo a la derecha de la falange (Annex Key) · Andre","Annex right of the phalanx (Annex Key) · Andre"]},
+{"id":"as-crystal","h":"the-dukes-archives--balcony","n":"Crystal Ember","t":["Tras unas estanterías, en la sala que baja al jardín · Herrero gigante","Behind bookshelves, in the room leading down to the garden · Giant Blacksmith"]},
+{"id":"as-largemagic","h":"the-dukes-archives--before-seath","n":"Large Magic Ember","t":["Cofre donde luchaste primero con Seath, tras vencerlo · Rickert","Chest where you first met Seath, after beating him · Rickert"]},
+{"id":"as-largedivine","h":"tomb-of-the-giants--patches","n":"Large Divine Ember","t":["Tumba encima de la primera hoguera, en el herrero petrificado · Andre","Tomb above the first bonfire, on the petrified blacksmith · Andre"]},
+{"id":"as-chaos","h":"demon-ruins--entrance","n":"Chaos Flame Ember","t":["En la antigua lava, tras la Descarga incesante y los Demonios Tauro · Vamos","In the drained lava, after Ceaseless Discharge and the Taurus Demons · Vamos"]},
+{"id":"as-largeflame","h":"demon-ruins--staircase","n":"Large Flame Ember","t":["Bajando la gran escalera, por la izquierda antes de la niebla · Vamos","Down the great stairs, on the left before the fog · Vamos"]}]}
+]}

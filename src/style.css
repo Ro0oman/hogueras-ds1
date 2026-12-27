@@ -315,3 +315,9 @@ main{position:relative;display:flex;flex-direction:column;width:min(1480px,calc(
 
 /* «Reiniciar mi partida» solo se ve si hay algo que reiniciar */
 .ctl[hidden]{display:none!important}
+
+/* la portada continúa bajo el menú */
+@media(min-aspect-ratio:1/1) and (min-width:761px){body.conportada{scroll-behavior:smooth}body.conportada main{margin-bottom:92px}.bbar{z-index:3}}
+@media(min-aspect-ratio:1/1) and (min-width:761px){#sigue{position:absolute;left:auto;right:0;top:12px;bottom:auto}}
+@media(min-width:761px) and (max-width:1420px){.top{gap:12px;padding-left:24px;padding-right:24px}.top .tl>span{display:none}}
+@media(min-width:761px) and (max-width:1420px){.sites span{display:none}.hint{white-space:nowrap}}
