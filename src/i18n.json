@@ -351,7 +351,28 @@
       "viajar-entre-hogueras-dark-souls": "/img/wiki/frampt.webp",
       "ascuas-dark-souls": "/img/wiki/vamos.webp",
       "calculadora-almas-nivel-dark-souls": "/img/wiki/anastacia.webp"
-    }
+    },
+    "nSteps": "pasos",
+    "about": "Sobre {x}",
+    "whoIs": "¿Quién es {x}?",
+    "seeMore": "Ver {n} más",
+    "noReq": "sin requisitos",
+    "reqNone": "ninguno",
+    "kReq": "Requisitos",
+    "kWhere": [
+      "Dónde",
+      "Ubicación",
+      "Ubicación inicial"
+    ],
+    "dateLoc": "es-ES",
+    "crumb": "Ruta",
+    "bonfireW": "Hoguera",
+    "wikiPageTitle": "{e} · {c} de Dark Souls",
+    "lAdp": "Adaptabilidad",
+    "lAtn": "Aprendizaje",
+    "lNiv": "Tu nivel",
+    "lObj": "Quiero llegar al",
+    "lAlm": "Almas que llevo"
   },
   "en": {
     "locale": "en_US",
@@ -460,7 +481,7 @@
     "searchRes": "Results",
     "intensity": "Intensity",
     "blogBack": "Travel menu",
-    "searchPh": "Search boss, bonfire, area…",
+    "searchPh": "Search character, boss, item, bonfire…",
     "searchNone": "Nothing by that name yet.",
     "blogFoot": "Non-profit fan project. Dark Souls belongs to FromSoftware and Bandai Namco. Data checked against the Fextralife wiki.",
     "routeTitle": "Dark Souls area order: full route with every bonfire",
@@ -550,7 +571,8 @@
     "landPics": [
       "/img/fondo.webp",
       "w:artorias",
-      "w:siegmeyer"
+      "w:siegmeyer",
+      "w:solaire"
     ],
     "landCards": [
       [
@@ -564,6 +586,10 @@
       [
         "My playthrough",
         "Your checklist: what comes next and what you are missing."
+      ],
+      [
+        "Quests",
+        "Solaire, Siegmeyer and the rest, without failing them."
       ]
     ],
     "faq": [
@@ -573,7 +599,7 @@
       ],
       [
         "When can you warp between bonfires?",
-        "After beating Ornstein and Smough, when Gwynevere gives you the Lordvessel. Only 21 bonfires work as destinations; they carry the “warp” tag in <a href=\"/en/route/\">the route</a>."
+        "After beating Ornstein and Smough, when Gwynevere gives you the Lordvessel. Only 21 bonfires work as destinations: here is <a href=\"/en/blog/how-to-warp-between-bonfires-dark-souls/\">the full list</a>."
       ],
       [
         "Where should I go first?",
@@ -585,8 +611,142 @@
       ],
       [
         "How do I start the DLC?",
-        "Free Dusk in Darkroot Basin, get the Broken Pendant in the Duke's Archives and go back to the cave where Dusk was trapped."
+        "Free Dusk in Darkroot Basin, get the Broken Pendant in the Duke's Archives and go back to the cave where Dusk was trapped. Here is <a href=\"/en/quests/artorias-of-the-abyss-dlc/\">the step-by-step guide</a>."
       ]
-    ]
+    ],
+    "nSteps": "steps",
+    "about": "About {x}",
+    "whoIs": "Who is {x}?",
+    "seeMore": "See {n} more",
+    "noReq": "no requirements",
+    "reqNone": "no requirements",
+    "kReq": "Requirements",
+    "kWhere": [
+      "Where",
+      "Location",
+      "Starting location"
+    ],
+    "dateLoc": "en-GB",
+    "crumb": "Breadcrumb",
+    "bonfireW": "Bonfire",
+    "wikiPageTitle": "{e} – Dark Souls {c}",
+    "lAdp": "Adaptability",
+    "lAtn": "Attunement",
+    "lNiv": "Your level",
+    "lObj": "Target level",
+    "lAlm": "Souls I have",
+    "blogLink": "Quests",
+    "wikiLink": "Wiki",
+    "bgLink": "Guides",
+    "quests": "Quests here",
+    "allQuests": "All quests",
+    "blogTitle": "Dark Souls quests: step-by-step guides by bonfire",
+    "blogDesc": "Guides to every major Dark Souls NPC questline: where to find each character, which bonfire to use at each step, what you get and how not to fail it.",
+    "blogKick": "Bonfires of Lordran · Quests",
+    "blogH1": "Dark Souls quests",
+    "blogLead": "Dark Souls NPC questlines step by step, with the bonfire you need at every moment. What you get, how they can fail and how to avoid it.",
+    "blogQuest": "NPC questline",
+    "blogShot": "Portrait from the Fextralife wiki.",
+    "blogSteps": "Step by step",
+    "blogRewards": "Rewards",
+    "blogFail": "How it can fail",
+    "blogVersions": "Versions",
+    "blogSource": "Guide based on the Dark Souls wiki by",
+    "blogSummary": "At a glance",
+    "blogStart": "Starts at",
+    "blogDiff": "Difficulty",
+    "blogZones": "Areas",
+    "blogBonfires": "Bonfires in this quest",
+    "blogRelated": "More quests",
+    "wikiTitle": "Dark Souls wiki: characters, bosses and items",
+    "wikiDesc": "Who is who in Dark Souls: characters, bosses, keys, rings, weapons and spells from the quests and bonfires, with where to find each one.",
+    "wikiKick": "Bonfires of Lordran · Wiki",
+    "wikiH1": "Dark Souls wiki",
+    "wikiLead": "Short entries on the characters, bosses and items that appear in the quests and at the bonfires. Each one says what it is, where it is and which quests and bonfires mention it.",
+    "wikiSeen": "Appears in",
+    "wikiQuests": "Quests",
+    "wikiBonfires": "Bonfires",
+    "wikiFull": "Full entry on Fextralife",
+    "wikiSource": "Summary based on the Fextralife wiki; image from",
+    "wikiInQuest": "Who is who in this quest",
+    "wikiNameEn": "English name",
+    "wikiCat": "Type",
+    "wikiSearch": "Search the wiki…",
+    "wikiCats": {
+      "npc": "Characters",
+      "jefe": "Bosses",
+      "arma": "Weapons",
+      "escudo": "Shields",
+      "catalizador": "Catalysts",
+      "equipo": "Armour",
+      "anillo": "Rings",
+      "hechiceria": "Sorceries",
+      "milagro": "Miracles",
+      "piromancia": "Pyromancies",
+      "maleficio": "Hexes",
+      "llave": "Keys",
+      "objeto": "Items",
+      "gesto": "Gestures",
+      "alianza": "Covenants",
+      "lugar": "Places"
+    },
+    "wikiCat1": {
+      "npc": "Character",
+      "jefe": "Boss",
+      "arma": "Weapon",
+      "escudo": "Shield",
+      "catalizador": "Catalyst",
+      "equipo": "Armour",
+      "anillo": "Ring",
+      "hechiceria": "Sorcery",
+      "milagro": "Miracle",
+      "piromancia": "Pyromancy",
+      "maleficio": "Hex",
+      "llave": "Key",
+      "objeto": "Item",
+      "gesto": "Gesture",
+      "alianza": "Covenant",
+      "lugar": "Place"
+    },
+    "dlcH2": "The DLC: Artorias of the Abyss",
+    "dlcLead": "How to get into Oolacile and the order to follow, step by step.",
+    "questsH2": "NPC questlines",
+    "dlcKick": "DLC guide",
+    "dlcFail": "Common mistakes",
+    "bgTitle": "Dark Souls guides: beginner tips, builds and challenges",
+    "bgDesc": "Dark Souls guides: how to start without spoilers, the best early weapons and armour, routes for each playstyle and challenges such as the no-hit run.",
+    "bgKick": "Bonfires of Lordran · Guides",
+    "bgH1": "Dark Souls guides",
+    "bgLead": "Guides to get started without spoilers, which gear to look for depending on how you want to play, and community challenges with the people who beat them.",
+    "bgTipos": {
+      "guia": "Getting started",
+      "ruta": "Routes by playstyle",
+      "reto": "Challenges"
+    },
+    "bgTipo1": {
+      "guia": "Guide",
+      "ruta": "Playstyle route",
+      "reto": "Challenge"
+    },
+    "bgNoSpoil": "No spoilers",
+    "bgCredit": "Who has done it",
+    "bgSource": "Gear locations and requirements based on the wiki by",
+    "toc": "In this guide",
+    "bgMore": "Keep reading",
+    "bossHow": "How to beat it",
+    "bossInList": "See it in the boss list",
+    "landGuides": "Guides for your playthrough",
+    "landPosts": [
+      "guia-novato-dark-souls-sin-spoilers",
+      "viajar-entre-hogueras-dark-souls",
+      "ascuas-dark-souls",
+      "calculadora-almas-nivel-dark-souls"
+    ],
+    "landPostPics": {
+      "guia-novato-dark-souls-sin-spoilers": "/img/wiki/andre.webp",
+      "viajar-entre-hogueras-dark-souls": "/img/wiki/frampt.webp",
+      "ascuas-dark-souls": "/img/wiki/vamos.webp",
+      "calculadora-almas-nivel-dark-souls": "/img/wiki/anastacia.webp"
+    }
   }
 }
