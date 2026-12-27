@@ -706,6 +706,23 @@
   "Da más ranuras para memorizar hechizos.": "Gives you more attunement slots.",
   "Los Archivos del Duque, cerca de la salida de la prisión": "The Duke's Archives, near the prison exit",
   "Duplica los usos de tus hechizos a cambio de la mitad de la vida.": "Doubles your spell uses at the cost of half your health.",
-  "aparece tras vencer a la Hidra de la Cuenca Tenebrosa": "appears after beating the Hydra in Darkroot Basin"
+  "aparece tras vencer a la Hidra de la Cuenca Tenebrosa": "appears after beating the Hydra in Darkroot Basin",
+  "ninguno": "no requirements",
+  "Fuerza 10": "Strength 10",
+  "Fuerza 16": "Strength 16",
+  "Fuerza 6, Inteligencia 10": "Strength 6, Intelligence 10",
+  "Fuerza 6, Inteligencia 24": "Strength 6, Intelligence 24",
+  "Fuerza 4, Fe 10": "Strength 4, Faith 10",
+  "Fuerza 4, Fe 14": "Strength 4, Faith 14",
+  "Inteligencia 10": "Intelligence 10",
+  "Inteligencia 16": "Intelligence 16",
+  "Inteligencia 18": "Intelligence 18",
+  "Inteligencia 44": "Intelligence 44",
+  "Inteligencia 15": "Intelligence 15",
+  "Fe 12": "Faith 12",
+  "Fe 14": "Faith 14",
+  "Fe 20": "Faith 20",
+  "Fe 50": "Faith 50",
+  "Fe 28": "Faith 28"
  }
 }

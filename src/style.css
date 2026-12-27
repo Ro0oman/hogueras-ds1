@@ -152,7 +152,7 @@ dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 14px;margin:0;font
 .vthumb:hover img,.vthumb:focus-visible img{filter:brightness(1)}
 .vthumb:focus-visible{outline:2px solid #f0d38c;outline-offset:2px}
 /* Mi partida */
-.litbtn{font:400 15px var(--serif);color:#e8e2d4;background:rgba(0,0,0,.25);border:1px solid #8f7a4c;padding:3px 12px;cursor:pointer}
+.litbtn{min-height:36px;font:400 15px var(--serif);color:#e8e2d4;background:rgba(0,0,0,.25);border:1px solid #8f7a4c;padding:3px 12px;cursor:pointer}
 .litbtn[aria-pressed="true"]{color:#1b1209;background:linear-gradient(#f3d58f,#c99a45);border-color:#f3d58f}
 .litbtn:focus-visible{outline:2px solid #f0d38c;outline-offset:2px}
 .prog .tile.dark:not(.sel){filter:brightness(.4) grayscale(.6)}
@@ -321,3 +321,5 @@ main{position:relative;display:flex;flex-direction:column;width:min(1480px,calc(
 @media(min-aspect-ratio:1/1) and (min-width:761px){#sigue{position:absolute;left:auto;right:0;top:12px;bottom:auto}}
 @media(min-width:761px) and (max-width:1420px){.top{gap:12px;padding-left:24px;padding-right:24px}.top .tl>span{display:none}}
 @media(min-width:761px) and (max-width:1420px){.sites span{display:none}.hint{white-space:nowrap}}
+/* dedos: enlaces y botones del menú con altura cómoda */
+@media(max-aspect-ratio:1/1),(max-width:760px){.litbtn{min-height:42px;padding:6px 16px}.sites a{min-height:42px!important;display:inline-flex;align-items:center;padding:6px 14px!important}}

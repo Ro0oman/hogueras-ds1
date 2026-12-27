@@ -2074,6 +2074,10 @@
    "desc": "Escudo mediano que recupera antes el aguante. De los mejores escudos para cualquier personaje.",
    "datos": [
     [
+     "Requisitos",
+     "Fuerza 10"
+    ],
+    [
      "Dónde",
      "Cuenca Tenebrosa, al pie del Jardín Tenebroso, vigilado por un Caballero negro"
     ]
@@ -2090,6 +2094,10 @@
    "pagina": "Crest_Shield",
    "desc": "Escudo con muchísima defensa mágica y pocos requisitos.",
    "datos": [
+    [
+     "Requisitos",
+     "Fuerza 10"
+    ],
     [
      "Dónde",
      "lo suelta Oscar de Astora cuando vuelves al Refugio de los no muertos"
@@ -2108,6 +2116,10 @@
    "desc": "Escudo pesado que para muy bien el fuego.",
    "datos": [
     [
+     "Requisitos",
+     "Fuerza 16"
+    ],
+    [
      "Dónde",
      "lo sueltan (pocas veces) los Caballeros negros"
     ]
@@ -2124,6 +2136,10 @@
    "pagina": "Spider_Shield",
    "desc": "Escudo pequeño que para el veneno: útil en la Ciudad Infestada.",
    "datos": [
+    [
+     "Requisitos",
+     "Fuerza 10"
+    ],
     [
      "Dónde",
      "Profundidades, cayendo por el agujero tras el primer carnicero; equipo inicial del Bandido"
@@ -2159,6 +2175,10 @@
    "desc": "Catalizador básico para lanzar hechicerías.",
    "datos": [
     [
+     "Requisitos",
+     "Fuerza 6, Inteligencia 10"
+    ],
+    [
      "Dónde",
      "en la misma sala donde rescatas a Griggs; también lo vende Griggs"
     ]
@@ -2175,6 +2195,10 @@
    "pagina": "Logan's_Catalyst",
    "desc": "El catalizador de Logan, con más potencia de hechicería.",
    "datos": [
+    [
+     "Requisitos",
+     "Fuerza 6, Inteligencia 24"
+    ],
     [
      "Dónde",
      "al final de la historia de Logan, en los Archivos del Duque"
@@ -2194,6 +2218,10 @@
    "desc": "Talismán básico para lanzar milagros.",
    "datos": [
     [
+     "Requisitos",
+     "Fuerza 4, Fe 10"
+    ],
+    [
      "Dónde",
      "en un cofre del Santuario de Enlace de Fuego, bajo el ascensor a la Parroquia; también lo vende Petrus"
     ]
@@ -2210,6 +2238,10 @@
    "pagina": "Canvas_Talisman",
    "desc": "Talismán con más potencia para milagros cuando tienes mucha Fe.",
    "datos": [
+    [
+     "Requisitos",
+     "Fuerza 4, Fe 14"
+    ],
     [
      "Dónde",
      "equipo inicial del Clérigo; lo vende Patches"
@@ -2229,6 +2261,10 @@
    "desc": "La llama para lanzar piromancias. No pide atributos: su daño solo depende de lo que la mejores.",
    "datos": [
     [
+     "Requisitos",
+     "ninguno"
+    ],
+    [
      "Dónde",
      "equipo inicial del Piromántico; te la da Laurentius si lo rescatas en las Profundidades"
     ]
@@ -2247,6 +2283,10 @@
    "desc": "La primera hechicería: un proyectil de magia.",
    "datos": [
     [
+     "Requisitos",
+     "Inteligencia 10"
+    ],
+    [
      "Dónde",
      "la venden Griggs y Logan"
     ]
@@ -2263,6 +2303,10 @@
    "pagina": "Great_Heavy_Soul_Arrow",
    "desc": "Flecha de alma lenta pero muy fuerte.",
    "datos": [
+    [
+     "Requisitos",
+     "Inteligencia 16"
+    ],
     [
      "Dónde",
      "la venden Griggs y Logan"
@@ -2281,6 +2325,10 @@
    "desc": "Orbes de magia que flotan a tu alrededor y persiguen al enemigo. Más Inteligencia, más orbes.",
    "datos": [
     [
+     "Requisitos",
+     "Inteligencia 18"
+    ],
+    [
      "Dónde",
      "la venden Griggs y Logan"
     ]
@@ -2297,6 +2345,10 @@
    "pagina": "Crystal_Soul_Spear",
    "desc": "La hechicería de ataque más fuerte del juego.",
    "datos": [
+    [
+     "Requisitos",
+     "Inteligencia 44"
+    ],
     [
      "Dónde",
      "la vende Logan en los Archivos del Duque"
@@ -2315,6 +2367,10 @@
    "desc": "Añade mucho daño mágico a tu arma durante un rato.",
    "datos": [
     [
+     "Requisitos",
+     "Inteligencia 15"
+    ],
+    [
      "Dónde",
      "Anor Londo, cortando la lámpara de la pasarela ante la entrada al Mundo pintado"
     ]
@@ -2331,6 +2387,10 @@
    "pagina": "Heal",
    "desc": "Milagro básico de curación.",
    "datos": [
+    [
+     "Requisitos",
+     "Fe 12"
+    ],
     [
      "Dónde",
      "lo venden Petrus, Rhea y Patches"
@@ -2349,6 +2409,10 @@
    "desc": "Curación grande con pocos usos.",
    "datos": [
     [
+     "Requisitos",
+     "Fe 14"
+    ],
+    [
      "Dónde",
      "lo venden Petrus, Rhea y Patches"
     ]
@@ -2365,6 +2429,10 @@
    "pagina": "Lightning_Spear",
    "desc": "Lanza de rayo, el milagro de ataque básico. Muy fuerte contra dragones.",
    "datos": [
+    [
+     "Requisitos",
+     "Fe 20"
+    ],
     [
      "Dónde",
      "regalo al unirte a la alianza Guerreros de la luz solar (Parroquia de los no muertos)"
@@ -2383,6 +2451,10 @@
    "desc": "La lanza de rayo más poderosa del juego.",
    "datos": [
     [
+     "Requisitos",
+     "Fe 50"
+    ],
+    [
      "Dónde",
      "alianza Guerreros de la luz solar, ofreciendo el alma de Gwyn"
     ]
@@ -2399,6 +2471,10 @@
    "pagina": "Wrath_of_the_Gods",
    "desc": "Onda de fuerza alrededor de ti que derriba a los enemigos.",
    "datos": [
+    [
+     "Requisitos",
+     "Fe 28"
+    ],
     [
      "Dónde",
      "lo vende Rhea de Thorolund por 10.000 almas"
@@ -2418,6 +2494,10 @@
    "desc": "La piromancia básica: una bola de fuego que explota.",
    "datos": [
     [
+     "Requisitos",
+     "ninguno"
+    ],
+    [
      "Dónde",
      "la venden Laurentius y Quelana"
     ]
@@ -2434,6 +2514,10 @@
    "pagina": "Combustion",
    "desc": "Llamarada a corta distancia que pega muchísimo.",
    "datos": [
+    [
+     "Requisitos",
+     "ninguno"
+    ],
     [
      "Dónde",
      "la venden Laurentius y Quelana"
@@ -2452,6 +2536,10 @@
    "desc": "La versión mejorada de Combustion, de las piromancias que más daño hacen.",
    "datos": [
     [
+     "Requisitos",
+     "ninguno"
+    ],
+    [
      "Dónde",
      "la vende Quelana por 5.000 almas"
     ]
@@ -2468,6 +2556,10 @@
    "pagina": "Great_Chaos_Fireball",
    "desc": "Gran bola de fuego del caos que deja lava en el suelo.",
    "datos": [
+    [
+     "Requisitos",
+     "ninguno"
+    ],
     [
      "Dónde",
      "regalo al unirte a la alianza Siervos del Caos"
@@ -2486,6 +2578,10 @@
    "pagina": "Power_Within",
    "desc": "Sube mucho tu daño y tu aguante a cambio de ir perdiendo vida.",
    "datos": [
+    [
+     "Requisitos",
+     "ninguno"
+    ],
     [
      "Dónde",
      "Ciudad Infestada, bajo el enemigo pegado a la pared"
