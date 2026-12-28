@@ -1,5 +1,5 @@
 {
- "_nota": "Fichas de la wiki interna. Datos resumidos de darksouls.wiki.fextralife.com; imágenes en public/img/wiki/<id>.webp.",
+ "_nota": "Fichas de la wiki interna. Datos resumidos de darksouls.wiki.fextralife.com; imágenes en public/img/wiki/<id>.webp. «es» = nombre oficial en español cuando se conoce (contrastado con la wiki en español de Fandom); los textos usan el nombre en inglés, que se enlaza por «alias».",
  "entradas": [
   {
    "id": "solaire",
@@ -1358,7 +1358,7 @@
   {
    "id": "lordvessel",
    "cat": "llave",
-   "es": "Lordvessel",
+   "es": "Vasija del Señor",
    "en": "Lordvessel",
    "alias": [
     "Lordvessel",
@@ -1376,7 +1376,7 @@
   {
    "id": "broken-pendant",
    "cat": "llave",
-   "es": "Broken Pendant",
+   "es": "Colgante roto",
    "en": "Broken Pendant",
    "alias": [
     "Broken Pendant",
@@ -1398,7 +1398,7 @@
   {
    "id": "master-key",
    "cat": "llave",
-   "es": "Master Key",
+   "es": "Llave maestra",
    "en": "Master Key",
    "alias": [
     "Master Key",
@@ -1416,7 +1416,7 @@
   {
    "id": "crest-of-artorias",
    "cat": "llave",
-   "es": "Crest of Artorias",
+   "es": "Emblema Artorias",
    "en": "Crest of Artorias",
    "alias": [
     "Crest of Artorias"
@@ -1433,7 +1433,7 @@
   {
    "id": "key-to-the-seal",
    "cat": "llave",
-   "es": "Key to the Seal",
+   "es": "Llave sello",
    "en": "Key to the Seal",
    "alias": [
     "Key to the Seal"
@@ -1450,7 +1450,7 @@
   {
    "id": "peculiar-doll",
    "cat": "llave",
-   "es": "Peculiar Doll",
+   "es": "Muñeca peculiar",
    "en": "Peculiar Doll",
    "alias": [
     "Peculiar Doll",
@@ -1468,7 +1468,7 @@
   {
    "id": "covenant-of-artorias",
    "cat": "anillo",
-   "es": "Covenant of Artorias",
+   "es": "Pacto de Artorias",
    "en": "Covenant of Artorias",
    "alias": [
     "Covenant of Artorias",
@@ -1486,7 +1486,7 @@
   {
    "id": "crest-key",
    "cat": "llave",
-   "es": "Crest Key",
+   "es": "Llave con emblema",
    "en": "Crest Key",
    "alias": [
     "Crest Key"
@@ -1503,7 +1503,7 @@
   {
    "id": "silver-pendant",
    "cat": "objeto",
-   "es": "Silver Pendant",
+   "es": "Colgante de plata",
    "en": "Silver Pendant",
    "alias": [
     "Silver Pendant",
@@ -1521,7 +1521,7 @@
   {
    "id": "elizabeths-mushroom",
    "cat": "objeto",
-   "es": "Elizabeth's Mushroom",
+   "es": "Seta de Elizabeth",
    "en": "Elizabeth's Mushroom",
    "alias": [
     "Elizabeth's Mushroom",
@@ -1577,7 +1577,7 @@
   {
    "id": "rite-of-kindling",
    "cat": "objeto",
-   "es": "Rite of Kindling",
+   "es": "Rito del Avivado",
    "en": "Rite of Kindling",
    "alias": [
     "Rite of Kindling",
@@ -1632,7 +1632,7 @@
   {
    "id": "drake-sword",
    "cat": "arma",
-   "es": "Drake Sword",
+   "es": "Espada recta dragón",
    "en": "Drake Sword",
    "alias": [
     "Drake Sword",
@@ -1654,7 +1654,7 @@
   {
    "id": "longsword",
    "cat": "arma",
-   "es": "Longsword",
+   "es": "Espada larga",
    "en": "Longsword",
    "alias": [
     "Longsword",
@@ -1680,7 +1680,7 @@
   {
    "id": "balder-side-sword",
    "cat": "arma",
-   "es": "Balder Side Sword",
+   "es": "Estoque Balder",
    "en": "Balder Side Sword",
    "alias": [
     "Balder Side Sword"
@@ -1743,7 +1743,7 @@
   {
    "id": "black-knight-sword",
    "cat": "arma",
-   "es": "Black Knight Sword",
+   "es": "Espadón del Rey Caballero",
    "en": "Black Knight Sword",
    "alias": [
     "Black Knight Sword"
@@ -1764,7 +1764,7 @@
   {
    "id": "black-knight-halberd",
    "cat": "arma",
-   "es": "Black Knight Halberd",
+   "es": "Alabarda Caballero Negro",
    "en": "Black Knight Halberd",
    "alias": [
     "Black Knight Halberd"
@@ -1806,7 +1806,7 @@
   {
    "id": "estoc",
    "cat": "arma",
-   "es": "Estoc",
+   "es": "Ropera",
    "en": "Estoc",
    "alias": [
     "Estoc"
@@ -1827,7 +1827,7 @@
   {
    "id": "winged-spear",
    "cat": "arma",
-   "es": "Winged Spear",
+   "es": "Lanza alada",
    "en": "Winged Spear",
    "alias": [
     "Winged Spear",
@@ -1849,7 +1849,7 @@
   {
    "id": "battle-axe",
    "cat": "arma",
-   "es": "Battle Axe",
+   "es": "Hacha de guerra",
    "en": "Battle Axe",
    "alias": [
     "Battle Axe",
@@ -1871,7 +1871,7 @@
   {
    "id": "mace",
    "cat": "arma",
-   "es": "Mace",
+   "es": "Maza",
    "en": "Mace",
    "alias": [
     "Mace"
@@ -1892,7 +1892,7 @@
   {
    "id": "reinforced-club",
    "cat": "arma",
-   "es": "Reinforced Club",
+   "es": "Garrote reforzado",
    "en": "Reinforced Club",
    "alias": [
     "Reinforced Club",
@@ -1914,7 +1914,7 @@
   {
    "id": "great-club",
    "cat": "arma",
-   "es": "Great Club",
+   "es": "Gran garrote",
    "en": "Great Club",
    "alias": [
     "Great Club",
@@ -1936,7 +1936,7 @@
   {
    "id": "great-scythe",
    "cat": "arma",
-   "es": "Great Scythe",
+   "es": "Gran guadaña",
    "en": "Great Scythe",
    "alias": [
     "Great Scythe",
@@ -1958,7 +1958,7 @@
   {
    "id": "quelaags-furysword",
    "cat": "arma",
-   "es": "Quelaag's Furysword",
+   "es": "Espada furia Quelaag",
    "en": "Quelaag's Furysword",
    "alias": [
     "Quelaag's Furysword"
@@ -1979,7 +1979,7 @@
   {
    "id": "dragonslayer-spear",
    "cat": "arma",
-   "es": "Dragonslayer Spear",
+   "es": "Lanza asesino dragones",
    "en": "Dragonslayer Spear",
    "alias": [
     "Dragonslayer Spear"
@@ -2000,7 +2000,7 @@
   {
    "id": "moonlight-greatsword",
    "cat": "arma",
-   "es": "Moonlight Greatsword",
+   "es": "Espadón de luz de luna",
    "en": "Moonlight Greatsword",
    "alias": [
     "Moonlight Greatsword",
@@ -2022,7 +2022,7 @@
   {
    "id": "gold-tracer",
    "cat": "arma",
-   "es": "Gold Tracer",
+   "es": "Trazador de oro",
    "en": "Gold Tracer",
    "alias": [
     "Gold Tracer"
@@ -2043,7 +2043,7 @@
   {
    "id": "artorias-greatsword",
    "cat": "arma",
-   "es": "Greatsword of Artorias",
+   "es": "Espadón de Artorias",
    "en": "Greatsword of Artorias",
    "alias": [
     "Greatsword of Artorias",
@@ -2065,7 +2065,7 @@
   {
    "id": "grass-crest-shield",
    "cat": "escudo",
-   "es": "Grass Crest Shield",
+   "es": "Escudo emblema hierba",
    "en": "Grass Crest Shield",
    "alias": [
     "Grass Crest Shield"
@@ -2086,7 +2086,7 @@
   {
    "id": "crest-shield",
    "cat": "escudo",
-   "es": "Crest Shield",
+   "es": "Escudo con emblema",
    "en": "Crest Shield",
    "alias": [
     "Crest Shield"
@@ -2107,7 +2107,7 @@
   {
    "id": "black-knight-shield",
    "cat": "escudo",
-   "es": "Black Knight Shield",
+   "es": "Escudo Caballero Negro",
    "en": "Black Knight Shield",
    "alias": [
     "Black Knight Shield"
@@ -2128,7 +2128,7 @@
   {
    "id": "spider-shield",
    "cat": "escudo",
-   "es": "Spider Shield",
+   "es": "Escudo de araña",
    "en": "Spider Shield",
    "alias": [
     "Spider Shield"
@@ -2149,7 +2149,7 @@
   {
    "id": "greatshield-of-artorias",
    "cat": "escudo",
-   "es": "Greatshield of Artorias",
+   "es": "Gran escudo de Artorias",
    "en": "Greatshield of Artorias",
    "alias": [
     "Greatshield of Artorias"
@@ -2166,7 +2166,7 @@
   {
    "id": "sorcerers-catalyst",
    "cat": "catalizador",
-   "es": "Sorcerer's Catalyst",
+   "es": "Catalizador hechicero",
    "en": "Sorcerer's Catalyst",
    "alias": [
     "Sorcerer's Catalyst"
@@ -2187,7 +2187,7 @@
   {
    "id": "logans-catalyst",
    "cat": "catalizador",
-   "es": "Logan's Catalyst",
+   "es": "Catalizador Logan",
    "en": "Logan's Catalyst",
    "alias": [
     "Logan's Catalyst"
@@ -2208,7 +2208,7 @@
   {
    "id": "talisman",
    "cat": "catalizador",
-   "es": "Talisman",
+   "es": "Talismán",
    "en": "Talisman",
    "alias": [
     "Talisman",
@@ -2230,7 +2230,7 @@
   {
    "id": "canvas-talisman",
    "cat": "catalizador",
-   "es": "Canvas Talisman",
+   "es": "Talismán tela",
    "en": "Canvas Talisman",
    "alias": [
     "Canvas Talisman"
@@ -2251,7 +2251,7 @@
   {
    "id": "pyromancy-flame",
    "cat": "catalizador",
-   "es": "Pyromancy Flame",
+   "es": "Llama piromancia",
    "en": "Pyromancy Flame",
    "alias": [
     "Pyromancy Flame",
@@ -2273,7 +2273,7 @@
   {
    "id": "soul-arrow",
    "cat": "hechiceria",
-   "es": "Soul Arrow",
+   "es": "Flecha de Alma",
    "en": "Soul Arrow",
    "alias": [
     "Soul Arrow",
@@ -2295,7 +2295,7 @@
   {
    "id": "great-heavy-soul-arrow",
    "cat": "hechiceria",
-   "es": "Great Heavy Soul Arrow",
+   "es": "Gran flecha de Alma pesada",
    "en": "Great Heavy Soul Arrow",
    "alias": [
     "Great Heavy Soul Arrow"
@@ -2316,7 +2316,7 @@
   {
    "id": "homing-soulmass",
    "cat": "hechiceria",
-   "es": "Homing Soulmass",
+   "es": "Masa de Alma dirigida",
    "en": "Homing Soulmass",
    "alias": [
     "Homing Soulmass"
@@ -2337,7 +2337,7 @@
   {
    "id": "crystal-soul-spear",
    "cat": "hechiceria",
-   "es": "Crystal Soul Spear",
+   "es": "Lanza de Alma de cristal",
    "en": "Crystal Soul Spear",
    "alias": [
     "Crystal Soul Spear"
@@ -2358,7 +2358,7 @@
   {
    "id": "great-magic-weapon",
    "cat": "hechiceria",
-   "es": "Great Magic Weapon",
+   "es": "Gran arma mágica",
    "en": "Great Magic Weapon",
    "alias": [
     "Great Magic Weapon"
@@ -2379,7 +2379,7 @@
   {
    "id": "heal",
    "cat": "milagro",
-   "es": "Heal",
+   "es": "Curación",
    "en": "Heal",
    "alias": [
     "Heal"
@@ -2400,7 +2400,7 @@
   {
    "id": "great-heal-excerpt",
    "cat": "milagro",
-   "es": "Great Heal Excerpt",
+   "es": "Extracto de gran curación",
    "en": "Great Heal Excerpt",
    "alias": [
     "Great Heal Excerpt"
@@ -2421,7 +2421,7 @@
   {
    "id": "lightning-spear",
    "cat": "milagro",
-   "es": "Lightning Spear",
+   "es": "Lanza relámpago",
    "en": "Lightning Spear",
    "alias": [
     "Lightning Spear"
@@ -2442,7 +2442,7 @@
   {
    "id": "sunlight-spear",
    "cat": "milagro",
-   "es": "Sunlight Spear",
+   "es": "Lanza de Luz Solar",
    "en": "Sunlight Spear",
    "alias": [
     "Sunlight Spear"
@@ -2463,7 +2463,7 @@
   {
    "id": "wrath-of-the-gods",
    "cat": "milagro",
-   "es": "Wrath of the Gods",
+   "es": "Ira de los Dioses",
    "en": "Wrath of the Gods",
    "alias": [
     "Wrath of the Gods"
@@ -2484,7 +2484,7 @@
   {
    "id": "fireball",
    "cat": "piromancia",
-   "es": "Fireball",
+   "es": "Bola de fuego",
    "en": "Fireball",
    "alias": [
     "Fireball",
@@ -2506,7 +2506,7 @@
   {
    "id": "combustion",
    "cat": "piromancia",
-   "es": "Combustion",
+   "es": "Combustión",
    "en": "Combustion",
    "alias": [
     "Combustion"
@@ -2527,7 +2527,7 @@
   {
    "id": "great-combustion",
    "cat": "piromancia",
-   "es": "Great Combustion",
+   "es": "Gran combustión",
    "en": "Great Combustion",
    "alias": [
     "Great Combustion"
@@ -2548,7 +2548,7 @@
   {
    "id": "great-chaos-fireball",
    "cat": "piromancia",
-   "es": "Great Chaos Fireball",
+   "es": "Gran bola de fuego del caos",
    "en": "Great Chaos Fireball",
    "alias": [
     "Great Chaos Fireball"
@@ -2569,7 +2569,7 @@
   {
    "id": "power-within",
    "cat": "piromancia",
-   "es": "Power Within",
+   "es": "Poder interior",
    "en": "Power Within",
    "alias": [
     "Power Within",
@@ -2681,7 +2681,7 @@
   {
    "id": "havels-ring",
    "cat": "anillo",
-   "es": "Havel's Ring",
+   "es": "Anillo de Havel",
    "en": "Havel's Ring",
    "alias": [
     "Havel's Ring",
@@ -2699,7 +2699,7 @@
   {
    "id": "ring-of-favor",
    "cat": "anillo",
-   "es": "Ring of Favor and Protection",
+   "es": "Anillo de favor y protección",
    "en": "Ring of Favor and Protection",
    "alias": [
     "Ring of Favor and Protection",
@@ -2717,7 +2717,7 @@
   {
    "id": "hornet-ring",
    "cat": "anillo",
-   "es": "Hornet Ring",
+   "es": "Anillo del abejorro",
    "en": "Hornet Ring",
    "alias": [
     "Hornet Ring",
@@ -2735,7 +2735,7 @@
   {
    "id": "cloranthy-ring",
    "cat": "anillo",
-   "es": "Cloranthy Ring",
+   "es": "Anillo de Cloranthy",
    "en": "Cloranthy Ring",
    "alias": [
     "Cloranthy Ring",
@@ -2753,7 +2753,7 @@
   {
    "id": "red-tearstone-ring",
    "cat": "anillo",
-   "es": "Red Tearstone Ring",
+   "es": "Anillo piedra lágrima roja",
    "en": "Red Tearstone Ring",
    "alias": [
     "Red Tearstone Ring",
@@ -2771,7 +2771,7 @@
   {
    "id": "rare-ring-of-sacrifice",
    "cat": "anillo",
-   "es": "Rare Ring of Sacrifice",
+   "es": "Anillo del sacrificio raro",
    "en": "Rare Ring of Sacrifice",
    "alias": [
     "Rare Ring of Sacrifice"
@@ -2788,7 +2788,7 @@
   {
    "id": "wolf-ring",
    "cat": "anillo",
-   "es": "Wolf Ring",
+   "es": "Anillo del lobo",
    "en": "Wolf Ring",
    "alias": [
     "Wolf Ring",
@@ -2806,7 +2806,7 @@
   {
    "id": "ring-of-steel-protection",
    "cat": "anillo",
-   "es": "Ring of Steel Protection",
+   "es": "Anillo de protección de acero",
    "en": "Ring of Steel Protection",
    "alias": [
     "Ring of Steel Protection"
@@ -2823,7 +2823,7 @@
   {
    "id": "dark-wood-grain-ring",
    "cat": "anillo",
-   "es": "Dark Wood Grain Ring",
+   "es": "Anillo estilo madera oscura",
    "en": "Dark Wood Grain Ring",
    "alias": [
     "Dark Wood Grain Ring"
@@ -2840,7 +2840,7 @@
   {
    "id": "ring-of-the-evil-eye",
    "cat": "anillo",
-   "es": "Ring of the Evil Eye",
+   "es": "Anillo de Mal de Ojo",
    "en": "Ring of the Evil Eye",
    "alias": [
     "Ring of the Evil Eye"
@@ -2857,7 +2857,7 @@
   {
    "id": "white-seance-ring",
    "cat": "anillo",
-   "es": "White Seance Ring",
+   "es": "Anillo de espiritismo blanco",
    "en": "White Seance Ring",
    "alias": [
     "White Seance Ring"
@@ -2874,7 +2874,7 @@
   {
    "id": "dusk-crown-ring",
    "cat": "anillo",
-   "es": "Dusk Crown Ring",
+   "es": "Anillo Corona de Anochecer",
    "en": "Dusk Crown Ring",
    "alias": [
     "Dusk Crown Ring"

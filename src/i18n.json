@@ -304,7 +304,7 @@
       "w:artorias",
       "w:siegmeyer",
       "w:solaire",
-      "w:andre"
+      "w:andre", "w:ornstein-y-smough"
     ],
     "landCards": [
       [
@@ -326,7 +326,7 @@
       [
         "Qué puedo usar",
         "Pon tus atributos y mira qué armas y hechizos te valen."
-      ]
+      ], ["¿Puedo jugar con mi amigo?","Calcula si os podéis invocar por nivel y arma."]
     ],
     "landPosts": [
       "guia-novato-dark-souls-sin-spoilers",
@@ -407,7 +407,12 @@
     "gearDesc": "Pon tu Fuerza, Destreza, Inteligencia y Fe y mira qué armas, escudos y hechizos de Dark Souls puedes usar, cuánto te falta para los demás y dónde están.",
     "gearH1": "¿Qué puedo usar con mis atributos?",
     "gearLead": "Pon tus cuatro atributos y verás qué puedes usar ya, cuánto te falta para lo demás y dónde se consigue. Son las {n} armas, escudos y hechizos más recomendables, no todos los del juego.",
-    "gearNote": "A dos manos, tu Fuerza cuenta 1,5 veces para cumplir el requisito de un arma. Requisitos según la wiki de Fextralife."
+    "gearNote": "A dos manos, tu Fuerza cuenta 1,5 veces para cumplir el requisito de un arma. Requisitos según la wiki de Fextralife.",
+  "onlineLink": "Online",
+  "searchNear": "No hay nada con ese nombre. ¿Buscabas esto?",
+  "searchRec": "Lo último que abriste",
+  "searchGo": "Ir a",
+  "online": {"title":"Calculadora de invocación de Dark Souls: nivel y arma","desc":"Pon tu nivel y tu arma y los de tu amigo y mira si os podéis invocar en Dark Souls Remastered, quién tiene que dejar la señal y qué rangos tienes.","h1":"¿Puedo jugar con mi amigo?","lead":"En Dark Souls Remastered el juego solo os junta si vuestro nivel y vuestras armas se parecen. Pon los dos personajes y te digo si os podéis invocar.","quien":["Tú","Tu amigo"],"nivel":"Nivel","arma":"Arma más mejorada","mejora":"Mejora","tipos":{"normal":"Normal","tosca":"Tosca (Raw)","fuego":"Fuego, divina o mágica","unica":"Única (dragón, demonio o centelleante)","caos":"Caos, rayo y similares","escudo":"Escudo único"},"tuyoH":"Tus rangos","filas":["Puedes invocar a jugadores de","Te pueden invocar jugadores de","Con el Ojo rojo invades a jugadores de","Tu arma conecta con armas normales de"],"nivelesH":"Rangos por nivel","nivelesP":"Para invocar, el rango es tu nivel más o menos 10 y un 10 %. Lo marca quien invoca, así que cerca del límite puede funcionar en un sentido y en el otro no.","nivelesCab":["Tu nivel","Invocas","Invades (Ojo rojo)"],"armasH":"Rangos por arma","armasP":"Cuenta la mejor arma que hayas tenido, aunque ya no la lleves: guardarla o tirarla no baja el rango. La tabla dice a qué arma normal equivale cada tipo.","armasCab":["Arma normal","Conecta con","Tosca","Fuego, divina o mágica","Única","Caos, rayo y similares","Escudo único"],"faq":[["¿Y si no entramos en rango?","Poned los dos la misma contraseña en las opciones de red del juego. Con ella, las señales blancas y rojas se saltan los límites de nivel y de arma. A quien vaya muy por encima, el juego le baja la fuerza."],["¿Cómo dejo una señal para que me invoquen?","Necesitas la saponita de señal blanca (White Sign Soapstone). Te la da Solaire en el Burgo de los no muertos, después de vencer al Demonio Tauro."],["¿Por qué no veo ninguna señal?","Quien invoca tiene que estar en forma humana y el jefe de la zona tiene que seguir vivo. Comprobad también que estáis en la misma zona y con la misma contraseña."],["¿Cuántos podemos jugar a la vez?","Hasta seis personas en la misma partida en la versión Remastered; en la original eran cuatro."]],"guiasH":"También te puede servir","guias":["calculadora-almas-nivel-dark-souls","pactos-dark-souls"],"fuente":"Reglas de la versión Remastered según <a href=\"https://darksouls.wiki.fextralife.com/Online\" rel=\"noopener\" target=\"_blank\">Fextralife ↗</a> y <a href=\"http://darksouls.wikidot.com/online-matchmaking\" rel=\"noopener\" target=\"_blank\">la wiki de Wikidot ↗</a>.","t":{"sin":"sin mejorar","si":"Sí, podéis jugar juntos","no":"No, así no os encontraréis","ambos":"Os podéis invocar en los dos sentidos: da igual quién deje la señal.","soloTu":"Pero solo en un sentido: tu amigo deja la señal y tú le invocas.","soloEl":"Pero solo en un sentido: tú dejas la señal y tu amigo te invoca.","porNivel":"Hay demasiada diferencia de nivel.","porArma":"Hay demasiada diferencia entre vuestras armas.","clave":"Solución: poned los dos la misma contraseña en las opciones de red y el límite desaparece.","rango":"nivel {a} a {b}","armas":"+{a} a +{b}"}}
   },
   "en": {
     "locale": "en_US",
@@ -613,7 +618,7 @@
       "w:artorias",
       "w:siegmeyer",
       "w:solaire",
-      "w:andre"
+      "w:andre", "w:ornstein-y-smough"
     ],
     "landCards": [
       [
@@ -635,7 +640,7 @@
       [
         "What can I use?",
         "Enter your stats and see which weapons and spells fit."
-      ]
+      ], ["Can I play with my friend?","Check if your levels and weapons let you summon each other."]
     ],
     "faq": [
       [
@@ -817,6 +822,11 @@
     "gearDesc": "Enter your Strength, Dexterity, Intelligence and Faith to see which Dark Souls weapons, shields and spells you can use and what you are missing.",
     "gearH1": "What can I use with my stats?",
     "gearLead": "Enter your four stats to see what you can use right now, how far you are from the rest and where to get it. These are the {n} most useful weapons, shields and spells, not every one in the game.",
-    "gearNote": "Two-handing counts your Strength 1.5 times towards a weapon's requirement. Requirements from the Fextralife wiki."
+    "gearNote": "Two-handing counts your Strength 1.5 times towards a weapon's requirement. Requirements from the Fextralife wiki.",
+  "onlineLink": "Online",
+  "searchNear": "Nothing with that name. Did you mean one of these?",
+  "searchRec": "Recently opened",
+  "searchGo": "Go to",
+  "online": {"title":"Dark Souls Remastered summon range calculator","desc":"Enter your level and weapon and your friend's to see if you can summon each other in Dark Souls Remastered, who has to place the sign and your exact ranges.","h1":"Can I play with my friend?","lead":"Dark Souls Remastered only connects you if your levels and weapons are close enough. Enter both characters to find out whether you can summon each other.","quien":["You","Your friend"],"nivel":"Level","arma":"Best upgraded weapon","mejora":"Upgrade","tipos":{"normal":"Regular","tosca":"Raw","fuego":"Fire, Divine or Magic","unica":"Unique (Dragon, Demon or Twinkling)","caos":"Chaos, Lightning and similar","escudo":"Unique shield"},"tuyoH":"Your ranges","filas":["You can summon players at","You can be summoned by players at","With the Red Eye Orb you invade players at","Your weapon connects with regular weapons"],"nivelesH":"Ranges by level","nivelesP":"For summoning, the range is your level plus or minus 10 and another 10%. The host sets it, so near the limit it may work one way and not the other.","nivelesCab":["Your level","You summon","You invade (Red Eye Orb)"],"armasH":"Ranges by weapon","armasP":"The best weapon you have ever owned is what counts, even if you no longer carry it: storing or dropping it does not lower the range. The table shows which regular weapon each type is equal to.","armasCab":["Regular weapon","Connects with","Raw","Fire, Divine or Magic","Unique","Chaos, Lightning and similar","Unique shield"],"faq":[["What if we are out of range?","Set the same password in the game's network options. With it, white and red signs ignore the level and weapon limits. The game weakens whoever is far too strong."],["How do I leave a sign to be summoned?","You need the White Sign Soapstone. Solaire gives it to you in Undead Burg after you beat the Taurus Demon."],["Why can't I see any signs?","The host has to be in human form and the boss of the area must still be alive. Also check that you are both in the same area and using the same password."],["How many of us can play at once?","Up to six people in one session in the Remastered version; the original allowed four."]],"guiasH":"You may also need","guias":["calculadora-almas-nivel-dark-souls","pactos-dark-souls"],"fuente":"Remastered rules from <a href=\"https://darksouls.wiki.fextralife.com/Online\" rel=\"noopener\" target=\"_blank\">Fextralife ↗</a> and <a href=\"http://darksouls.wikidot.com/online-matchmaking\" rel=\"noopener\" target=\"_blank\">the Wikidot wiki ↗</a>.","t":{"sin":"not upgraded","si":"Yes, you can play together","no":"No, you won't find each other","ambos":"You can summon each other both ways: it doesn't matter who places the sign.","soloTu":"But only one way: your friend places the sign and you summon them.","soloEl":"But only one way: you place the sign and your friend summons you.","porNivel":"Your levels are too far apart.","porArma":"Your weapons are too far apart.","clave":"Fix: both set the same password in the network options and the limit goes away.","rango":"level {a} to {b}","armas":"+{a} to +{b}"}}
   }
 }
